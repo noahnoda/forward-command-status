@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 11,
-  "version": "2026-12-24_1454",
-  "size": 1647797896,
-  "index": "index/2026-12-24_1454.bin",
-  "index_sha256": "a36ddc5601cb9e81cee86727e68e75e29b889e7fb5cb6f7a642426f33de6f918",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1454/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New, bigger hangars: a tow truck pulls every helicopter out of the hangar before it takes off. Keep the ground in front of the hangar doors free of buildings. New quarries for both sides.",
-  "sig": "ofUpRVMUDSna+6/RzYujE+i87qShFbBikYzn7oJSQX29RZrYduo6e4Yp5IqfRhwww8H3i/mwhyZ6VH0K3I1p3HkFFEBIkAHcNUQfyu0rgBFFARVLpXpQN/NQLEjof4tmRhnIOmuSSBAT2Bl3louG0ZubXXXZzGAkK1pBBQGNAbpSvp2QcC2J5OqZUVOUvpZk+GHe/LeSNk7Wh94AfQFnEkGNDyADVtcagLcYSdsh1aAny4JtsWeHJdw4gF7TNlZZWbA0pFP+na1A5vg4rkEJDKGMzqP7tKpdIDe4+Vg/F1lZEHQt9Nut4fsAn5bNGlSEWeUCqUxkLKBGpgIDa6j29073cmsdgmsioaK0SNa+qt2RSef0J2DEoMT7shglI7Fiob42ou0T4q6hoatW5Mp2EAscJjHi6n+O2lpgIKw49otXjX7u97M4oQR9rr1rcDpBk446ll+fjcLNqWgQihQX8twEM6q9hehQL1ZWeEUECOVz4huEXqM+N0CYttBXOo0+"
+  "serial": 12,
+  "version": "2026-12-24_1535",
+  "size": 1647798520,
+  "index": "index/2026-12-24_1535.bin",
+  "index_sha256": "cad7c18bcf360d3a8a9afb7039342a0ec17abc4594628c50ea164f0ec2dc5c67",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1535/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Small update behind the scenes. New since this afternoon: bigger hangars where a tow truck pulls every helicopter out, and new quarries.",
+  "sig": "PIQnsqWDOdf0GkqG3YC23nbH6vpzTPXBX+LHYMU0VK4PGl27bm1zmXueukJMJoor5mUPZnP6rgdk0ja+jPYIyTXhTEWshbZK+xJ9mIyQvT3wDjtiaMzPqhv/S2RtcF7tmO1H2dzLlw1TzJOiAbLdkNk4tdE+kCFYcw/BCH7vTA/4kQC5o5Ul05SY1uas827HKsjzD7z/9ZmFG5yotaBNIWwoZQeOuTtxvD/L7y1WN559iQCsOGIsGykfpZL8Yr1AvpNAAGvwcIouXa4GBALm7CiY9rx5TSnQqhCxO16aaDvgU2BSKyPBmrvlOb2IHO0ojiGtEILz346XCWJhLCQ+dilJTvNZV7EUObCyJT81DvfRCnK41NA3soxDRHbBen1WRpH1sWG64Xrf6riHyII8/UwHAK6TzAmb27aOLkL52dJLhennkfUjq8yAize5gGW8xeiCqcI3qIA45+HCeP4Py/qFf1Vj1DFJcGY3b12THlsTuYiXgFRbzcxrT8/3FVOD"
 }
