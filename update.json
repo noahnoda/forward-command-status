@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 9,
-  "version": "2026-12-24_1308",
-  "size": 1608084328,
-  "index": "index/2026-12-24_1308.bin",
-  "index_sha256": "0fed6a16fb09f9e0f1ef201b479af24d9b223b2c198c01b6ac7d2a7b5db4fc23",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1308/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "The AI hunts the animals near its base first and turns to Greenhouses when they run out. Greenhouses no longer need a Mess Hall.",
-  "sig": "o1JS4BVeijMxfC5Dtq5j0lgp/qiQ4nh3/V2tFzL/JKHBV6EsAgHdHW8muT5JrvXlOJJbquSM47+GgogW9JhY79CZpZwpuvyrRO5QBUgX6JnzaODFBz96pO+4FYITFfZ9eTqlDMfSWLsYkjncnvJ2SU8dgJq5G1ixyhYtL75D75H2UnjnU1yxzXvLGzQBL8bXoZ4sKmHLCSO+X7KNN5/7xBhW7TQOZ7eQu5S2WWkkepbHVJBKUnmurJxWc7u0+GPvx9j2ino2Ry+RFjA0XuHsK+UXe4Sc8mniXq0vI/dXMk61aiFOOZudfYht5/O8yRejbXqE4vPvwailQ0//07MZOr3sS3OYCp3C6oGE0aZ/FN3RuTW/j1RxSik6sXltpLY0uVkQk4FK3NJLxCq9hpGpyVlDyvpYIu8Mhc1d/LIpw0yn/SBahZkWYl0GPWuXeZeekf17GJGC1QlAbEpVcOE3iShwOe4qu4Ftr1IMu4WDnb21kfxYIyv+Q30l/mLljBDm"
+  "serial": 10,
+  "version": "2026-12-24_1347",
+  "size": 1608839480,
+  "index": "index/2026-12-24_1347.bin",
+  "index_sha256": "fa7cf6afd5a9c98986f76c79836081e770fd24b6e21735fcd93e188b9295e160",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1347/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "High walls and closed gates now block vision: only guard towers, helicopters and troops high up see over them. The game no longer gets stuck while loading.",
+  "sig": "YmH+bFQ8Smu4B/d7EhxtfZksG/A1Y0QwJPpUmM/8dVmUMYpLv7ccyJ0PR7NZrhbbIbkoWv93HKyxi1padlfijj/dJs1IMr6B749c+Okn6heqvT9sAWPMOlwJrrDQDLNr4DxkRKOHSEtfoawCg2l5PyYO+/axPyOvtHJsCPoT5uoXDVTUNhvW0UhzVhSmpgby6/eLjWw11w7FeITlV/S7cCm13ZzzQ/wToE7yKhA2iQKfvvE2dQd8gyZ+oMdBGhkQOEb/O6HslBpLAzTYXqezXqpE8+kLXzmyvSaqe1vpr/qiDPQQA22/nXcrGtHx04gRwFjtj0tue5ZIR4O6TQno+1XD5Mk8P0lbid6Wd8gWwWu1gLOvfsVNZBAbflmLtgAreglFofCLyPC0d+5gdB1ucv0X3Wh5YmixHAopRR/s6YqhYUepowUkrKQ1UgnwOVrgurDMe3OBVLkmORI/KasPPCo8mGclH6d+XulBKpBisfeXn9Qbor8AhM0Bo8JUWVyA"
 }
