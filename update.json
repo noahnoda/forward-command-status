@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 5,
-  "version": "2026-12-24_1031",
-  "size": 1606399720,
-  "index": "index/2026-12-24_1031.bin",
-  "index_sha256": "7065fe6685b840134c1af357fa4a27d4d05649e3f8876c0b2a6b7a8a3bb49063",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1031/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Your own keys: Options \u003e Game \u003e Your own keys, or How to play \u003e Change keys. Every action takes two keys, and many can now have one that had none (whole army, all tanks, all Barracks...).\nSoldiers fire over or beside their cover, never through it, and step to a place with a shot.\nHold right-click and draw: your units line up along the line, anywhere.\nConvoys also trade with other players\u0027 Intelligence Centers, teammates and enemies. All trade pays half of before.\nQ and E turn the camera by 45 degrees.\nA man who dives from a grenade stays down until it bursts.\nFixed: ground showing through buil",
-  "sig": "Y6LtYjRMD66yT92fzld8F3k4M8wqjNMyVHS9uqwRUeO3214wiaiFAIk6h2YPyS6rKDvhrDaql6VautVzcEiHmFua4nXbfbxttfW7MquNVEaEfZ/SUpXoLEDWJyi0okhynQMJwnw/031gF15EZzZxlRNOlDnt0j5FNUq8c7cFR/dj/CB7dOA1EPP9cJ9841u94qrE4gkIbpdR50ShMtab0RvCfQx0xf49m4dwH2wwd2oVdMzsQ/ST3Zzyqbd5Te8+PKdClEgUNPut6CgCwNH4GCsh/RdexqdNAZjdbTg/PnsUf/rkdrySOFf2pn6/2PeaeOCRomnvPfLJVrXFPnY9S0O4BIXnOejO6DLsB7ylQBlhDyf436jA5Nh7EW+sy/hyigyNsOOQYy0z4ZFMi0bAzw67NTgiwbvIg5wrHDfnIa+Rf/JfwVjWoqVKkvbDflVID9HhTHz4jhgIWmXZXuvLjKQVsDBhIoKyOj8QDF01XB4se53jD5EUVsBm+fGkg0YM"
+  "serial": 6,
+  "version": "2026-12-24_1105",
+  "size": 1606410072,
+  "index": "index/2026-12-24_1105.bin",
+  "index_sha256": "a44057634ce0def8e05e110a18e260b82da2dc2a12fab3b70e869b2df0a550a2",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1105/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Soldiers take cover behind single trees and behind the wrecks beside the roads. A man steps round his tree as the enemy moves. Trees are larger.",
+  "sig": "t2tZyj7ZKenk1ejWlZylrM/5/Vy9I16gNYl8J6MCQBoLaI6TkOS9EeAEe/6T7UV8TXXnLMNURpyaJL53Ag8nDKPcVrZ0SeqowM4sGQkezxwTJr8UN5oHoxM6BOSXUqusOq+RKuePCSvV/lZJMa4bX9k+IhUxTQ/tUOxMfRrKF84ofRYZO3TGPHNAyErWQgDqyYBGbR4T0xE9XHIF7Ec0LfGEtBKCq7AB/s9ynW9cS6T31bD1NMpqNReQ3kC35gv99Dkkg3F40qeQzqQx4AJO1sAJ8Ua9mAQIlArNwp2rXiqC5Jev74mLsO1al3g4SF6nPJx/cq3bPCYSzLP/SA0wu1LSF3+mlkSXAcpD7jGHTt6M+XNVZdeadSDEVx07BJgC72RMbYYrcUpek1ar2HmdCgehcfZE2gEephop8CmHwdSdJBWA0CWLD93U25bwvwspAH/Ph8DhAbcW29BHedbDEaJGtRFdYoXodAO2/sgnpCJ11EtVWMzaA1TWr4wHkJTC"
 }
