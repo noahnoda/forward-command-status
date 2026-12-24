@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 10,
-  "version": "2026-12-24_1347",
-  "size": 1608839480,
-  "index": "index/2026-12-24_1347.bin",
-  "index_sha256": "fa7cf6afd5a9c98986f76c79836081e770fd24b6e21735fcd93e188b9295e160",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1347/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "High walls and closed gates now block vision: only guard towers, helicopters and troops high up see over them. The game no longer gets stuck while loading.",
-  "sig": "YmH+bFQ8Smu4B/d7EhxtfZksG/A1Y0QwJPpUmM/8dVmUMYpLv7ccyJ0PR7NZrhbbIbkoWv93HKyxi1padlfijj/dJs1IMr6B749c+Okn6heqvT9sAWPMOlwJrrDQDLNr4DxkRKOHSEtfoawCg2l5PyYO+/axPyOvtHJsCPoT5uoXDVTUNhvW0UhzVhSmpgby6/eLjWw11w7FeITlV/S7cCm13ZzzQ/wToE7yKhA2iQKfvvE2dQd8gyZ+oMdBGhkQOEb/O6HslBpLAzTYXqezXqpE8+kLXzmyvSaqe1vpr/qiDPQQA22/nXcrGtHx04gRwFjtj0tue5ZIR4O6TQno+1XD5Mk8P0lbid6Wd8gWwWu1gLOvfsVNZBAbflmLtgAreglFofCLyPC0d+5gdB1ucv0X3Wh5YmixHAopRR/s6YqhYUepowUkrKQ1UgnwOVrgurDMe3OBVLkmORI/KasPPCo8mGclH6d+XulBKpBisfeXn9Qbor8AhM0Bo8JUWVyA"
+  "serial": 11,
+  "version": "2026-12-24_1454",
+  "size": 1647797896,
+  "index": "index/2026-12-24_1454.bin",
+  "index_sha256": "a36ddc5601cb9e81cee86727e68e75e29b889e7fb5cb6f7a642426f33de6f918",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1454/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New, bigger hangars: a tow truck pulls every helicopter out of the hangar before it takes off. Keep the ground in front of the hangar doors free of buildings. New quarries for both sides.",
+  "sig": "ofUpRVMUDSna+6/RzYujE+i87qShFbBikYzn7oJSQX29RZrYduo6e4Yp5IqfRhwww8H3i/mwhyZ6VH0K3I1p3HkFFEBIkAHcNUQfyu0rgBFFARVLpXpQN/NQLEjof4tmRhnIOmuSSBAT2Bl3louG0ZubXXXZzGAkK1pBBQGNAbpSvp2QcC2J5OqZUVOUvpZk+GHe/LeSNk7Wh94AfQFnEkGNDyADVtcagLcYSdsh1aAny4JtsWeHJdw4gF7TNlZZWbA0pFP+na1A5vg4rkEJDKGMzqP7tKpdIDe4+Vg/F1lZEHQt9Nut4fsAn5bNGlSEWeUCqUxkLKBGpgIDa6j29073cmsdgmsioaK0SNa+qt2RSef0J2DEoMT7shglI7Fiob42ou0T4q6hoatW5Mp2EAscJjHi6n+O2lpgIKw49otXjX7u97M4oQR9rr1rcDpBk446ll+fjcLNqWgQihQX8twEM6q9hehQL1ZWeEUECOVz4huEXqM+N0CYttBXOo0+"
 }
