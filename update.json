@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 3,
-  "version": "2026-12-24_0345",
-  "size": 1606334712,
-  "index": "index/2026-12-24_0345.bin",
-  "index_sha256": "c68b5cf5beef97741a686fb0841801586774e0fd11536810f8743633352e028d",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_0345/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New: Intelligence. Build an Intelligence Center (Tier II), train Intelligence Convoys and right-click one of the two neutral embassies: they sell intel there and bring the cash home. Far routes pay more.\nShift + right-click sets your own route for the trucks. Every weapon can stop an enemy convoy.\nThe Intelligence Center is also a market: buy and sell food, stone and metal for cash.\nInfantry uses its cover: men crouch, lean out and sit with their back to a wall between shots.",
-  "sig": "W6938s1eyxJZ5dai7NOtX4oytGC085qblmW3s8PwUEeA5uGTCmHgimiRArOPU+W9Keuo4y/NSzBbR3tGbiSBEN22cS/Kba+piL4z+GFz4U/tr9GQGAOdNGpUemXJEXSymptc5xRrh4NMyIiAgfZSiqvdTSGpxC22JZY5YLgej6tQlxBWAYZEIB+HUzuOJqEdSkotfmYmQonBxGpFTPvpVKNQYoXPpX9oYuAc/KFl4pIBGgLvs4UHrXDW+7ietm1fvzm6+lg/uIN3hAU7NEwvK2lbTH2RhfgIZ8T09XsR5zBbI7NK3nHXus2PQKHo6nwI9PIhWEjvBHQ/3/d706O7gSVpmqK5Cv/woJMNgnIWYgd56qdlCmizhjhNH9RN3hMcZubvjC8GTpAz+bCi/UM1/eLpLskIQgF0IKRcL5os2C84H3/Pp4z8aYBJZq5L+0ZyryqQKcPt1LNkny8XuGip3MFBgUH6mtyCzhn3eZmynFl8f1Ibxpx/sZwza5/8VjTM"
+  "serial": 4,
+  "version": "2026-12-24_0741",
+  "size": 1606334904,
+  "index": "index/2026-12-24_0741.bin",
+  "index_sha256": "fa6357a40ce8ee0f7b182e1336072248794eaf39fd54b6399cfe01ab0f7945da",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_0741/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Fixed: soldiers walking bent over could stop moving their legs for a moment.\nFrom the last update: Intelligence Center, convoys, embassies and the market; infantry uses its cover.",
+  "sig": "Hsx8oM0E5cFiYQgfRXZ/2ZjFjb046WQaTz94HnleIbL/CDqb5iVAKWhzkcmmSSWeQWczwlEyi5ATgHErxSd4NCc3Y9xcOI6NP3RniEWYwu1tTmEU9reL4imYxQfPPmmh/y5iuv27Ytij/j6KBSKVsYqEHSkOvPPb0ECPAGrPDes0IPY12RL/LJ7XZ8yrrPTJCUdo8MpjIKCtOTg3BhfZn+lHo9RDfzo6Rdi1ooYz2gHvc/7L0yDXUEfYC4ExEIZS7JaSPMjRT+H9ZxAhWK6HYUnFRqRWloeGit636IP0VfcKgKySSU/2qfg37s86GWvDEQ4eq5KgcG4JXFSXqhz/+0M9jIpd8FMRwMbZ/wdgrgEYqn//AjVtegb1KjB1MfWE/DMEx0V2pbsY3CF37V8uVB7QDYpCQNNbyTStxrMNxzhUedLm0OIY6e55me+Sw0fxWC+E1uU6WbrNBOHoiWEx76PlrfyzMq2iaj0NzFIZcr6KchPNiZd7nz4Tmc0R9zfF"
 }
