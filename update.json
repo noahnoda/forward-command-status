@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 1,
-  "version": "2026-12-24_0149",
-  "size": 1544004232,
-  "index": "index/2026-12-24_0149.bin",
-  "index_sha256": "22c7e293815d9bf7e75651e8c447fece725d53c121fea96029287c9733d09051",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_0149/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Added Online 1v1s",
-  "sig": "iXINjPb0WuEL6yBdezvRZ4T9PUGVUtw4gHEVmLg4lijvGVHwVZ4djSKvwaFcgxKB8Y3ttFKjBEOFIOlJ5AyUIF9OcWBqkeRoSUJVuPXqiDuBXZtHW6mc7+HzFqLDyDDXhc6HBgjj4TZdLYv7/bzHJvXUjwXz5zqZvP0c6nRbSxPrVkihK8GMoGXcd5szkzcq5OncI2ofwS0WNy3b6LmsTzGEnDAWgJXh8UozHKOsO8Jw1KwPilsZcsWnkmgQuftTs/bFNkgPUreyMVkqLdNvTMX10HIrQUOBU6jPK0fIiviqL3FAWUXnB40n+g+9XNJtT4qiLsApwanHoExZaWmpOp4ZpwsJAxQrSwO/mvZVAzkNq7aIZus1WJVtcRe1v129IVttJ25/KaiRH0cPO1Nt3RRQtO5RxiEQeLFxtK8qr/A4cx73wIbntTLxsSTIi/WKyJKpzWMDTwwDi6YI+4RLiA2eBnlrWbptuXSzTvw50WNpk3UJRX3qc7NA6JjxBGzV"
+  "serial": 2,
+  "version": "2026-12-24_0248",
+  "size": 1572175752,
+  "index": "index/2026-12-24_0248.bin",
+  "index_sha256": "40eb50327bb2cabdf5bf38abbd8ab9735a22ddedd592a8beaeadb4e958f395ae",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_0248/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "- 2 v 2 on the large maps: friends and AIs in any mix, one join code for everybody\n- End screen with the numbers of the match and a free look over the battlefield\n- New walking and running of all soldiers\n- Tanks: a hit in the ammunition blows the T-90M\u0027s turret off, the Abrams burns out through its panels and the crew runs\n- Shot-down helicopters slide, dig in and burn; wrecks turn black slowly\n- New gun barrels for the Abrams and the T-90M\n- Trenches open into each other anywhere and sit on hills\n- Shift + click places one building per click, Alt + click a ring round a building",
+  "sig": "KsjwnCdX/ayaJdxf555zsvl9grzkKR9Fzv1fvWU6FqB/qX+uokzkS3WQCYI8SssEexXoxbsKDJwoVS1FbJoW3Qpw7dDwacl7ru8lPhLmM1PEUEcyvygWbbYFiY8H39XCH47XaT/qi4SWtcJyRuzZSQmas6YF2IpmwW3ypPbnsF9E/EO60t5nS0Ov36eTgfNpQbhq7SJUcGql57cXBrGDpFxS1py++N0uHswebQ9hzYhTMhNYnfHVjWT+nPIeFP8J/F6IwsTVEUTVHlTsK+d7ixXvM1ax4uGgt78fx0zBCgRUFJ0iNom8z8eB/Qf7JdhkmiSmYlmmSr6H0hLibj1QCsWQiuaYi9BucqmAdZ6pa1DxgxItOsw3/0u/VW2i83Mo/vmHY839ligAw2eLTpIcZ3Zod1XYDI14i4UzMvq88hD+thzUmBjVpHjAPeoSBIURWF0L/X63J8d4PrXjj5Aa8nEzorxLD02IoWjXBCKI3DqiXnDGvhDA5nJ2dWN6SaME"
 }
