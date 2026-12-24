@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "serial": 1,
+  "version": "2026-12-24_0149",
+  "size": 1544004232,
+  "index": "index/2026-12-24_0149.bin",
+  "index_sha256": "22c7e293815d9bf7e75651e8c447fece725d53c121fea96029287c9733d09051",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_0149/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Added Online 1v1s",
+  "sig": "iXINjPb0WuEL6yBdezvRZ4T9PUGVUtw4gHEVmLg4lijvGVHwVZ4djSKvwaFcgxKB8Y3ttFKjBEOFIOlJ5AyUIF9OcWBqkeRoSUJVuPXqiDuBXZtHW6mc7+HzFqLDyDDXhc6HBgjj4TZdLYv7/bzHJvXUjwXz5zqZvP0c6nRbSxPrVkihK8GMoGXcd5szkzcq5OncI2ofwS0WNy3b6LmsTzGEnDAWgJXh8UozHKOsO8Jw1KwPilsZcsWnkmgQuftTs/bFNkgPUreyMVkqLdNvTMX10HIrQUOBU6jPK0fIiviqL3FAWUXnB40n+g+9XNJtT4qiLsApwanHoExZaWmpOp4ZpwsJAxQrSwO/mvZVAzkNq7aIZus1WJVtcRe1v129IVttJ25/KaiRH0cPO1Nt3RRQtO5RxiEQeLFxtK8qr/A4cx73wIbntTLxsSTIi/WKyJKpzWMDTwwDi6YI+4RLiA2eBnlrWbptuXSzTvw50WNpk3UJRX3qc7NA6JjxBGzV"
+}
