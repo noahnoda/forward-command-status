@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 2,
-  "version": "2026-12-24_0248",
-  "size": 1572175752,
-  "index": "index/2026-12-24_0248.bin",
-  "index_sha256": "40eb50327bb2cabdf5bf38abbd8ab9735a22ddedd592a8beaeadb4e958f395ae",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_0248/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "- 2 v 2 on the large maps: friends and AIs in any mix, one join code for everybody\n- End screen with the numbers of the match and a free look over the battlefield\n- New walking and running of all soldiers\n- Tanks: a hit in the ammunition blows the T-90M\u0027s turret off, the Abrams burns out through its panels and the crew runs\n- Shot-down helicopters slide, dig in and burn; wrecks turn black slowly\n- New gun barrels for the Abrams and the T-90M\n- Trenches open into each other anywhere and sit on hills\n- Shift + click places one building per click, Alt + click a ring round a building",
-  "sig": "KsjwnCdX/ayaJdxf555zsvl9grzkKR9Fzv1fvWU6FqB/qX+uokzkS3WQCYI8SssEexXoxbsKDJwoVS1FbJoW3Qpw7dDwacl7ru8lPhLmM1PEUEcyvygWbbYFiY8H39XCH47XaT/qi4SWtcJyRuzZSQmas6YF2IpmwW3ypPbnsF9E/EO60t5nS0Ov36eTgfNpQbhq7SJUcGql57cXBrGDpFxS1py++N0uHswebQ9hzYhTMhNYnfHVjWT+nPIeFP8J/F6IwsTVEUTVHlTsK+d7ixXvM1ax4uGgt78fx0zBCgRUFJ0iNom8z8eB/Qf7JdhkmiSmYlmmSr6H0hLibj1QCsWQiuaYi9BucqmAdZ6pa1DxgxItOsw3/0u/VW2i83Mo/vmHY839ligAw2eLTpIcZ3Zod1XYDI14i4UzMvq88hD+thzUmBjVpHjAPeoSBIURWF0L/X63J8d4PrXjj5Aa8nEzorxLD02IoWjXBCKI3DqiXnDGvhDA5nJ2dWN6SaME"
+  "serial": 3,
+  "version": "2026-12-24_0345",
+  "size": 1606334712,
+  "index": "index/2026-12-24_0345.bin",
+  "index_sha256": "c68b5cf5beef97741a686fb0841801586774e0fd11536810f8743633352e028d",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_0345/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New: Intelligence. Build an Intelligence Center (Tier II), train Intelligence Convoys and right-click one of the two neutral embassies: they sell intel there and bring the cash home. Far routes pay more.\nShift + right-click sets your own route for the trucks. Every weapon can stop an enemy convoy.\nThe Intelligence Center is also a market: buy and sell food, stone and metal for cash.\nInfantry uses its cover: men crouch, lean out and sit with their back to a wall between shots.",
+  "sig": "W6938s1eyxJZ5dai7NOtX4oytGC085qblmW3s8PwUEeA5uGTCmHgimiRArOPU+W9Keuo4y/NSzBbR3tGbiSBEN22cS/Kba+piL4z+GFz4U/tr9GQGAOdNGpUemXJEXSymptc5xRrh4NMyIiAgfZSiqvdTSGpxC22JZY5YLgej6tQlxBWAYZEIB+HUzuOJqEdSkotfmYmQonBxGpFTPvpVKNQYoXPpX9oYuAc/KFl4pIBGgLvs4UHrXDW+7ietm1fvzm6+lg/uIN3hAU7NEwvK2lbTH2RhfgIZ8T09XsR5zBbI7NK3nHXus2PQKHo6nwI9PIhWEjvBHQ/3/d706O7gSVpmqK5Cv/woJMNgnIWYgd56qdlCmizhjhNH9RN3hMcZubvjC8GTpAz+bCi/UM1/eLpLskIQgF0IKRcL5os2C84H3/Pp4z8aYBJZq5L+0ZyryqQKcPt1LNkny8XuGip3MFBgUH6mtyCzhn3eZmynFl8f1Ibxpx/sZwza5/8VjTM"
 }
