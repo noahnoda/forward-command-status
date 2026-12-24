@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 7,
-  "version": "2026-12-24_1147",
-  "size": 1608075000,
-  "index": "index/2026-12-24_1147.bin",
-  "index_sha256": "008c6fb38083c26fb0635ad325d96d4eb4d24e21ff80e386bf15fb0dab229087",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1147/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New trees, half as big again as before. Your soldiers are outlined when a tree hides them, as in buildings. Tanks run every tree over and artillery brings them down.",
-  "sig": "YPoFB5KRrBmD5vR1kyZ4Erk81VYfHJ8jj/ew4J0oI954hZsh8ahbTMq2HzFM7WMClIlwwdNZ6nLwfgUds/KjAEthjoQS9g7ki6Ij6+67q+4QoqffOQOHuRWH5pACHzVVIxdn3KL6t9ExuVMr8bPeLCPHD0fuDFLJptK3HXosV79TqfFgJN/O8jbyXGB8A7p9fktNVfisiMspdeyy1Kb5piZYyZDrbgsbm5xtsiVpP3mzd3TUdvytlsYQw1OGTaMh7voKiLcZAc3vJwk8PPXBmU8I7mVpgXZuTuuTh08hlpmbR6l4nIuqSmwapzevM2M2Ediqkhh0x25TKRbNx2sexB7yUOJuVrW9rpM867+QUit7IVPp+GSGN1P9njSEHPe9nr8eCSjQhr4l+DrjLFsSvav/W8i2Npj1NhphgTEYWj+39GmipGN84CdPjqGCQDP0Sgi4K+eJsJaUAWmQbNni1ADIDuPJIwELhyLU2zLkB/ZYMJXwvW1B1FiHnA0j25Sr"
+  "serial": 8,
+  "version": "2026-12-24_1248",
+  "size": 1608083736,
+  "index": "index/2026-12-24_1248.bin",
+  "index_sha256": "43284e17d66237ec258463ae80d6858ae320b3c7a051af13b6e1e3a879cad869",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1248/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "A crashing helicopter hurts the soldiers it comes down on. 2 v 2: 200 population for each player. Crews that lose their HQ run to the next one. A freeze while a match loads is fixed. New pictures of all units and buildings in the interface.",
+  "sig": "dZsgYvCpBv599J5W7DLX9Wl25nlirgkgHR/OK2Wjz3e3CnWrS6UwO0mv6/Y7aV6KbcpwslxAz9vGcyeDKTumWFIMWJ87zpZ89ODj2UQ6jH8d71LKls9fJl9DcPL43skB7LnDTiJMbM8cMnSSh7Q1vzur++eEHIbKl00ulOnmyUCRCVgWz92899OvfzyOte2Pfg2ejBw3P0vxws5YgGWT2N25hH+8EgDYCyiNQwzesUKQSX4FfQI+uXL6d/IOFK/aqaDxpoxwyylrzFoxcrA6xxYCPhBAfcdkUse/se+ONgd3GleVpf4kKfBadL0VHYFEW+ZBQgQ+qMZsLJ4StOIK4Jd02ULhs5IMbjJbKOQ13Gge71aRm2qqmC+naOViXiaBitGWOg1v0CDv6bljr44dbM0XsimepEdjp/BM7tTpwokNxPBk5KZgW8rLd8tTKzGin+DDy2SoLU0Ye83a+PPVBfpgBIfc9Mgdd9imNefXWS5soHrbK8k+HsJRBhUIIs37"
 }
