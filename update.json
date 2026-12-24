@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 4,
-  "version": "2026-12-24_0741",
-  "size": 1606334904,
-  "index": "index/2026-12-24_0741.bin",
-  "index_sha256": "fa6357a40ce8ee0f7b182e1336072248794eaf39fd54b6399cfe01ab0f7945da",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_0741/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Fixed: soldiers walking bent over could stop moving their legs for a moment.\nFrom the last update: Intelligence Center, convoys, embassies and the market; infantry uses its cover.",
-  "sig": "Hsx8oM0E5cFiYQgfRXZ/2ZjFjb046WQaTz94HnleIbL/CDqb5iVAKWhzkcmmSSWeQWczwlEyi5ATgHErxSd4NCc3Y9xcOI6NP3RniEWYwu1tTmEU9reL4imYxQfPPmmh/y5iuv27Ytij/j6KBSKVsYqEHSkOvPPb0ECPAGrPDes0IPY12RL/LJ7XZ8yrrPTJCUdo8MpjIKCtOTg3BhfZn+lHo9RDfzo6Rdi1ooYz2gHvc/7L0yDXUEfYC4ExEIZS7JaSPMjRT+H9ZxAhWK6HYUnFRqRWloeGit636IP0VfcKgKySSU/2qfg37s86GWvDEQ4eq5KgcG4JXFSXqhz/+0M9jIpd8FMRwMbZ/wdgrgEYqn//AjVtegb1KjB1MfWE/DMEx0V2pbsY3CF37V8uVB7QDYpCQNNbyTStxrMNxzhUedLm0OIY6e55me+Sw0fxWC+E1uU6WbrNBOHoiWEx76PlrfyzMq2iaj0NzFIZcr6KchPNiZd7nz4Tmc0R9zfF"
+  "serial": 5,
+  "version": "2026-12-24_1031",
+  "size": 1606399720,
+  "index": "index/2026-12-24_1031.bin",
+  "index_sha256": "7065fe6685b840134c1af357fa4a27d4d05649e3f8876c0b2a6b7a8a3bb49063",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1031/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Your own keys: Options \u003e Game \u003e Your own keys, or How to play \u003e Change keys. Every action takes two keys, and many can now have one that had none (whole army, all tanks, all Barracks...).\nSoldiers fire over or beside their cover, never through it, and step to a place with a shot.\nHold right-click and draw: your units line up along the line, anywhere.\nConvoys also trade with other players\u0027 Intelligence Centers, teammates and enemies. All trade pays half of before.\nQ and E turn the camera by 45 degrees.\nA man who dives from a grenade stays down until it bursts.\nFixed: ground showing through buil",
+  "sig": "Y6LtYjRMD66yT92fzld8F3k4M8wqjNMyVHS9uqwRUeO3214wiaiFAIk6h2YPyS6rKDvhrDaql6VautVzcEiHmFua4nXbfbxttfW7MquNVEaEfZ/SUpXoLEDWJyi0okhynQMJwnw/031gF15EZzZxlRNOlDnt0j5FNUq8c7cFR/dj/CB7dOA1EPP9cJ9841u94qrE4gkIbpdR50ShMtab0RvCfQx0xf49m4dwH2wwd2oVdMzsQ/ST3Zzyqbd5Te8+PKdClEgUNPut6CgCwNH4GCsh/RdexqdNAZjdbTg/PnsUf/rkdrySOFf2pn6/2PeaeOCRomnvPfLJVrXFPnY9S0O4BIXnOejO6DLsB7ylQBlhDyf436jA5Nh7EW+sy/hyigyNsOOQYy0z4ZFMi0bAzw67NTgiwbvIg5wrHDfnIa+Rf/JfwVjWoqVKkvbDflVID9HhTHz4jhgIWmXZXuvLjKQVsDBhIoKyOj8QDF01XB4se53jD5EUVsBm+fGkg0YM"
 }
