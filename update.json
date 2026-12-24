@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 8,
-  "version": "2026-12-24_1248",
-  "size": 1608083736,
-  "index": "index/2026-12-24_1248.bin",
-  "index_sha256": "43284e17d66237ec258463ae80d6858ae320b3c7a051af13b6e1e3a879cad869",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1248/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "A crashing helicopter hurts the soldiers it comes down on. 2 v 2: 200 population for each player. Crews that lose their HQ run to the next one. A freeze while a match loads is fixed. New pictures of all units and buildings in the interface.",
-  "sig": "dZsgYvCpBv599J5W7DLX9Wl25nlirgkgHR/OK2Wjz3e3CnWrS6UwO0mv6/Y7aV6KbcpwslxAz9vGcyeDKTumWFIMWJ87zpZ89ODj2UQ6jH8d71LKls9fJl9DcPL43skB7LnDTiJMbM8cMnSSh7Q1vzur++eEHIbKl00ulOnmyUCRCVgWz92899OvfzyOte2Pfg2ejBw3P0vxws5YgGWT2N25hH+8EgDYCyiNQwzesUKQSX4FfQI+uXL6d/IOFK/aqaDxpoxwyylrzFoxcrA6xxYCPhBAfcdkUse/se+ONgd3GleVpf4kKfBadL0VHYFEW+ZBQgQ+qMZsLJ4StOIK4Jd02ULhs5IMbjJbKOQ13Gge71aRm2qqmC+naOViXiaBitGWOg1v0CDv6bljr44dbM0XsimepEdjp/BM7tTpwokNxPBk5KZgW8rLd8tTKzGin+DDy2SoLU0Ye83a+PPVBfpgBIfc9Mgdd9imNefXWS5soHrbK8k+HsJRBhUIIs37"
+  "serial": 9,
+  "version": "2026-12-24_1308",
+  "size": 1608084328,
+  "index": "index/2026-12-24_1308.bin",
+  "index_sha256": "0fed6a16fb09f9e0f1ef201b479af24d9b223b2c198c01b6ac7d2a7b5db4fc23",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1308/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "The AI hunts the animals near its base first and turns to Greenhouses when they run out. Greenhouses no longer need a Mess Hall.",
+  "sig": "o1JS4BVeijMxfC5Dtq5j0lgp/qiQ4nh3/V2tFzL/JKHBV6EsAgHdHW8muT5JrvXlOJJbquSM47+GgogW9JhY79CZpZwpuvyrRO5QBUgX6JnzaODFBz96pO+4FYITFfZ9eTqlDMfSWLsYkjncnvJ2SU8dgJq5G1ixyhYtL75D75H2UnjnU1yxzXvLGzQBL8bXoZ4sKmHLCSO+X7KNN5/7xBhW7TQOZ7eQu5S2WWkkepbHVJBKUnmurJxWc7u0+GPvx9j2ino2Ry+RFjA0XuHsK+UXe4Sc8mniXq0vI/dXMk61aiFOOZudfYht5/O8yRejbXqE4vPvwailQ0//07MZOr3sS3OYCp3C6oGE0aZ/FN3RuTW/j1RxSik6sXltpLY0uVkQk4FK3NJLxCq9hpGpyVlDyvpYIu8Mhc1d/LIpw0yn/SBahZkWYl0GPWuXeZeekf17GJGC1QlAbEpVcOE3iShwOe4qu4Ftr1IMu4WDnb21kfxYIyv+Q30l/mLljBDm"
 }
