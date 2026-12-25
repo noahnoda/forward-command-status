@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 18,
-  "version": "2026-12-25_1346",
-  "size": 1648047432,
-  "index": "index/2026-12-25_1346.bin",
-  "index_sha256": "cb40ae31f57fb7394aadd0a2af036af79e014dd10046b5bf489c29503734e4e6",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_1346/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Buildings can stand on hillsides now: the ground is levelled for them\nA red outline says why something can\u0027t be built\nSmall walls and tank traps are built in half the time\nUnits and workers can be deleted (hold the button for 3 seconds)\nThe tactical map marks your units that are out of ammunition",
-  "sig": "UbbEu42VLjEYZHO08AWh/YE5OK90dId8Q+npLBkfhoCofPMWrzM/d2ROxh6zN9Xdl1bBt9Y2MLxYALboSIbFBjhnnKPElssXBX3tehxD2Fh9NyL2vRqdcl5p39p+uQiT1iOUAaE+QgfQpKBZ840nMmAPwAlfhTZx3o80sv4dCkWyo/Ux4Jlw5TH78/ssXMEpQoigGEoKW5gsdVuUl4e5JSAC+Mihyj2eam5OklG8VXQMp+YhoBcqfVsMCRdxZMJGtleqepY8DYjjDr1kzhexzIMFjXzZ4GQy22mw2TUE+4Sobkb1UYMxG2la7nBObOdfKxIn6J/T/QTPd7XvH7x7sHaYRfWgdS046g2sJZA3fTXCLlj0BrHHnqghaxraoxVwkh9MxflOtGQPUhq2PboUU/v7COIklQtAcLOpqJ7T4yGsTKnDqmNqbqR6kCoMHwufPLgqfK9ukq05gck+j9xUMBQueS73SP67USq0toTbF6mCCuaUbuW0VEaj9/FJje5R"
+  "serial": 19,
+  "version": "2026-12-25_1744",
+  "size": 1648209656,
+  "index": "index/2026-12-25_1744.bin",
+  "index_sha256": "655ce9bd1919015b27f279a4300438564cfecf5d0920c5a2ab90023b7a91a341",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_1744/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "AT soldiers: their rockets reach 52 m now, and they are never fired at infantry any more, except with Attack Ground\nNew formation for infantry: Spread Line, one row with room behind everybody for the launchers\nSoldiers step out of the back blast before a comrade fires his launcher",
+  "sig": "MPm1bHutE7qj5ubxpXOU0GRpsLCU9duY6jYmv7saR9FavsVZvlNVpL9wOqDBl6yAiUmLFlRa42B+ST0TIiUqC6Zl56i9y59b942tmMUKn7V4onQgkV1NTY8eE/CR1mm2+pjyB9YqhZWdgrhB7AA+6Wxcz8vRafhl4u0JqBuAXhALblKd9fW4Zc6k0ZROk1DfhL8NeQpqmUXKGRcLYBbVbFnTsMvUVD+Ord+WryNTRYhq8ZpHaU24w+P7FbCvWKumLciJu0gXi+A3njfbKT89gbFfU5pkhojD6c8le86zcLuFQV3vozQOVsTbDbn0zxeRPGmowrLacWJZ5uSwxbrse2DHqhe6v7TBuIXiolIse8tUbhBx/eOJr2b6W/YbLsxJPNRBSySyS3nfMRjGb0J8T7RxYjYFQITDz6Ve71dnZMJ7KPnTqRdV0/Gdn2fGcOHNGnVh4U7I7DZT5wORnkIsdfPLHs2WqWKIg35nQIxEjLj0cJYx631Xs+M3FGjZFhPP"
 }
