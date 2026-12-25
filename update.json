@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 12,
-  "version": "2026-12-24_1535",
-  "size": 1647798520,
-  "index": "index/2026-12-24_1535.bin",
-  "index_sha256": "cad7c18bcf360d3a8a9afb7039342a0ec17abc4594628c50ea164f0ec2dc5c67",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_1535/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Small update behind the scenes. New since this afternoon: bigger hangars where a tow truck pulls every helicopter out, and new quarries.",
-  "sig": "PIQnsqWDOdf0GkqG3YC23nbH6vpzTPXBX+LHYMU0VK4PGl27bm1zmXueukJMJoor5mUPZnP6rgdk0ja+jPYIyTXhTEWshbZK+xJ9mIyQvT3wDjtiaMzPqhv/S2RtcF7tmO1H2dzLlw1TzJOiAbLdkNk4tdE+kCFYcw/BCH7vTA/4kQC5o5Ul05SY1uas827HKsjzD7z/9ZmFG5yotaBNIWwoZQeOuTtxvD/L7y1WN559iQCsOGIsGykfpZL8Yr1AvpNAAGvwcIouXa4GBALm7CiY9rx5TSnQqhCxO16aaDvgU2BSKyPBmrvlOb2IHO0ojiGtEILz346XCWJhLCQ+dilJTvNZV7EUObCyJT81DvfRCnK41NA3soxDRHbBen1WRpH1sWG64Xrf6riHyII8/UwHAK6TzAmb27aOLkL52dJLhennkfUjq8yAize5gGW8xeiCqcI3qIA45+HCeP4Py/qFf1Vj1DFJcGY3b12THlsTuYiXgFRbzcxrT8/3FVOD"
+  "serial": 13,
+  "version": "2026-12-24_2207",
+  "size": 1647800840,
+  "index": "index/2026-12-24_2207.bin",
+  "index_sha256": "20da307d9eb8e6a109fe74ef788678c5d12978ddf6d6db61a539329bd4257841",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-24_2207/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "AI bases leave room for tanks around their garages.\nHowitzers no longer get stuck when they turn around between buildings.",
+  "sig": "HEJPV3kTe6ditjam0m4JZlK2XtToc6QeIGIOalWKuNdRLVWVQakcz7bidREoKq4XUsAUvYZdiLH9RFVi20R3njfdnP7gn9IyBFAWRRX8NkIRp4piBvcFb4p2+0dYgDOZamCZRKXCZQXZYzMuxcnxRhCzuPUzWoZyxK+FlItOm+EXm2FUjFm7uWlkWdVa3/0kL5vAol7sYipeQH+BK9+HTelYS3NkRhJwkx5UUyv0OcuB++p5k6d/wjBmezHwzxsuBw6saJeUeUb8mTVXEN/u6x9zXAisW6QZIP68tWeSdHav3IjiORbd/4Av7jWK8J/k+LBZlhsOHMHUH7ty45nBqEkJhfqwMwG3Gz8SahnAivT0p7aajK48bIItzlSf3UEHi167eSM9Fr4UDmFO23LwBdgf3pHsO5cs0EstHT6JWQAlffMAG0Cvdh3D6ct8qecueJgdGDwiT/ZFmfHd+FcwjSjY1SBiruW4lBUaqhvpXp4d2uMUjiNpmxHu1FY3pHub"
 }
