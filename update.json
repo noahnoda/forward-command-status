@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 15,
-  "version": "2026-12-25_1012",
-  "size": 1647855544,
-  "index": "index/2026-12-25_1012.bin",
-  "index_sha256": "27469705240e7bdc5547d46435efd24c632b64d9f442fb95e9e6c165291f9506",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_1012/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "The AI fights a new way:\n- It takes ground and builds a base there, with garages, barracks, trenches and bunkers.\n- It walls off its half of the map and gathers a big force before it attacks.\n- It repairs its tanks and uses its medics.\n- How well it does all this depends on the difficulty.",
-  "sig": "eVW6zUiwKPDTI6sFvj/kBvT2w6ZbXOR6RqcIToY/WIMMWuLzEEuThz2ahUJy+mNhAMCLOHRiAtWuyItptbzsMh7LI7qT3VRxCEtJ3eZoXhwC/lG2tbJqYHWzoFGy6QHXqp/JuwPCEDOTL0slTDTfVHET1ZoH1hZuwc8i+wC110XGpiPAWbsK37xBL/QIiq8fmo+57hYfyUgFGtNV3SnCVQg9Y7xf75D/yO7gnM5yI0G/3mNz4f+6Pj28qqezKQ+SDuEgAAWtqIluFxWG77+BxDB4JhriLTCRFK1xrycdObFPLF0rgGgGIXZJ1MJRFF9WyLGo4/lquVh5Jk6VsK6/R5zY3+t8wNKVWda4IIXU7gDXmHEdRR0osbhXQa9KD9WxtNJfdKsSNzOG2yWwZW5cK8Fsu2r2DMTI09nwDcTPnO5IJx/eMuMBa7eZ3S5Kiz8hNNrDAmnDG9b5cgcy483RZGFnWRroFyFXt39kidbDPkGQt8TfhgWhJWnl16bdKMzu"
+  "serial": 16,
+  "version": "2026-12-25_1154",
+  "size": 1647948024,
+  "index": "index/2026-12-25_1154.bin",
+  "index_sha256": "5f95c4cf0a030955ec8271c070f9bd5f5f888f59fad9e643c20197c32dea2ffc",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_1154/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "- New Demolish button: hold it for 3 seconds to take down your own buildings, one or several at a time (Shift + click selects more).\n- Soldiers on the run only shoot at enemies in front of them.\n- The AI\u0027s raids go for the worker who repairs a building first, and its AT soldiers no longer ignore a tank beside them.",
+  "sig": "jnx3RrL559jhIqPrq2rghpg3nWmKsZ6blri3PeLIkciE5vRAqUQB1f05kY9NJiXUtJlbW4XmZPuAfrXFP0TEvZdLOVHXsnbdvBTewltrR6l+PUJrFLwu/5vPTm/TDxq5DyhTflDlgHa7n3rQ+Y/YELGCiW7ZIOofLpo2hlTuKPu/fyvIXBQJJ1rTyig2WgRIc4HZUvlN5nsE4xD3d/Fofe0fbRpLdLUakDt+2IIulnOyyx19iyEUONRMG7b2ru/TKEave9GaVG5zbVwwZqrLATk2EbARK3KXFUG/nnZqDB+KU9zEXCpNAeVrlrRw/70DtJIV9K7dSTmy6mUA80ng2cCcxcCkjFBph4vbZYOWP/ar+zSu6aF5rZRG08FqKcLQQhfWMl8CYo32C/EtgiAJgNOMTADJDCT2kFL8sOxy85NLGbRvowdsRppmMbPljEi9mFSaXaviRJh1YLbzLAq7zrnDN3KWBn0rr+WoC5L/9Ghcc46qqBRkfGn5qMSWWVjh"
 }
