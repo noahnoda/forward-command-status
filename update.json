@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 14,
-  "version": "2026-12-25_0008",
-  "size": 1647801240,
-  "index": "index/2026-12-25_0008.bin",
-  "index_sha256": "594ac9c8a39ee56c6830b6e48efe848b5d8b0d419b6393f4b0a5fbab1edb6ea8",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_0008/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "AI bases put their houses behind the HQ, away from the garages.",
-  "sig": "e/zdpma2bOENDrF8Nzl895rl8v8jWmd4siD7rzaJ4kemD1Tx/PRRY4SlctZ1dP1Z8i3FQy/ddYXQjb5cipwbywJD2onjBi/4zSmx4AV+pgu5aNkLHzWLX72jf3sA+XXBxbiFAahM7f/QakKPDUhEhDT6HzC6HISS/rIOHPyeBiEZDAO0GbiTQaQPyXMlZhqNjDb7lJGCQMNt420iT7oMRHId+kjYJM95ULf7XOaqy7td7z1ByK1gaF2UYTXbHsnGCcIQTNWPM5s6YnRcvWZ3qZtFrJ8oKnvnRjzRzf0UUuvhLfYLdTJOHFUIiRF/WpAPcn9/DOGAnho+nnR0hTPMty0ahoVFkw2clv3egOfPGSwCZ/TqkERZb9KIlB+8fUJFUIUbBM6eYFeasas/kU7gp9ACL2dZHcIvkZ4YR/rpBYm2aj2RjoyCFZHOZPczpuq6qOzo4lArylByAvcp/clodOP99DXarMbapOInAxdQOWVnaWPjbgCKgMMfb/GQMSVp"
+  "serial": 15,
+  "version": "2026-12-25_1012",
+  "size": 1647855544,
+  "index": "index/2026-12-25_1012.bin",
+  "index_sha256": "27469705240e7bdc5547d46435efd24c632b64d9f442fb95e9e6c165291f9506",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_1012/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "The AI fights a new way:\n- It takes ground and builds a base there, with garages, barracks, trenches and bunkers.\n- It walls off its half of the map and gathers a big force before it attacks.\n- It repairs its tanks and uses its medics.\n- How well it does all this depends on the difficulty.",
+  "sig": "eVW6zUiwKPDTI6sFvj/kBvT2w6ZbXOR6RqcIToY/WIMMWuLzEEuThz2ahUJy+mNhAMCLOHRiAtWuyItptbzsMh7LI7qT3VRxCEtJ3eZoXhwC/lG2tbJqYHWzoFGy6QHXqp/JuwPCEDOTL0slTDTfVHET1ZoH1hZuwc8i+wC110XGpiPAWbsK37xBL/QIiq8fmo+57hYfyUgFGtNV3SnCVQg9Y7xf75D/yO7gnM5yI0G/3mNz4f+6Pj28qqezKQ+SDuEgAAWtqIluFxWG77+BxDB4JhriLTCRFK1xrycdObFPLF0rgGgGIXZJ1MJRFF9WyLGo4/lquVh5Jk6VsK6/R5zY3+t8wNKVWda4IIXU7gDXmHEdRR0osbhXQa9KD9WxtNJfdKsSNzOG2yWwZW5cK8Fsu2r2DMTI09nwDcTPnO5IJx/eMuMBa7eZ3S5Kiz8hNNrDAmnDG9b5cgcy483RZGFnWRroFyFXt39kidbDPkGQt8TfhgWhJWnl16bdKMzu"
 }
