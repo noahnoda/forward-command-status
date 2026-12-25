@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 17,
-  "version": "2026-12-25_1312",
-  "size": 1647973976,
-  "index": "index/2026-12-25_1312.bin",
-  "index_sha256": "7c421662929b23551ebaaf021c75777d34f495015537a7f6e81d90817b974ab4",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_1312/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Walls at any angle, from any point to any point, up hills and through woods; gates snap into them.\nTrees don\u0027t block buildings any more.\nA red outline tells you why you can\u0027t build there.\nRange rings round HQs and bunkers.",
-  "sig": "WgJSnvFgaroVnG9h3/iDQgGtnZu0fTMU3pZ11na+mI4RTNINyHInbZLIAzd1v0bgEmKm33lXL9PakBcxCIfWBHbP8TbjccXZiF0f12Qiq/id0UVBIASczcKmOcNQm2OUX1V6WBEFQGppf6MjsWc8aef3a2LOZqtx5xMun3rIosbNpGOKF3/trExDlmlAOICA/AsFDuG0hIVgWhLVrQwNT1JK0GdbmU2FC8i4m3XLyMQbAauf3Zaz6zx8vlPB97yLUGAo2r3FOBphk1IGdLtkFA4ST1mlr9Tk2khD1mhOeq2CDrnujuQ0ln4r/8GPnm0umlr4Usx2sfVi6tqSnVED4lz5noqWrhmErw/JHOYyKTLVCPz7OjDCLoY5rVTMERqHMzYAs+DpdsYX+TLA5sI++2CcwgLjk69gN8f2gkiqog1EIBSRcsd32acenwTgX0qmud3OKk6q5KuLWhRnvHxWIpB5nOWCPt3uAvpRwRnRwHPXbtlLk4+ko/u6CLqOeXW8"
+  "serial": 18,
+  "version": "2026-12-25_1346",
+  "size": 1648047432,
+  "index": "index/2026-12-25_1346.bin",
+  "index_sha256": "cb40ae31f57fb7394aadd0a2af036af79e014dd10046b5bf489c29503734e4e6",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_1346/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Buildings can stand on hillsides now: the ground is levelled for them\nA red outline says why something can\u0027t be built\nSmall walls and tank traps are built in half the time\nUnits and workers can be deleted (hold the button for 3 seconds)\nThe tactical map marks your units that are out of ammunition",
+  "sig": "UbbEu42VLjEYZHO08AWh/YE5OK90dId8Q+npLBkfhoCofPMWrzM/d2ROxh6zN9Xdl1bBt9Y2MLxYALboSIbFBjhnnKPElssXBX3tehxD2Fh9NyL2vRqdcl5p39p+uQiT1iOUAaE+QgfQpKBZ840nMmAPwAlfhTZx3o80sv4dCkWyo/Ux4Jlw5TH78/ssXMEpQoigGEoKW5gsdVuUl4e5JSAC+Mihyj2eam5OklG8VXQMp+YhoBcqfVsMCRdxZMJGtleqepY8DYjjDr1kzhexzIMFjXzZ4GQy22mw2TUE+4Sobkb1UYMxG2la7nBObOdfKxIn6J/T/QTPd7XvH7x7sHaYRfWgdS046g2sJZA3fTXCLlj0BrHHnqghaxraoxVwkh9MxflOtGQPUhq2PboUU/v7COIklQtAcLOpqJ7T4yGsTKnDqmNqbqR6kCoMHwufPLgqfK9ukq05gck+j9xUMBQueS73SP67USq0toTbF6mCCuaUbuW0VEaj9/FJje5R"
 }
