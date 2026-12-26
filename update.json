@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 20,
-  "version": "2026-12-25_2029",
-  "size": 1651365544,
-  "index": "index/2026-12-25_2029.bin",
-  "index_sha256": "ea9d678f79de1c90d3e5587250a31fe73b4a3bdd8c16530f43bd18d6a37631c8",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_2029/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Tank HE shells: 3x damage against buildings, 2x against bunkers, AT emplacements, walls and trenches\nDrag a box over your buildings to select them all (walls too); switch it off in Options\nWalls meet in clean corners at every angle\nInfantry: V = Spread Line, F = Push Behind Tank\nAT soldiers\u0027 rockets hurt men beside the vehicle they hit again\nNew soldiers in the back of the US artillery truck",
-  "sig": "uXhetBTQEKxb4nOVQJXwH1++sOOKbhm//UDDCEbeBcYqbf2qgc3eKFWW9VN3/hfVE74VQr08ggJYJlU58nEbaDSDf8GH78MeU9CBiVmChEvxC8NyK8CWd44Hr+bbC+38Lex2w+cqxNtQ216xpMhFj1svgXSRpiwwqfIFGHHT2+JR5lqGn+FSFK8NeQYabbarmc7l1aJNQr5QJE0pfsbwUKpsa24mMFSJQL0n6muais6/IZb7SVJtz3k6f91Mxj/Fh/ESVcwIwp4fyivX7R7fQHztDmEdEzCHRmwoNy7cf1CJ++OxfE+JlOzDkLTIH2AgdaKpfyWcd/Gq+uGJMAl9k59XCiS6+UTJS7C7Chq9fbyAH1f22x0AIbKY/c948jRo4Vyl+J1NGSApoXe85z8LT1V1dZogBAmKuNidxlY8ufOK9wJ2o8dYTY/Jeqwbbri+40FuL7z9i8JgCPHPBRwyOajX9oMtosHZMijRAXuaj2gKadezPEkV8B1sstxtanf1"
+  "serial": 21,
+  "version": "2026-12-25_2058",
+  "size": 1651383960,
+  "index": "index/2026-12-25_2058.bin",
+  "index_sha256": "5b9ec7937c823b084ffae00b21349e8e9b921b0030bea559b4d6b632b443fd92",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_2058/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Rest the mouse on any icon or number for a second and a small box tells you what it means (switch: Options, Explain icons)",
+  "sig": "hLYLJyGWEuEM3jZaDVzKfS8sm/X5AoY/A/T4eWoWwP8gOvwQ68w25ke4Nzma4hnbl+xzdcLhMgdRQd0btCGkeoGY6D8oIww5Zds4fWhVSK5AwkOR+jpFiFQxGtZ1TvIwK46n40BuRPt3xQ0HZTbepSjTzK5eUo581itvsrrvI+HSt1Y1460h7bWZK7+b5Dz7kva7ZQtiApsa9sSr+HBDUhWaig26dnIhMRYebpBXgS1zcwO3yxxCgaZAG1H34pCdj/EPhb9aU001BiynFBP36z8ZY4v7ZLAMQJ7mfgBtPjioR2c04cMuq252IQVt++JurfRexCmXYuEkUEc+CXTd3W9RCIteGtmj3wgnhcrDZSclF6EtC03l+y0wHck0FCTTnDozbtQX/Nz22JssobeWTLAm4aMP8hVN67HuX/byZW3atX9D+qvYVVuyoq1nzbnkS+YyjjbtsxznY/IdPUpjUcHSYPfwzCwaSGvdrEQESx3//UiuhEDGKJIbuGdB4DEP"
 }
