@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 21,
-  "version": "2026-12-25_2058",
-  "size": 1651383960,
-  "index": "index/2026-12-25_2058.bin",
-  "index_sha256": "5b9ec7937c823b084ffae00b21349e8e9b921b0030bea559b4d6b632b443fd92",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_2058/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Rest the mouse on any icon or number for a second and a small box tells you what it means (switch: Options, Explain icons)",
-  "sig": "hLYLJyGWEuEM3jZaDVzKfS8sm/X5AoY/A/T4eWoWwP8gOvwQ68w25ke4Nzma4hnbl+xzdcLhMgdRQd0btCGkeoGY6D8oIww5Zds4fWhVSK5AwkOR+jpFiFQxGtZ1TvIwK46n40BuRPt3xQ0HZTbepSjTzK5eUo581itvsrrvI+HSt1Y1460h7bWZK7+b5Dz7kva7ZQtiApsa9sSr+HBDUhWaig26dnIhMRYebpBXgS1zcwO3yxxCgaZAG1H34pCdj/EPhb9aU001BiynFBP36z8ZY4v7ZLAMQJ7mfgBtPjioR2c04cMuq252IQVt++JurfRexCmXYuEkUEc+CXTd3W9RCIteGtmj3wgnhcrDZSclF6EtC03l+y0wHck0FCTTnDozbtQX/Nz22JssobeWTLAm4aMP8hVN67HuX/byZW3atX9D+qvYVVuyoq1nzbnkS+YyjjbtsxznY/IdPUpjUcHSYPfwzCwaSGvdrEQESx3//UiuhEDGKJIbuGdB4DEP"
+  "serial": 22,
+  "version": "2026-12-25_2145",
+  "size": 1651385688,
+  "index": "index/2026-12-25_2145.bin",
+  "index_sha256": "67d62d8d42ee0b930b2c081c3221517c2eb33873dded0ec30abdfc630ceb8359",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_2145/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Play Online: typing your name or a code works again (it typed backwards)\nEvery Headquarters faces south now, with its workers in front of it\nThe HQ\u0027s gun fires 3 times as fast\nWorkers with a load: right-click the HQ, a Quarry, Scrapyard or Mess Hall and they drop it off at the nearest side, then go back to work",
+  "sig": "rVMuVsY91yQrhZ3G3TVVMBngqV6+xkYT6NJxiswYj7SOriwjzhe5QD5u74e+OtNNrNl/piLl5iu40/LR1XUF4euo4oN+t5EdgDMl2uy646p/hykJtq4vl4vY9UtJrycz/NCaGjFYunp6p5g8iVzEtrLHl/GlpASYes5/djfJ0C5HgoSoM0QjRs9KB7P+ECj8ahmPVWHxs5mveHKSSvDzCqNt+YhKDp8WuVVpm/K3BQ7mtDRE7/bUKYc2v+LW2X6KbrvIRBNUYJRId+M+IcX2zQcNsvtvNwM6f7nvztrw38uItK8YBFe6J1dJ/JAKEYS5oDbepOQcrX42bgor0MsRmYwIXpC6x/FBCAqqPeVL3sIiayEVPO7s6dHrP1gS0K0RPOmnCTPICERvyVfg7BhCWqxNxTbE/RjBXTOnRJEhW+LhfqlOk8KKm/BVAapHVuxnKgb6r3O+70uKKy2qsezsaCxzyjZa217ck/dJi+BjRHBIRoCF8g4lLG99t4Kc6mVY"
 }
