@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 19,
-  "version": "2026-12-25_1744",
-  "size": 1648209656,
-  "index": "index/2026-12-25_1744.bin",
-  "index_sha256": "655ce9bd1919015b27f279a4300438564cfecf5d0920c5a2ab90023b7a91a341",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_1744/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "AT soldiers: their rockets reach 52 m now, and they are never fired at infantry any more, except with Attack Ground\nNew formation for infantry: Spread Line, one row with room behind everybody for the launchers\nSoldiers step out of the back blast before a comrade fires his launcher",
-  "sig": "MPm1bHutE7qj5ubxpXOU0GRpsLCU9duY6jYmv7saR9FavsVZvlNVpL9wOqDBl6yAiUmLFlRa42B+ST0TIiUqC6Zl56i9y59b942tmMUKn7V4onQgkV1NTY8eE/CR1mm2+pjyB9YqhZWdgrhB7AA+6Wxcz8vRafhl4u0JqBuAXhALblKd9fW4Zc6k0ZROk1DfhL8NeQpqmUXKGRcLYBbVbFnTsMvUVD+Ord+WryNTRYhq8ZpHaU24w+P7FbCvWKumLciJu0gXi+A3njfbKT89gbFfU5pkhojD6c8le86zcLuFQV3vozQOVsTbDbn0zxeRPGmowrLacWJZ5uSwxbrse2DHqhe6v7TBuIXiolIse8tUbhBx/eOJr2b6W/YbLsxJPNRBSySyS3nfMRjGb0J8T7RxYjYFQITDz6Ve71dnZMJ7KPnTqRdV0/Gdn2fGcOHNGnVh4U7I7DZT5wORnkIsdfPLHs2WqWKIg35nQIxEjLj0cJYx631Xs+M3FGjZFhPP"
+  "serial": 20,
+  "version": "2026-12-25_2029",
+  "size": 1651365544,
+  "index": "index/2026-12-25_2029.bin",
+  "index_sha256": "ea9d678f79de1c90d3e5587250a31fe73b4a3bdd8c16530f43bd18d6a37631c8",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_2029/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Tank HE shells: 3x damage against buildings, 2x against bunkers, AT emplacements, walls and trenches\nDrag a box over your buildings to select them all (walls too); switch it off in Options\nWalls meet in clean corners at every angle\nInfantry: V = Spread Line, F = Push Behind Tank\nAT soldiers\u0027 rockets hurt men beside the vehicle they hit again\nNew soldiers in the back of the US artillery truck",
+  "sig": "uXhetBTQEKxb4nOVQJXwH1++sOOKbhm//UDDCEbeBcYqbf2qgc3eKFWW9VN3/hfVE74VQr08ggJYJlU58nEbaDSDf8GH78MeU9CBiVmChEvxC8NyK8CWd44Hr+bbC+38Lex2w+cqxNtQ216xpMhFj1svgXSRpiwwqfIFGHHT2+JR5lqGn+FSFK8NeQYabbarmc7l1aJNQr5QJE0pfsbwUKpsa24mMFSJQL0n6muais6/IZb7SVJtz3k6f91Mxj/Fh/ESVcwIwp4fyivX7R7fQHztDmEdEzCHRmwoNy7cf1CJ++OxfE+JlOzDkLTIH2AgdaKpfyWcd/Gq+uGJMAl9k59XCiS6+UTJS7C7Chq9fbyAH1f22x0AIbKY/c948jRo4Vyl+J1NGSApoXe85z8LT1V1dZogBAmKuNidxlY8ufOK9wJ2o8dYTY/Jeqwbbri+40FuL7z9i8JgCPHPBRwyOajX9oMtosHZMijRAXuaj2gKadezPEkV8B1sstxtanf1"
 }
