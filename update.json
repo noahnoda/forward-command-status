@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 28,
-  "version": "2026-12-27_1455",
-  "size": 1651874152,
-  "index": "index/2026-12-27_1455.bin",
-  "index_sha256": "c5aa314d844b62665fac9e93480dc54f92cbc9fb533253be4669f793338d7149",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1455/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Much faster in big battles: about twice the frames in 150 against 150.\nOnline battles go on: if the PCs disagree, both go back a second or two and play on. If somebody crashes or loses the internet, the others wait up to 5 minutes; click \"Rejoin the battle\" on the title screen.\nSave an online battle and continue it another day: \"Save the battle\" in the menu, then Play online, \"Continue a saved battle\".\nOne AI, the newer one, in every match. Its army stands along its whole front.\nRifle fire no longer goes through the walls between rooms.\nEverybody needs this version to play together.",
-  "sig": "AKVh//Cb8ohgO0A1z8XWPyzqNxfq8iLkJ/zHbS2MKWS9/RVUEHnb4+NBOjYbfXXvLZLsS1doF8IwpyzqOW+1+jcD+DBDmOeSj76jNemCiE/fDbeneJZ67SKGVC7fe2oqJhxH+kHmbMxrLpUlK6z2My/XAQL77FKx/Qeg3he5117M8cPEa8u9n3xNbBB01AyCQjv8wun6f0DzGPUXsx48E3ETHMVlDjl4s8OA+oex5KddCm5noQKiNto4LCbPsRYH0HZqdAVfelOTRbAjQLcYxmPUHAs/QqX332rgSCnKjoLqbNZjTVveQCQkf0tKk81wbwM/ZZavuanqgtf0Mbto1twscoekmbwA38NAXaWxgwuqHw6qQd4gCoBw4w08Ty2dImPrjNriUuhzAR0QB+dWSNqb5LSNQ1TIhLm6CVkCd1zF1r7sPYjeKVQsWMWmYbFAODadm7V4IWyd+/Mei5FWD9HZnWo2r2MA5KNgIEDBVVMhBKn4jUQ9JisyX7URgnxs"
+  "serial": 29,
+  "version": "2026-12-27_1616",
+  "size": 1652069928,
+  "index": "index/2026-12-27_1616.bin",
+  "index_sha256": "de88aa474d4ebc1fce3c466554232b3147cb777f744528dc241832ddf631e3ca",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1616/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "- Control group numbers now show on your units and buildings\n- No more bodies left sitting in wrecks\n- Soldiers lying down have their legs the right way round\n- Howitzer and AT crews move smoothly, no more jumping hands and feet\n- Fixed: online matches with computer players could say that the PCs no longer agree",
+  "sig": "V9W/2izphhagN57sxh0YBeQcNnS9ySYOSo5FmOBd1oIsiJe43CrEBPZy1LEEkl/sLb+mPDAbjrNMdyp2/aSWWPiZTJugzcRqdhvoj5BOcBKZ3oyqaHD/VznuUsmyQsW1+BN/asPeL2MwLe8c2R3vm2zi9rDQXpnxXvYrZYRwRTH8Jgax2wKX5VFBc1e/LZaP8Imo1w4PUZBiJQxTiiFD6npdcS2shMm59y/OKBQRag9D73pFY4X6RH5Iljzv1c8uUp84a6kAFg0c5xWAr75DWJd1TEYdxkoKoH/9jrTTspBm1p8W5km5XiYMKqJt2coDL6T95mm60iRXmFGYUdpDxcM3sBc5v1nCRnvCMa6WuPCc+YaBka2rSrR/MfGwKA9ZP9asWrgE93AHI3CwD1E5iuSzaJ8GFafqYTlGAEBw6mz2CTuoXgVLp/YsVMp6RlnjR9cSi6H7LJfXEX8mTVTWt0bgcNlQCT7iiNNNek5vSkhXkA1m/pvHr0bufsQp/Wmm"
 }
