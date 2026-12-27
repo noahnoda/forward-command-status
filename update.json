@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 27,
-  "version": "2026-12-27_1354",
-  "size": 1651622168,
-  "index": "index/2026-12-27_1354.bin",
-  "index_sha256": "79dfcab1dc6f1fc0d521d8d562a697161226c898b742da9be410c85d64e00264",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1354/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Online: two causes for \"the PCs no longer agree\" are fixed. Both players need this version.\nSoldiers no longer lie down while they throw a grenade.",
-  "sig": "Kq9DWmhWgnJS72WgGZutGCeaGGbM6I5FRFyedYaVgZZdQ+WvkEgdRSHdtSxq6jR9T4VhAkifJ87yh+Si8MkXcI/7mdkMCPMqEJJJR05T4K7t7vFX5EGD2crAjjTYspqUo7rISHsnrF4wUIs+RMaxI0sVkoedGiVM09netGWhTOmBEbffPW8rgfQUo7xX5SQ3vRWjI+8wiFCAFp08z/qW9Ga6YVoerKDRZzDio/JjUblC32R3bW1JbC7C4agxbNXcLUOpvlYntbR7TvMabqvLnww6IJeaO/J/1vQx69MLjcAJv12xo2CGMbJGcjUEQs5G5Qp3rd7JXATKiz0KF/Fef2tU10HpA+TmcTUKIF4uId0wM/F5iKOlYTAXOsjulSDmWmIachQjVfc4V5bm/f2L2HtF95uiw/wBYniiiDPOfOAsXR/VcPMxYFvUIwYU88GbZ83yz8EX/0SyvZUHVh2muOr+WVn5H8JYCNW0HiIXsSqHQ/No6fyogml9osz9HINB"
+  "serial": 28,
+  "version": "2026-12-27_1455",
+  "size": 1651874152,
+  "index": "index/2026-12-27_1455.bin",
+  "index_sha256": "c5aa314d844b62665fac9e93480dc54f92cbc9fb533253be4669f793338d7149",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1455/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Much faster in big battles: about twice the frames in 150 against 150.\nOnline battles go on: if the PCs disagree, both go back a second or two and play on. If somebody crashes or loses the internet, the others wait up to 5 minutes; click \"Rejoin the battle\" on the title screen.\nSave an online battle and continue it another day: \"Save the battle\" in the menu, then Play online, \"Continue a saved battle\".\nOne AI, the newer one, in every match. Its army stands along its whole front.\nRifle fire no longer goes through the walls between rooms.\nEverybody needs this version to play together.",
+  "sig": "AKVh//Cb8ohgO0A1z8XWPyzqNxfq8iLkJ/zHbS2MKWS9/RVUEHnb4+NBOjYbfXXvLZLsS1doF8IwpyzqOW+1+jcD+DBDmOeSj76jNemCiE/fDbeneJZ67SKGVC7fe2oqJhxH+kHmbMxrLpUlK6z2My/XAQL77FKx/Qeg3he5117M8cPEa8u9n3xNbBB01AyCQjv8wun6f0DzGPUXsx48E3ETHMVlDjl4s8OA+oex5KddCm5noQKiNto4LCbPsRYH0HZqdAVfelOTRbAjQLcYxmPUHAs/QqX332rgSCnKjoLqbNZjTVveQCQkf0tKk81wbwM/ZZavuanqgtf0Mbto1twscoekmbwA38NAXaWxgwuqHw6qQd4gCoBw4w08Ty2dImPrjNriUuhzAR0QB+dWSNqb5LSNQ1TIhLm6CVkCd1zF1r7sPYjeKVQsWMWmYbFAODadm7V4IWyd+/Mei5FWD9HZnWo2r2MA5KNgIEDBVVMhBKn4jUQ9JisyX7URgnxs"
 }
