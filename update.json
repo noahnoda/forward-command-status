@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 24,
-  "version": "2026-12-27_1127",
-  "size": 1651387912,
-  "index": "index/2026-12-27_1127.bin",
-  "index_sha256": "a01601d24d0d444481ed13ec0c7608eba0d014f698dfa457ade6f61d82bbf3c9",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1127/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "The game no longer stops for 1 to 2 seconds in the middle of battles. The performance test report now also says what long frames did.",
-  "sig": "K06pvok277F3riJttIDaH8eFCDoYFlqYQtNN8AFHQ0vGa4LC6EWsafRYRLGgwSxqu+AIED7cQQ9hvB+Nze9gfZHVEf1komqvQxJ7YW5vy/gnff979+re99i2YvA7PGkJlPjjQHJwtyYlc5NSjNymBw/G4KHawxwHLmKP7071DasicSvTN22jIxK8+QggbX+k1U/e4bfLsTm7lsBf5546Jy8q0/p2XzmcncL9SJ2YFm1Qqi3EzE1sq5In9xglPuQIX2iR5bLeHQzKHn/HauvCbMnjfJV/cP4nzCIPXR3th9aWuvi7N6tjImCosWkeAkon/1tiGgWCac3XjPCiqFrf3BLjfbgxysNV2HTNNV4jf1/TR35QNTYZt47bTxpOoPRorylvBqna9ytxtMamo2Fin582Tpa6SWCS3uQx59gH4XjXxSMmFmi+xZUeggZlkPeSoP2ON25wU8jp5DZluH96dflournGMIlgoaB8l6faz1uXATx7XlIl9Gs3fHpwNBjN"
+  "serial": 25,
+  "version": "2026-12-27_1234",
+  "size": 1651499768,
+  "index": "index/2026-12-27_1234.bin",
+  "index_sha256": "4e553838af92cccb42c78666909873d0b4a8c7efb695e288b1be5da49e30396f",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1234/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Tactical map: an icon for every unit, a grid (C6), pings (N or Alt + click). Clearer selection and orders.\nNew orders: Return Fire Only (U), workers Retreat to Safety (Y) and Back to Work (L).\nA destroyed forward HQ stays as a ruin: repair it for 200 stone, no new HQ until then.\nAT emplacement: one man can fire it (20 s reload), the men inside die with it. Artillery sets up and packs up in 6 s.\nNew prices for tanks, infantry, Tier III and IV. Workers no longer get stuck. Helicopter rockets fire only forward.\nNew burn marks, ricochets and hit effects. Save match data at the end of a match.",
+  "sig": "CgWJfNcKKAhPtP9RWyopvdsM8jyNctFLU8Tgqt7jDFpxFVnPpfDZL9cOy8p3gEt7ewwy8AYRNgmDNPSco7QwpRpI0bJLZ4Ok3AAjAeUtjSHkDyho0drhBM0AkAc4pu0Sr8FZIPz4eOJ8gTT1DOEDcH/gaq1PFWJX0s5LsV3raBZnKqcLQaopxazUzBUwPGlauIrHd0I920A04rZ8KngBfS9QBesbYEo3XcXEOlQEdA5GyPK64NiVR+Hipj6DCUsqwTQT1l0SZPtWZHqarfDQrdaXY7nCWDEZCdUZ5ro3OoqJYxwfoHprw37yiiYt4ODr2rY2LhLeIWExlvYo4tYSkkURohgTfkm+4nZ8NrZboStqBqJZQrNRyIdvY64ef6gTcWwBAkxK366HE5mnV8c7xJk0kWPYdaFPBvm5aKxOHRbCkaEtbhvH87RYAVdYGeP0hw41WiMRYYhr5kkWwbYPKRwa5AH27Mu9stin3voF4RQ3Jl+CBIuT73O7N2OAfdiy"
 }
