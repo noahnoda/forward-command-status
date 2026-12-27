@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 23,
-  "version": "2026-12-25_2222",
-  "size": 1651386056,
-  "index": "index/2026-12-25_2222.bin",
-  "index_sha256": "d05fc9b970912c5f74d53bf2227d7ec2c22b46eca5652990ec21c43d202d204d",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-25_2222/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Online matches: fixed the fault that ended a match with \"The match can\u0027t go on\" when workers fired beside a wall",
-  "sig": "RbJ10CJpKuEqFusWq+CdVW55p01wAMMl1Pjzw2sB/ufYPZdtSXNZFVOmd2wlz3Zi6iPrQt1c5PVNpBbKQzV/EjB9BoJomjmHzlvjcycvY+8k1o3rJChP/3xVsvM4S0l4oOu81nAvJNbrqPb0tufBGa7FlD792aysagol39zKMWXDpYZXNn5Yxxfo25JuZRBpQ+v9DuSFmzSjveZS7VvhK6Dxz/S064JZp9ULV/S2udaQa6VO7P4Big1Fsa6ftaZBQowN00/W8yigCl+w3qOdBolcr7/oPioeihDzeaR4my0go3y6IKO4Ko4vHkTshZPTIWB7JN8lAkntQ1HPWFZGq6kuOQ3I+rp9jrD3YMR7HFPxqxR3NoV1KxqJu5MuXx0Q3+uqxn7XtKYeW5Es3/awkyNr6W4eeWc0bQaT48Vfx2FdFyohf4fpRdKm/BK1H/oq9eLrujX0tKdPpBpLP0u73AbayGyMmZHUiTstxvt4aPVGTfLdo+INfPrDRzUFvmkn"
+  "serial": 24,
+  "version": "2026-12-27_1127",
+  "size": 1651387912,
+  "index": "index/2026-12-27_1127.bin",
+  "index_sha256": "a01601d24d0d444481ed13ec0c7608eba0d014f698dfa457ade6f61d82bbf3c9",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1127/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "The game no longer stops for 1 to 2 seconds in the middle of battles. The performance test report now also says what long frames did.",
+  "sig": "K06pvok277F3riJttIDaH8eFCDoYFlqYQtNN8AFHQ0vGa4LC6EWsafRYRLGgwSxqu+AIED7cQQ9hvB+Nze9gfZHVEf1komqvQxJ7YW5vy/gnff979+re99i2YvA7PGkJlPjjQHJwtyYlc5NSjNymBw/G4KHawxwHLmKP7071DasicSvTN22jIxK8+QggbX+k1U/e4bfLsTm7lsBf5546Jy8q0/p2XzmcncL9SJ2YFm1Qqi3EzE1sq5In9xglPuQIX2iR5bLeHQzKHn/HauvCbMnjfJV/cP4nzCIPXR3th9aWuvi7N6tjImCosWkeAkon/1tiGgWCac3XjPCiqFrf3BLjfbgxysNV2HTNNV4jf1/TR35QNTYZt47bTxpOoPRorylvBqna9ytxtMamo2Fin582Tpa6SWCS3uQx59gH4XjXxSMmFmi+xZUeggZlkPeSoP2ON25wU8jp5DZluH96dflournGMIlgoaB8l6faz1uXATx7XlIl9Gs3fHpwNBjN"
 }
