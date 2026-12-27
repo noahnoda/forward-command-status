@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 26,
-  "version": "2026-12-27_1318",
-  "size": 1651621896,
-  "index": "index/2026-12-27_1318.bin",
-  "index_sha256": "f8a254a564110dd02c3828b98652e473759dc32dbbdad37019042bba235d1b17",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1318/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Windows break: soldiers knock out the glass before they fire, shots and blasts shatter it. Buildings collapse storey by storey.\nFighting inside buildings: no more shots through floors, grenades up the stairs reach the next storey, soldiers take posts at doors, stairs and windows afterwards.\nCraters give 30 to 60% cover, depending on their depth. Soldiers no longer fire for ever at something in the way.\nGroups in the open lie down, kneel and stand in rows. Every man has his own place in a trench.\nThe guns under the nose of the Apache and Mi-28 turn 90 degrees to each side.\nFixed: wrong looks in",
-  "sig": "UKFk6uXRZG0986Sx0UtZ3a/J0xqJJU3ehn23L6Ox7HqcCKOL1O3VOsqtkn6IM1YruKpBjx4dR6adNymJ1dT+DY9kKZtIibn0jgxWQrjOUFUZMNY9rhACjB5NhskpBTT7XhYJsWZY7vQLav9EP5co3BoA1es/r5/CV+l0Quq13rR4dCTFyQ0a2WBJdJ2mw2jicnJwfDEHkch/OMFvD5QE9NklxOLQol92lojNgI1p3P+R2EbfIVV7PAMmHyr0fGAA3KYuDIlQX4GFinM3zs2sTJcF05BhW3v5+ZTbbQJLX+vRVzFwXo3/B/Nvap6JF76vBcXI2/hFbqk259gJUeby5oELsf0HcdPa2jhAtH5SJxrwQCd08WOLuB+Z8DxAu3n4uOe4iqY6eLBrLiq1yz25PgmlZMEhWrVPgXf9Cpf+QWlW2rxKnClkLdfUyLNx39gFR1eLu6dDfJea8BLEGviPjeQH+DE7PUp758VKflHvqou2Krr+8mwhDjUVjiqG5Zw4"
+  "serial": 27,
+  "version": "2026-12-27_1354",
+  "size": 1651622168,
+  "index": "index/2026-12-27_1354.bin",
+  "index_sha256": "79dfcab1dc6f1fc0d521d8d562a697161226c898b742da9be410c85d64e00264",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1354/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Online: two causes for \"the PCs no longer agree\" are fixed. Both players need this version.\nSoldiers no longer lie down while they throw a grenade.",
+  "sig": "Kq9DWmhWgnJS72WgGZutGCeaGGbM6I5FRFyedYaVgZZdQ+WvkEgdRSHdtSxq6jR9T4VhAkifJ87yh+Si8MkXcI/7mdkMCPMqEJJJR05T4K7t7vFX5EGD2crAjjTYspqUo7rISHsnrF4wUIs+RMaxI0sVkoedGiVM09netGWhTOmBEbffPW8rgfQUo7xX5SQ3vRWjI+8wiFCAFp08z/qW9Ga6YVoerKDRZzDio/JjUblC32R3bW1JbC7C4agxbNXcLUOpvlYntbR7TvMabqvLnww6IJeaO/J/1vQx69MLjcAJv12xo2CGMbJGcjUEQs5G5Qp3rd7JXATKiz0KF/Fef2tU10HpA+TmcTUKIF4uId0wM/F5iKOlYTAXOsjulSDmWmIachQjVfc4V5bm/f2L2HtF95uiw/wBYniiiDPOfOAsXR/VcPMxYFvUIwYU88GbZ83yz8EX/0SyvZUHVh2muOr+WVn5H8JYCNW0HiIXsSqHQ/No6fyogml9osz9HINB"
 }
