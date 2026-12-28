@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 34,
-  "version": "2026-12-27_2343",
-  "size": 1686525736,
-  "index": "index/2026-12-27_2343.bin",
-  "index_sha256": "b7cbae93c8d9d2159ae77cd062b101486567582c2835c107c47833b932e7fcd4",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_2343/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "- Late matches run several times faster: a 2 v 2 with four computer players and about 480 units went from about 11 to about 77 frames a second in the fighting on our test PC\n- The game no longer freezes for a moment every few seconds late in matches against computer players",
-  "sig": "cZwCKnIjUmP91GSg66ywMWRGKzuIuQno+mcZtUh2FKlk2RjFk+Xb90N0RiFc1/91Lvyjk0xjwEoA1f29a6kMB/hBZ+5wN29fogIixegEblVF/HdcSjlM0KtfgoRIGM7UiRPbs5ZWhlXpJPVXN0gg6mAkwPb+kGRU+k4p8mXvVvE5ghZ4TpsVC8ITks/2OwLGnOeHQz8szh2QgH+dwOksuoSG81qa8dYYKwksgt/RfoaFQjt/0AZy7vFkiqwCJY/L0lkwcAVoirrrYtPg7gawTkYYhhrvlbufVZdKk4IzgrRK8G98K7WqQC2sqXHcB/xZe2AHixM2RsaD0JHyUjTWUW1fQE4shKgFw8y4l12t1Dvux7oEcKgHHwnNNGHiu5xkbXd+LVT4B2RRFcnOOP911xDSiTo5Yk1WpUooH8TKeBAZZId1uICJmnHvPQOYKG33Mcs3398CGrBZIcHS6Dx/R3AtYMq7RrOEf7b0Dzvmaf1/pootHt8HTuF4OFXSPUAZ"
+  "serial": 35,
+  "version": "2026-12-28_0129",
+  "size": 1686513128,
+  "index": "index/2026-12-28_0129.bin",
+  "index_sha256": "c024d4c2da4831a8bc165cc793a00d8e407aa1c2dd231132203d538f9bc3089a",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_0129/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Embassies on River Valley, Crossroads and Highlands stand beside the road now, with a road or dirt track of their own and no concrete lot.\nA guard tower on high ground sees further, up to 135 m. An AT emplacement on high ground reaches further downhill, up to 151 m.\nConvoy trucks no longer cut through a house before a bridge.\nWorkers have their Delete button back on the economy page.",
+  "sig": "V5wffJfgNWpmV+W/IF0gT8cHkTZAg66IEDNEaNcCb2zx71KUEWXO6x3GWN3ypGOurPTStCW7+jtyhyJRRRLVK4TnEXQ7d3R6f1SWxE77QsLRAFqwFW3NLUANltPB1/VdZTUPRiYMfAYUjbbxJK21+EOKBjrICqjW/+7SVGpWjJcIw90PG510CJ7s5s8L+L6xaTicRaaZb8jj6w9nJTrUGNYD2LozEkL0zKMARyzGYabyC1xDHz7wa+bpnTRnTgbe8LbVeueYtYv+7twAn+d1Rv6PLBjYw/VKr6Lv9UiJiRLOA6DBRlmnc8Z5ELNzmI74UDPIpNxfkiYCPJRUlbk1s+12JVe6CwALFZJOur2c4td9Wl15eLtyBx8XfF/vNzCOiKP8AjoDIjWh7NVtcWvQ7Ml0gGgjyO+5yTZ74jV4h5HqOsYUQs1VbVe5PKlerL5rreHFNeefcjNXIyJL380l6GuTk4n/iDhhmrAwK3sOfMLrC969P2mi8HCjQSXIYwyI"
 }
