@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 31,
-  "version": "2026-12-27_1840",
-  "size": 1674622712,
-  "index": "index/2026-12-27_1840.bin",
-  "index_sha256": "21ec3dc56208bfc7a297e2aa565c846c82e9745681312cba85e69ea758732a7c",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1840/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "- Record your battles: press F6 to start and stop. The video is saved in your Videos folder, ready for YouTube\n- The game no longer stands still for a second or two when something shows up for the first time. The first start after this update prepares the graphics once (up to a minute)\n- Vehicles in a group keep the same speed and arrive together\n- Tanks and Humvees no longer drive into each other or through wrecks: wrecks are shoved aside and friends make room",
-  "sig": "g9OwOOu9W6AUQCdO1VNWX1j7b54iSfXFb7UkfnkA1jwNFuCP0rdp+VeCaDOdD0jmzOv3l3uI5av7qJivifd9Wjsaap7i1vSQ4pEXGpKmFFFRjdVNIaoLNd09S8iaw5LIre8UeFpyOO3L9SbzY+u29odno390elfls617o9sdPNdxH5rdkI1JkeGAME5Skv9VFbFadVVCnpqcuqZqKLbTp9qS/uKS0RR6TPrG8idqlQUQL3FdVkwWl4J9vLjru1kW2VLqwW0fhkF9U8aJmANBA53DrCOipJhaP454OKFtZ87qDygjosblvzx5hWwMrkRqyK6OJ5RznsqkQUjcLU/GPea9PdRBMuAhmzGjIWczjk1Q1boOv346KisDdwkoaGqzvnhI+rE2CBDmHQtnd94+O2Jix+QzVH1cn5c7r+pYYFPfoHmvZ/EaUWcC7UQcwaaslHgncO0pBWOXs3dt0poi+GN9LbrdG1Nrtt4JsbUwEOhp6O69ujKCDeezesJxjS9r"
+  "serial": 32,
+  "version": "2026-12-27_2213",
+  "size": 1686492504,
+  "index": "index/2026-12-27_2213.bin",
+  "index_sha256": "df39661881f4bd29e7e94edeb6b05931fa03f6c3a2e7b9000407fbd49e289eb5",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_2213/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "- Your units answer: click a soldier, a tank or a helicopter and it speaks, give an order and it confirms. Americans in English, Russians in Russian. Volume and off switch are in the options\n- Both sides\u0027 first workers now walk the same distance to their cows\n- The computer player builds its front base properly again on the new maps\n- Parked vehicles make room for others sooner\n- New pictures of the maps in the menus",
+  "sig": "Jg3MCmhEgGYTh7VQplfMO4SXm5Ki9542grMtFpj2EVVm8dbfKMvyjB+1v4HcxljRm65n7myelECYOI3HC27whgyUejiqPo+9ONNSdb56X2OUzlfLCt7dl6JmWQyZyx2TaBw7hsg4NNqyVv0S/B2uvAJesdu3L1vZ8l4bedz1PsmCjz43qX6UTOq+9Nr+8NFZEdfHdmkz6tKZZJRspgr7U8JoPDHcFz3LK4nuaspLfterpi8y1qujMg1jQ8/AgnHOFHZN9403y8Vuawlg51jt3mDndvJnvT6eGjUdU5u6FZLy9nhAHV7wt2Al0o1XlvdnI+1qP4pI7qx+xxs+BvUAsCnjfuMvYehn/Xi0LfJgy9eG8NNin4Xd27L6blE2PqUhiw8PU4IDrO9j5hh5WbJ7C6LqoBYuVFIRs29DbK/94+Mi8lK9Tk67v5fLh4uhAGUmU0pgfzT4ll9gohMAns/W7g9c2BDDd7fDxWbs5nndCozTNy8Uqbg21c2H2Qsdn8Mu"
 }
