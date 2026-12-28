@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 29,
-  "version": "2026-12-27_1616",
-  "size": 1652069928,
-  "index": "index/2026-12-27_1616.bin",
-  "index_sha256": "de88aa474d4ebc1fce3c466554232b3147cb777f744528dc241832ddf631e3ca",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1616/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "- Control group numbers now show on your units and buildings\n- No more bodies left sitting in wrecks\n- Soldiers lying down have their legs the right way round\n- Howitzer and AT crews move smoothly, no more jumping hands and feet\n- Fixed: online matches with computer players could say that the PCs no longer agree",
-  "sig": "V9W/2izphhagN57sxh0YBeQcNnS9ySYOSo5FmOBd1oIsiJe43CrEBPZy1LEEkl/sLb+mPDAbjrNMdyp2/aSWWPiZTJugzcRqdhvoj5BOcBKZ3oyqaHD/VznuUsmyQsW1+BN/asPeL2MwLe8c2R3vm2zi9rDQXpnxXvYrZYRwRTH8Jgax2wKX5VFBc1e/LZaP8Imo1w4PUZBiJQxTiiFD6npdcS2shMm59y/OKBQRag9D73pFY4X6RH5Iljzv1c8uUp84a6kAFg0c5xWAr75DWJd1TEYdxkoKoH/9jrTTspBm1p8W5km5XiYMKqJt2coDL6T95mm60iRXmFGYUdpDxcM3sBc5v1nCRnvCMa6WuPCc+YaBka2rSrR/MfGwKA9ZP9asWrgE93AHI3CwD1E5iuSzaJ8GFafqYTlGAEBw6mz2CTuoXgVLp/YsVMp6RlnjR9cSi6H7LJfXEX8mTVTWt0bgcNlQCT7iiNNNek5vSkhXkA1m/pvHr0bufsQp/Wmm"
+  "serial": 30,
+  "version": "2026-12-27_1757",
+  "size": 1674293864,
+  "index": "index/2026-12-27_1757.bin",
+  "index_sha256": "07726713e88d2a8d9b42475cdc7c3ca4c5b482880057ecaa60dbe25d7b7a088b",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1757/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "- New maps, medium and large: real hills, cities with squares and market stalls, better ground and water\n- Crossroads: small houses with yards along the ring road\n- A destroyed HQ now goes to rubble; a Forward HQ is rebuilt out of it\n- Soldiers no longer shoot through stairwell walls, clear a house floor by floor and don\u0027t blow themselves up with their own grenades\n- Soldiers knock the glass out of a window before they fire\n- Matches with four computer players run smoother\n- The AA vehicle no longer gets stuck between houses",
+  "sig": "dp1AmFwAFB5+T05N1vKTI7w1zMzG6VjYGmiyhqOfnzFh4FPdn1V+DbDuvP/Q/Vr191j+KoIV86C7TMNz8pv6AX41QW2TtA7GkQTEk8RUX0X7LLYtcinnRJF8e0Riov0VZiR++8Phms7aufGajb5L4yh1n6Vt7n4eqh97PRiH/fusqIwkMGWSJAHC4Wb4paqL/qAVVJePoM/3ZodmWjtqqcZlxJWsbZEPJeK3IOq5iPx6qrqqXhMpquQDaPd2D8ZMdjA/fmgvxoZJWRaSZm5oCL1k70klQNfCPgaTnHGi9A4b2jaN1SW3rdVI5ai/JBTG4PELLxZz9xHrktbuUxiIH3YkTVBcF7ggyCXftg/pfBInK8ybYoweoGeStVBXQ3WaHsQpxi0eLmo1oFQVa2ccLL6R/XDFA60kg5zluGda8G6gpXuDZmAbbj8ttpOBEy6eEtyPhO5UsIby7hYxdK+qfXwBTDmYkqnSHbcKjW2INXYFP2hAaDz+boUPtFoZzuS5"
 }
