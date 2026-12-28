@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 42,
-  "version": "2026-12-28_1324",
-  "size": 1689607544,
-  "index": "index/2026-12-28_1324.bin",
-  "index_sha256": "da0fd72a4c33dc5edaab6d5aad6dea9ff2abf6cfc83fea54153b6224fd136b58",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1324/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "The computer\u0027s levels are new: Recruit and Regular now build up slowly, attack later and with fewer troops, and no longer camp outside your base. Veteran and Hardened are a step easier too, and Elite is unchanged.\nMachine gunners always fire on full auto now and carry 900 rounds.\nHumvees with the normal machine gun reach as far as AT soldiers. Minigun Humvees reach a little less far, but still further than AT soldiers.\nAA vehicles are weak against infantry now, so infantry can hunt them.\nThe Little Bird\u0027s miniguns finally hit what they aim at.",
-  "sig": "Ia3PjBMzGSdxy1UpeKoC7V5kmZ7DLADSnS23/F24+LwkETjiCkx2g6CiGSD8N7hZAo4a69ZeoWhaxvrlTcImHtLrhdYJcH6AW+ucihMJ+4rRAwr39ZaU9Xc490a8R0a3rNAAH3hpbBr6gN09KuJ4lPkUvAikNMH8QZW9P32Y4C6/jWk3qaIGbVMaLlH6i5Kly/u92a9m6WJ/LjHF+SMSkUo3NvqrfsykmCQIVjQ2qQNCn5ikx2VWxMq0AINZ+qC6W4jisXZ7j69zn60jBYB6Zg4/La65UOpSPL4YBZr7YfE+zdGpHEuXbEraZPK0iEJrQEgSm04lV+YxTivjU188OkzLJjjygDAG/3+mq8yqvjwPv8Bk32kjBC1aKyVuAO8/uizsqMXvZ3Gpls1+1XlbV2XsuIinvh8BoJJ2hOq7mFGJmHiqdKku8dcYIG8ZpfXModk4src6PiR7T2n99KDcRADU/0FdVbArde85VOpQMSJ1RR/k5qnqrmMGQ/EZlLbS"
+  "serial": 43,
+  "version": "2026-12-28_1522",
+  "size": 1689623176,
+  "index": "index/2026-12-28_1522.bin",
+  "index_sha256": "9c65cf764fa49022ac3ce56dfed054883ac65974882f16bff47083a450eef94c",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1522/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "The two countries are different now. United States: trade convoys earn 20% more, helicopters are built 25% faster, Greenhouses cost 25% less, Armory upgrades cost 15% less.\nRussia: destroyed vehicles pay 40% instead of 25%, the T-90M is built 25% faster, hunting is 20% faster, Barracks and Garages cost 10% less and 20% less from minute 20 on.\nYou can switch the faction bonuses off when you set up a match.\nAT soldiers hold the launcher in their hands while they reload.\nThe Sgt. Stout gets out of a row of parked vehicles much faster.\nFewer short hitches in big battles.",
+  "sig": "mE3vZca/niLMZNJH9nOLC3+4UwEVyPE/E5EpS9JQcb8qaBiAk2o4OYg1Q6GJSkufR0htaVC+QQrNZF1ofXomMJymQnQY+y8hBUH42dhZoocGZ9lG6NCBwDJ0rRDUqovWdq786KeBi7E4cwaIftfwmrsvmIrzMJgWMThkCT91fV0OfIsEPi2XyetZBgkQj9NwCaszJZoZFkXYqWhNtxCtOfxY8X5as7HuF+1aJNKqJ+qg+Tfg92qs+OoT4HbFW0ABNuwNX3JGmEFrAPxFqPWCVKPIJLEXIJn8oJ6UpYBcO+rYRN3Ap2wHJFdmLquqU6Z6qZ0JjFWOO3kXeN+O16qChfeHTX+gMcUA4IcviE8ell5cyB/sDMpX7CHGtNYGzZtW6HxqzTW76VZf0jSB+3Jpf6S8ia1WbaXMYeCetHRAeY27Zii4+E9yq1qm49cgi+zjm10WIeH3qsJZaZe7hooVEuUnM7UQqF7i343ps6LUqd5n7qvh3Z8YjKh8+tgPWpF3"
 }
