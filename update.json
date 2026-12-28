@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 35,
-  "version": "2026-12-28_0129",
-  "size": 1686513128,
-  "index": "index/2026-12-28_0129.bin",
-  "index_sha256": "c024d4c2da4831a8bc165cc793a00d8e407aa1c2dd231132203d538f9bc3089a",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_0129/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Embassies on River Valley, Crossroads and Highlands stand beside the road now, with a road or dirt track of their own and no concrete lot.\nA guard tower on high ground sees further, up to 135 m. An AT emplacement on high ground reaches further downhill, up to 151 m.\nConvoy trucks no longer cut through a house before a bridge.\nWorkers have their Delete button back on the economy page.",
-  "sig": "V5wffJfgNWpmV+W/IF0gT8cHkTZAg66IEDNEaNcCb2zx71KUEWXO6x3GWN3ypGOurPTStCW7+jtyhyJRRRLVK4TnEXQ7d3R6f1SWxE77QsLRAFqwFW3NLUANltPB1/VdZTUPRiYMfAYUjbbxJK21+EOKBjrICqjW/+7SVGpWjJcIw90PG510CJ7s5s8L+L6xaTicRaaZb8jj6w9nJTrUGNYD2LozEkL0zKMARyzGYabyC1xDHz7wa+bpnTRnTgbe8LbVeueYtYv+7twAn+d1Rv6PLBjYw/VKr6Lv9UiJiRLOA6DBRlmnc8Z5ELNzmI74UDPIpNxfkiYCPJRUlbk1s+12JVe6CwALFZJOur2c4td9Wl15eLtyBx8XfF/vNzCOiKP8AjoDIjWh7NVtcWvQ7Ml0gGgjyO+5yTZ74jV4h5HqOsYUQs1VbVe5PKlerL5rreHFNeefcjNXIyJL380l6GuTk4n/iDhhmrAwK3sOfMLrC969P2mi8HCjQSXIYwyI"
+  "serial": 36,
+  "version": "2026-12-28_0300",
+  "size": 1689305672,
+  "index": "index/2026-12-28_0300.bin",
+  "index_sha256": "f369f9e85e553e32d9ffe080e4fc8e16336102a43f068588166e948d4b9a3ff2",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_0300/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "The cities came alive: hedges, gardens, playgrounds, parks, markets, garages and parked cars fill the gaps between the buildings. Cars and trees are real cover.\nSmall houses with yards stand on the outskirts of River Valley and Highlands.\nNo more rows of the same church or tower on the large maps.\nThe picture costs your processor less in big battles.",
+  "sig": "kp8JnEzDupD5MhJ8Ztuuz87sZL3xwXd1riLlpHnwke1bHIUqaNGpYQMGbKVoYUe3wfndZZ+Vq8RZ1DO2aGn2Z8KtpfcfOtPw5SrXOw01jL7G+FEpRnFj4zjbTbf8jZRwcxQtuQ3OOzh9sB1gr+0dTbmDtCi3KeG9DQ8gZJhoRR0pewxVGgRxcQkOElucUDRA77IKsQumNjNrT1mwMWPYlUdRsFGQgEK/50jqo4FSReknm6p1R16SyJ++6RIQMyeg+CnrXbe5cbtMR+ERnhw7/mTc2egLT96xdkUdTwugq7ykcGj2iDgmWAKMyIU5iRkrQoRlNqUT6hvXeQ4NLI6/8yFjnYzhMR4g0VsTvSwpVVl6Uaan0rsNHVaahaTnks+X8M15bQLySUVZlUwGUqRlZtqsFo+ULAjUWRCYgC3GZ3TMzMSb+dQKQY4dNB+U0FX/stqpo1yMBn9qrShqvSly8WSy8/ZHxvNUraDwJLKn9Z6H2Gj9moZJEMAnaBiPIN0P"
 }
