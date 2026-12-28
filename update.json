@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 38,
-  "version": "2026-12-28_0858",
-  "size": 1689476952,
-  "index": "index/2026-12-28_0858.bin",
-  "index_sha256": "acd2f299ba3fc0ccc47161d8fcbfa02978ac3a5468cdcbecac8cb67e4442a4bb",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_0858/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New order Patrol (P): click a place and your units go there and back, again and again, and fight what they meet.\nHold Shift and click more points for a route of any shape; click its first point again to make it a loop. It works on the tactical map too.\nSelect units on patrol and hold Shift to see their route: drag its points, click to add new ones, right-click a point to remove it.\nSet Drop-off Point for every loaded transport: it goes there, everybody gets out, then it waits. The point shows on the ground and on the maps, a group spreads out, and a blocked spot means the nearest free place.\nH",
-  "sig": "Z52SSOqL2EwRQP0C7xvjvWMG0p4pMZ8+3XotdBNvTPMo2GxTRS+0DKme3Q9XakvJpLUZ4DNcWnozRQZKci0mTTmZe9J29Zi9fQUdoj8aCSlu1cqiv3ZgmhIhtWtUcoC0bS15IfALs6axRnq9HsijbZw3gqAReHrTJDBoMzWySUci2Lan9djb/O5lrTgwglUKWeBddTv96nZ+KJE7Cs+R93AxF1aOXMKmJGBl72tJ7RDWAyYvzVQqOzsKkKf0jASblNeDHrJaR18X/keVoVDPewoRd0oJLzUFOO9KsT9ytO3IJpNuKSH570EfRKoP54hIBLRAztsv0uRh1GfsyLf4+MFHkX3cGcbA0DKnIEt0VLFzEkY+G3K3SjHB0nIV1hAYj67SsSB7uGzuyu7hElj8rq646Eut8EFpbO3+MiZf+PYZ41yzIumb8KT4vEE04erzdRupBtRb/JDmMqP0KyWtmzhSHDQ3MAJvdrkmaEOpBfiBDR+T8Y9r+ssz3/2vZKEW"
+  "serial": 39,
+  "version": "2026-12-28_1014",
+  "size": 1689524888,
+  "index": "index/2026-12-28_1014.bin",
+  "index_sha256": "5552b2f1c1a82497c78fddc2baaffcdfed7235ee4225300d4cd86255bbcb55de",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1014/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Big battles cost your processor less again: with 600 units on the map each step of the game takes about an eighth less time.",
+  "sig": "grmSuoSgO9DygN6tQ2Nxwcl4BAOTTea98YIHMPsMOEWhtxuIWSXpur4EOOtRmKOWC5SDN08irNPelmYUd/6wTIv0h3EWoBcaC4qfTcFgzS4B43fEw6ifjR+mzftXptIHsu/Awpwyja6WSe2a+evJsQoU0VYPXDggl4DB0dDGWoCznLM1cUo0W56slbYy19pZlI7aGBQ/7pzHl71gkp3wcsP7zt0w+bL0VPQs74H94b6e72li9tN2tVt0d0l4/bqjHvaN1en+3e9+P1qU5sCyCFGOLtYyWtNIIMdJW2Lwzc2ZFjKM7xuX4dkWWKs+GQYiAUP1QTo8bKrHwuNbzC/CX4f9BVKafnuye7tKQR7LbaFcvVIVBkT9bieBFG+ZCBQhgHxOYOfWY1kbcxg/JN3R1MxmMqdsKuwXJiRgvX4nhQrDhr61pAglKMO/FYE67lEcsED7+7X7Dq9wDj4Pl2XIu2uZTXP0A/vbR8FXcOo6Qmg+Sok0zX2s35+/9wolJ7yz"
 }
