@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 30,
-  "version": "2026-12-27_1757",
-  "size": 1674293864,
-  "index": "index/2026-12-27_1757.bin",
-  "index_sha256": "07726713e88d2a8d9b42475cdc7c3ca4c5b482880057ecaa60dbe25d7b7a088b",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1757/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "- New maps, medium and large: real hills, cities with squares and market stalls, better ground and water\n- Crossroads: small houses with yards along the ring road\n- A destroyed HQ now goes to rubble; a Forward HQ is rebuilt out of it\n- Soldiers no longer shoot through stairwell walls, clear a house floor by floor and don\u0027t blow themselves up with their own grenades\n- Soldiers knock the glass out of a window before they fire\n- Matches with four computer players run smoother\n- The AA vehicle no longer gets stuck between houses",
-  "sig": "dp1AmFwAFB5+T05N1vKTI7w1zMzG6VjYGmiyhqOfnzFh4FPdn1V+DbDuvP/Q/Vr191j+KoIV86C7TMNz8pv6AX41QW2TtA7GkQTEk8RUX0X7LLYtcinnRJF8e0Riov0VZiR++8Phms7aufGajb5L4yh1n6Vt7n4eqh97PRiH/fusqIwkMGWSJAHC4Wb4paqL/qAVVJePoM/3ZodmWjtqqcZlxJWsbZEPJeK3IOq5iPx6qrqqXhMpquQDaPd2D8ZMdjA/fmgvxoZJWRaSZm5oCL1k70klQNfCPgaTnHGi9A4b2jaN1SW3rdVI5ai/JBTG4PELLxZz9xHrktbuUxiIH3YkTVBcF7ggyCXftg/pfBInK8ybYoweoGeStVBXQ3WaHsQpxi0eLmo1oFQVa2ccLL6R/XDFA60kg5zluGda8G6gpXuDZmAbbj8ttpOBEy6eEtyPhO5UsIby7hYxdK+qfXwBTDmYkqnSHbcKjW2INXYFP2hAaDz+boUPtFoZzuS5"
+  "serial": 31,
+  "version": "2026-12-27_1840",
+  "size": 1674622712,
+  "index": "index/2026-12-27_1840.bin",
+  "index_sha256": "21ec3dc56208bfc7a297e2aa565c846c82e9745681312cba85e69ea758732a7c",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_1840/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "- Record your battles: press F6 to start and stop. The video is saved in your Videos folder, ready for YouTube\n- The game no longer stands still for a second or two when something shows up for the first time. The first start after this update prepares the graphics once (up to a minute)\n- Vehicles in a group keep the same speed and arrive together\n- Tanks and Humvees no longer drive into each other or through wrecks: wrecks are shoved aside and friends make room",
+  "sig": "g9OwOOu9W6AUQCdO1VNWX1j7b54iSfXFb7UkfnkA1jwNFuCP0rdp+VeCaDOdD0jmzOv3l3uI5av7qJivifd9Wjsaap7i1vSQ4pEXGpKmFFFRjdVNIaoLNd09S8iaw5LIre8UeFpyOO3L9SbzY+u29odno390elfls617o9sdPNdxH5rdkI1JkeGAME5Skv9VFbFadVVCnpqcuqZqKLbTp9qS/uKS0RR6TPrG8idqlQUQL3FdVkwWl4J9vLjru1kW2VLqwW0fhkF9U8aJmANBA53DrCOipJhaP454OKFtZ87qDygjosblvzx5hWwMrkRqyK6OJ5RznsqkQUjcLU/GPea9PdRBMuAhmzGjIWczjk1Q1boOv346KisDdwkoaGqzvnhI+rE2CBDmHQtnd94+O2Jix+QzVH1cn5c7r+pYYFPfoHmvZ/EaUWcC7UQcwaaslHgncO0pBWOXs3dt0poi+GN9LbrdG1Nrtt4JsbUwEOhp6O69ujKCDeezesJxjS9r"
 }
