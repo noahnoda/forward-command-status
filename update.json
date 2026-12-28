@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 40,
-  "version": "2026-12-28_1114",
-  "size": 1689525224,
-  "index": "index/2026-12-28_1114.bin",
-  "index_sha256": "360ee4a03c6ee56e000ea5ac04e67e17917331639b4aff4599faf14bfbe4e741",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1114/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Health bars on the battlefield have their player\u0027s color now: you see at a glance whose unit it is. In the selection panel they stay green, yellow and red.",
-  "sig": "WhEswx7R3WYddhPesvqVriQcuiGvmzdgrP3QCQ7IMK9+sUdI7X7dq370J1rRWyPMsBmjzt72UuSujd8IzRPtgQxyyGbp87QxRIhfd4R2E7lHMSPap1+NoIEswtya8J59FNnc6m7csO9Vhf1YRmc44dFYXVRaqRiEYssHVLH0sdFoeyST459nxXnPxjTzJUMlUAIe9XtCLSCMh7WE/UzDHHSYJNBc40SKIxK+YkeG/Yq3MCbnSgQQ4zVQ5sWZhsmf5/t1gnpmm8TI6GKCiaiMujDMOfv1Uf42DPZW8rXypSXNfbkHKIrsGS08/ndkfWsJhOli9MIUr9gUIGmvXnMAuVEabbKmwCac29H8g1Ncq603Lz0fv0TkUBRmDCt0dxR1BqRCM1dm4DOwtMiLUL43Rn0rqr5yybjH1dF9MiNf36MlILySj/eF0nVmuukMKjGpALh6s404usEwbS69hl/BnSRQuNb0dxefYPADDtND6BMnMgvmQL63EFWn9dXeKQd8"
+  "serial": 41,
+  "version": "2026-12-28_1304",
+  "size": 1689595448,
+  "index": "index/2026-12-28_1304.bin",
+  "index_sha256": "b0a45a7910a63692f0d5cd1f1b0113825ac4e7fadfe15175401d99da638cb18c",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1304/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Big battles got lighter once more: medics, men in houses, vehicles in a crowd and buildings cost your processor less.\nThe American anti-air vehicle no longer turns on the spot, and its gun kicks back properly again.",
+  "sig": "aBtnJ7SIBmVloPIHf/M29LjXCsgixKZRafn+oTqTAxwE46ui+YBUi9TeNCeagK3PIrZBJ/yTOe7OJQL/tcSVnfml2HY8MGKSFRVKYtJAfkhAnmPaa7FBymaVOzbXMQe3P9q0fegTTFF+Kurf5omB/fju4IEVnxdUiga2qwANE+/6n+yNf9RIJoyQVM04xk36sqh2kEOdOjGaWFCG5nY7zXVkNKZxhU2n+Cg+X20KM7nNchvgfmkoQjiKOAZZjfILxyTmJVJ4Rg24QPomz5tbgIuZWmLneUPPsORdtrQkUx0PTs4hLwLziQtwq3OvUIgi9niYbyoiAf+Scz7slTzqieQ+Os7vAP/Qp/3DlXHeCPB5Wu0WK3trONpaArBm4mvv8bMERhsDN8Uh0rWeX2mIfhhyEAXxW9MHVm+pVnyVcTxv/7bMK2H0+zgnEfMRstFhsAjz0E5NwEbec/jwLEDUNhx17x0vsKyQ3jzTSgnYXQXhoHTAuT05rg/UF4SLTn6o"
 }
