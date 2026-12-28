@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 37,
-  "version": "2026-12-28_0556",
-  "size": 1689427992,
-  "index": "index/2026-12-28_0556.bin",
-  "index_sha256": "35a3cc18c6ea1c3d2c8a2538002fb521190e8acdee1ad7f3c00a2d88ef1dfdfb",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_0556/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Big battles run much smoother: about 140 instead of 95 pictures a second over a late base and 125 instead of 77 in a big fight (2 v 2 with four AIs, about 450 units, Ultra).\nThe work of each game step is spread over several pictures, so there are far fewer little stutters.",
-  "sig": "S1g1sp8VcI8MKDZfLIZ/IQHGbj/PL0nNU0vZEOhMPQQikD/U3H1SDGwqgVpSaLQT2mrAARNstmBncrG78KmlgDEFU2BUlBU6ntUL44sxYXsbSriJmbHCbAFHq1lsHQToBbJpoJ1yIVkh1cYddav49EXfjT6fYWXMYrxBU3+ipOT39P+Pbw+WyXOLYMvW9M7TuSfq/2Ruyz4E3V2SA267/9QjN5MD6NKuaZuNT+7IXD850HJJfFrXYVBSB0RIVW4kIcZTjawBo4bBcEFlO2vKNkc5MzlI4Hg3H3vWmg3oAZApGHdR2sLs3P+IuMbuO7hgdd2sGTUUwcugpiQmcVkDZpYZqloUDzHOaeCvIuOKwyHPG5sRfE8MvklfVLI/6D5OZGhA4cpRhqsxMCTPT1MGytJtgFztUDhdPPR0TAF/Y41JgxKtCW6w77RdsCJ03k2gqG5TJUUT73r3x4lx/iLRL8/23VSV248qonKm3zc1F57ilmyu9i9Q8H4iOQ50hTZq"
+  "serial": 38,
+  "version": "2026-12-28_0858",
+  "size": 1689476952,
+  "index": "index/2026-12-28_0858.bin",
+  "index_sha256": "acd2f299ba3fc0ccc47161d8fcbfa02978ac3a5468cdcbecac8cb67e4442a4bb",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_0858/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New order Patrol (P): click a place and your units go there and back, again and again, and fight what they meet.\nHold Shift and click more points for a route of any shape; click its first point again to make it a loop. It works on the tactical map too.\nSelect units on patrol and hold Shift to see their route: drag its points, click to add new ones, right-click a point to remove it.\nSet Drop-off Point for every loaded transport: it goes there, everybody gets out, then it waits. The point shows on the ground and on the maps, a group spreads out, and a blocked spot means the nearest free place.\nH",
+  "sig": "Z52SSOqL2EwRQP0C7xvjvWMG0p4pMZ8+3XotdBNvTPMo2GxTRS+0DKme3Q9XakvJpLUZ4DNcWnozRQZKci0mTTmZe9J29Zi9fQUdoj8aCSlu1cqiv3ZgmhIhtWtUcoC0bS15IfALs6axRnq9HsijbZw3gqAReHrTJDBoMzWySUci2Lan9djb/O5lrTgwglUKWeBddTv96nZ+KJE7Cs+R93AxF1aOXMKmJGBl72tJ7RDWAyYvzVQqOzsKkKf0jASblNeDHrJaR18X/keVoVDPewoRd0oJLzUFOO9KsT9ytO3IJpNuKSH570EfRKoP54hIBLRAztsv0uRh1GfsyLf4+MFHkX3cGcbA0DKnIEt0VLFzEkY+G3K3SjHB0nIV1hAYj67SsSB7uGzuyu7hElj8rq646Eut8EFpbO3+MiZf+PYZ41yzIumb8KT4vEE04erzdRupBtRb/JDmMqP0KyWtmzhSHDQ3MAJvdrkmaEOpBfiBDR+T8Y9r+ssz3/2vZKEW"
 }
