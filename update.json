@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 33,
-  "version": "2026-12-27_2232",
-  "size": 1686492520,
-  "index": "index/2026-12-27_2232.bin",
-  "index_sha256": "414127e676d4e985d71344d2f6448451393ecc94484e5bf748a1c7c77965f66c",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_2232/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "- Fixed: howitzers packed up after every shot when ordered to attack. They stay set up and keep firing again",
-  "sig": "JTA4MXbgiMCRXPRO2VOw/VZLNaEN/UqugYU05LtKQfzusuybAAnnQJGqsdhG2aoxx9oHRhigq+RUNxNiB3O+VI/EldbgVwJs4htR8LHzisrkflYDazcqzRPagtCRHjQkSWRcmce9weL2AblLvLOOZfq/VA06SDrOmapEeR+fF5SiynPa4bTXjMtkMIPwEIE8plZLJsCq3EPcvM6JPJl4alZaelJHWWNETMZPY1QkTU93aY7rWKKRKqbK/zMXR7Y4kWSuYaK7sqyUsX4WXt9fNm8yxyAjhzQBqtJdgILZEeJTeu+wW3vTcLgPXspBVcUtRGIjcB523xwpsqrrco3NAP8aaXreeUtygunpBPk2dx1EAAZ3mGdOLoimhR41cN/UEItYn3dJDlVgZtIuJWh7ekbfV4TsiwmL7x0JyVVJts+dfeoB4SLSD+RAaMSn6dbWU9lwBbZZWgDIx1cLnnUCXk0B4th5TDK3OMALi+6UMao8i8vZdYgwL8R87PEVB7XO"
+  "serial": 34,
+  "version": "2026-12-27_2343",
+  "size": 1686525736,
+  "index": "index/2026-12-27_2343.bin",
+  "index_sha256": "b7cbae93c8d9d2159ae77cd062b101486567582c2835c107c47833b932e7fcd4",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_2343/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "- Late matches run several times faster: a 2 v 2 with four computer players and about 480 units went from about 11 to about 77 frames a second in the fighting on our test PC\n- The game no longer freezes for a moment every few seconds late in matches against computer players",
+  "sig": "cZwCKnIjUmP91GSg66ywMWRGKzuIuQno+mcZtUh2FKlk2RjFk+Xb90N0RiFc1/91Lvyjk0xjwEoA1f29a6kMB/hBZ+5wN29fogIixegEblVF/HdcSjlM0KtfgoRIGM7UiRPbs5ZWhlXpJPVXN0gg6mAkwPb+kGRU+k4p8mXvVvE5ghZ4TpsVC8ITks/2OwLGnOeHQz8szh2QgH+dwOksuoSG81qa8dYYKwksgt/RfoaFQjt/0AZy7vFkiqwCJY/L0lkwcAVoirrrYtPg7gawTkYYhhrvlbufVZdKk4IzgrRK8G98K7WqQC2sqXHcB/xZe2AHixM2RsaD0JHyUjTWUW1fQE4shKgFw8y4l12t1Dvux7oEcKgHHwnNNGHiu5xkbXd+LVT4B2RRFcnOOP911xDSiTo5Yk1WpUooH8TKeBAZZId1uICJmnHvPQOYKG33Mcs3398CGrBZIcHS6Dx/R3AtYMq7RrOEf7b0Dzvmaf1/pootHt8HTuF4OFXSPUAZ"
 }
