@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 36,
-  "version": "2026-12-28_0300",
-  "size": 1689305672,
-  "index": "index/2026-12-28_0300.bin",
-  "index_sha256": "f369f9e85e553e32d9ffe080e4fc8e16336102a43f068588166e948d4b9a3ff2",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_0300/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "The cities came alive: hedges, gardens, playgrounds, parks, markets, garages and parked cars fill the gaps between the buildings. Cars and trees are real cover.\nSmall houses with yards stand on the outskirts of River Valley and Highlands.\nNo more rows of the same church or tower on the large maps.\nThe picture costs your processor less in big battles.",
-  "sig": "kp8JnEzDupD5MhJ8Ztuuz87sZL3xwXd1riLlpHnwke1bHIUqaNGpYQMGbKVoYUe3wfndZZ+Vq8RZ1DO2aGn2Z8KtpfcfOtPw5SrXOw01jL7G+FEpRnFj4zjbTbf8jZRwcxQtuQ3OOzh9sB1gr+0dTbmDtCi3KeG9DQ8gZJhoRR0pewxVGgRxcQkOElucUDRA77IKsQumNjNrT1mwMWPYlUdRsFGQgEK/50jqo4FSReknm6p1R16SyJ++6RIQMyeg+CnrXbe5cbtMR+ERnhw7/mTc2egLT96xdkUdTwugq7ykcGj2iDgmWAKMyIU5iRkrQoRlNqUT6hvXeQ4NLI6/8yFjnYzhMR4g0VsTvSwpVVl6Uaan0rsNHVaahaTnks+X8M15bQLySUVZlUwGUqRlZtqsFo+ULAjUWRCYgC3GZ3TMzMSb+dQKQY4dNB+U0FX/stqpo1yMBn9qrShqvSly8WSy8/ZHxvNUraDwJLKn9Z6H2Gj9moZJEMAnaBiPIN0P"
+  "serial": 37,
+  "version": "2026-12-28_0556",
+  "size": 1689427992,
+  "index": "index/2026-12-28_0556.bin",
+  "index_sha256": "35a3cc18c6ea1c3d2c8a2538002fb521190e8acdee1ad7f3c00a2d88ef1dfdfb",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_0556/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Big battles run much smoother: about 140 instead of 95 pictures a second over a late base and 125 instead of 77 in a big fight (2 v 2 with four AIs, about 450 units, Ultra).\nThe work of each game step is spread over several pictures, so there are far fewer little stutters.",
+  "sig": "S1g1sp8VcI8MKDZfLIZ/IQHGbj/PL0nNU0vZEOhMPQQikD/U3H1SDGwqgVpSaLQT2mrAARNstmBncrG78KmlgDEFU2BUlBU6ntUL44sxYXsbSriJmbHCbAFHq1lsHQToBbJpoJ1yIVkh1cYddav49EXfjT6fYWXMYrxBU3+ipOT39P+Pbw+WyXOLYMvW9M7TuSfq/2Ruyz4E3V2SA267/9QjN5MD6NKuaZuNT+7IXD850HJJfFrXYVBSB0RIVW4kIcZTjawBo4bBcEFlO2vKNkc5MzlI4Hg3H3vWmg3oAZApGHdR2sLs3P+IuMbuO7hgdd2sGTUUwcugpiQmcVkDZpYZqloUDzHOaeCvIuOKwyHPG5sRfE8MvklfVLI/6D5OZGhA4cpRhqsxMCTPT1MGytJtgFztUDhdPPR0TAF/Y41JgxKtCW6w77RdsCJ03k2gqG5TJUUT73r3x4lx/iLRL8/23VSV248qonKm3zc1F57ilmyu9i9Q8H4iOQ50hTZq"
 }
