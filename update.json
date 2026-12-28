@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 43,
-  "version": "2026-12-28_1522",
-  "size": 1689623176,
-  "index": "index/2026-12-28_1522.bin",
-  "index_sha256": "9c65cf764fa49022ac3ce56dfed054883ac65974882f16bff47083a450eef94c",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1522/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "The two countries are different now. United States: trade convoys earn 20% more, helicopters are built 25% faster, Greenhouses cost 25% less, Armory upgrades cost 15% less.\nRussia: destroyed vehicles pay 40% instead of 25%, the T-90M is built 25% faster, hunting is 20% faster, Barracks and Garages cost 10% less and 20% less from minute 20 on.\nYou can switch the faction bonuses off when you set up a match.\nAT soldiers hold the launcher in their hands while they reload.\nThe Sgt. Stout gets out of a row of parked vehicles much faster.\nFewer short hitches in big battles.",
-  "sig": "mE3vZca/niLMZNJH9nOLC3+4UwEVyPE/E5EpS9JQcb8qaBiAk2o4OYg1Q6GJSkufR0htaVC+QQrNZF1ofXomMJymQnQY+y8hBUH42dhZoocGZ9lG6NCBwDJ0rRDUqovWdq786KeBi7E4cwaIftfwmrsvmIrzMJgWMThkCT91fV0OfIsEPi2XyetZBgkQj9NwCaszJZoZFkXYqWhNtxCtOfxY8X5as7HuF+1aJNKqJ+qg+Tfg92qs+OoT4HbFW0ABNuwNX3JGmEFrAPxFqPWCVKPIJLEXIJn8oJ6UpYBcO+rYRN3Ap2wHJFdmLquqU6Z6qZ0JjFWOO3kXeN+O16qChfeHTX+gMcUA4IcviE8ell5cyB/sDMpX7CHGtNYGzZtW6HxqzTW76VZf0jSB+3Jpf6S8ia1WbaXMYeCetHRAeY27Zii4+E9yq1qm49cgi+zjm10WIeH3qsJZaZe7hooVEuUnM7UQqF7i343ps6LUqd5n7qvh3Z8YjKh8+tgPWpF3"
+  "serial": 44,
+  "version": "2026-12-28_1621",
+  "size": 1689626520,
+  "index": "index/2026-12-28_1621.bin",
+  "index_sha256": "b2b4fb00e22c13a125aec057f6afb227aaad5141f51042fa6c1ee170e6de9e23",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1621/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Machine gunners suppress: infantry within 3 m of their fire ducks, moves 30% slower and hits 40% less often for 1.5 seconds. A small yellow mark shows who is suppressed.\nSuppression only works while the gunner stands still, and vehicles don\u0027t care. Come from the side to beat him.",
+  "sig": "CiEJwxSGPz2rEgucSemg5mfpEBTeuENXQDr/gQPR5HV2aLcVvDvMN7cc4qGOLKdCaCggCXlsbl2wFIOlYg2Ms92k6rs5QHwygv2YYoqji2c/AaD9ooGqlrWZjh3kqWQ6SQQRlz9e3SqjLOTf9A+PUYaUTDgVIwaX1+Fb/bKGp+mPER6tbXThCdLCc+w4QcSFbvIKEU8d2sKcblOJBXX9HlhutZrJnD7iIz3dKJTcAiNcRqZ/pe5HkAUQTknIaRrctP5B5oXerwXNjPFuaXLqNDokWtMPLDYGiaPq7iuS+5sUj1+9Z1BX0TNhmT0mX6XdXiRrY7QKA7IdZ7OP/LQvev9cHBVpUesXqulVjdGirw/+pkFKgwnU3F/DoEDy3okaRNHvVEUWTZlvVDAlbHTWuytXvt2GeAgeQ2zWNexP1HbT5Xt/XmxILNtv9FMEr4iQXDPwmHl3KTMGrxqO0StQgaQcxXvHDRuFmyFlFnU3OD3cEkQonAbToA1W+Qm3StLP"
 }
