@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 41,
-  "version": "2026-12-28_1304",
-  "size": 1689595448,
-  "index": "index/2026-12-28_1304.bin",
-  "index_sha256": "b0a45a7910a63692f0d5cd1f1b0113825ac4e7fadfe15175401d99da638cb18c",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1304/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Big battles got lighter once more: medics, men in houses, vehicles in a crowd and buildings cost your processor less.\nThe American anti-air vehicle no longer turns on the spot, and its gun kicks back properly again.",
-  "sig": "aBtnJ7SIBmVloPIHf/M29LjXCsgixKZRafn+oTqTAxwE46ui+YBUi9TeNCeagK3PIrZBJ/yTOe7OJQL/tcSVnfml2HY8MGKSFRVKYtJAfkhAnmPaa7FBymaVOzbXMQe3P9q0fegTTFF+Kurf5omB/fju4IEVnxdUiga2qwANE+/6n+yNf9RIJoyQVM04xk36sqh2kEOdOjGaWFCG5nY7zXVkNKZxhU2n+Cg+X20KM7nNchvgfmkoQjiKOAZZjfILxyTmJVJ4Rg24QPomz5tbgIuZWmLneUPPsORdtrQkUx0PTs4hLwLziQtwq3OvUIgi9niYbyoiAf+Scz7slTzqieQ+Os7vAP/Qp/3DlXHeCPB5Wu0WK3trONpaArBm4mvv8bMERhsDN8Uh0rWeX2mIfhhyEAXxW9MHVm+pVnyVcTxv/7bMK2H0+zgnEfMRstFhsAjz0E5NwEbec/jwLEDUNhx17x0vsKyQ3jzTSgnYXQXhoHTAuT05rg/UF4SLTn6o"
+  "serial": 42,
+  "version": "2026-12-28_1324",
+  "size": 1689607544,
+  "index": "index/2026-12-28_1324.bin",
+  "index_sha256": "da0fd72a4c33dc5edaab6d5aad6dea9ff2abf6cfc83fea54153b6224fd136b58",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1324/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "The computer\u0027s levels are new: Recruit and Regular now build up slowly, attack later and with fewer troops, and no longer camp outside your base. Veteran and Hardened are a step easier too, and Elite is unchanged.\nMachine gunners always fire on full auto now and carry 900 rounds.\nHumvees with the normal machine gun reach as far as AT soldiers. Minigun Humvees reach a little less far, but still further than AT soldiers.\nAA vehicles are weak against infantry now, so infantry can hunt them.\nThe Little Bird\u0027s miniguns finally hit what they aim at.",
+  "sig": "Ia3PjBMzGSdxy1UpeKoC7V5kmZ7DLADSnS23/F24+LwkETjiCkx2g6CiGSD8N7hZAo4a69ZeoWhaxvrlTcImHtLrhdYJcH6AW+ucihMJ+4rRAwr39ZaU9Xc490a8R0a3rNAAH3hpbBr6gN09KuJ4lPkUvAikNMH8QZW9P32Y4C6/jWk3qaIGbVMaLlH6i5Kly/u92a9m6WJ/LjHF+SMSkUo3NvqrfsykmCQIVjQ2qQNCn5ikx2VWxMq0AINZ+qC6W4jisXZ7j69zn60jBYB6Zg4/La65UOpSPL4YBZr7YfE+zdGpHEuXbEraZPK0iEJrQEgSm04lV+YxTivjU188OkzLJjjygDAG/3+mq8yqvjwPv8Bk32kjBC1aKyVuAO8/uizsqMXvZ3Gpls1+1XlbV2XsuIinvh8BoJJ2hOq7mFGJmHiqdKku8dcYIG8ZpfXModk4src6PiR7T2n99KDcRADU/0FdVbArde85VOpQMSJ1RR/k5qnqrmMGQ/EZlLbS"
 }
