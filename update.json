@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 39,
-  "version": "2026-12-28_1014",
-  "size": 1689524888,
-  "index": "index/2026-12-28_1014.bin",
-  "index_sha256": "5552b2f1c1a82497c78fddc2baaffcdfed7235ee4225300d4cd86255bbcb55de",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1014/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Big battles cost your processor less again: with 600 units on the map each step of the game takes about an eighth less time.",
-  "sig": "grmSuoSgO9DygN6tQ2Nxwcl4BAOTTea98YIHMPsMOEWhtxuIWSXpur4EOOtRmKOWC5SDN08irNPelmYUd/6wTIv0h3EWoBcaC4qfTcFgzS4B43fEw6ifjR+mzftXptIHsu/Awpwyja6WSe2a+evJsQoU0VYPXDggl4DB0dDGWoCznLM1cUo0W56slbYy19pZlI7aGBQ/7pzHl71gkp3wcsP7zt0w+bL0VPQs74H94b6e72li9tN2tVt0d0l4/bqjHvaN1en+3e9+P1qU5sCyCFGOLtYyWtNIIMdJW2Lwzc2ZFjKM7xuX4dkWWKs+GQYiAUP1QTo8bKrHwuNbzC/CX4f9BVKafnuye7tKQR7LbaFcvVIVBkT9bieBFG+ZCBQhgHxOYOfWY1kbcxg/JN3R1MxmMqdsKuwXJiRgvX4nhQrDhr61pAglKMO/FYE67lEcsED7+7X7Dq9wDj4Pl2XIu2uZTXP0A/vbR8FXcOo6Qmg+Sok0zX2s35+/9wolJ7yz"
+  "serial": 40,
+  "version": "2026-12-28_1114",
+  "size": 1689525224,
+  "index": "index/2026-12-28_1114.bin",
+  "index_sha256": "360ee4a03c6ee56e000ea5ac04e67e17917331639b4aff4599faf14bfbe4e741",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1114/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Health bars on the battlefield have their player\u0027s color now: you see at a glance whose unit it is. In the selection panel they stay green, yellow and red.",
+  "sig": "WhEswx7R3WYddhPesvqVriQcuiGvmzdgrP3QCQ7IMK9+sUdI7X7dq370J1rRWyPMsBmjzt72UuSujd8IzRPtgQxyyGbp87QxRIhfd4R2E7lHMSPap1+NoIEswtya8J59FNnc6m7csO9Vhf1YRmc44dFYXVRaqRiEYssHVLH0sdFoeyST459nxXnPxjTzJUMlUAIe9XtCLSCMh7WE/UzDHHSYJNBc40SKIxK+YkeG/Yq3MCbnSgQQ4zVQ5sWZhsmf5/t1gnpmm8TI6GKCiaiMujDMOfv1Uf42DPZW8rXypSXNfbkHKIrsGS08/ndkfWsJhOli9MIUr9gUIGmvXnMAuVEabbKmwCac29H8g1Ncq603Lz0fv0TkUBRmDCt0dxR1BqRCM1dm4DOwtMiLUL43Rn0rqr5yybjH1dF9MiNf36MlILySj/eF0nVmuukMKjGpALh6s404usEwbS69hl/BnSRQuNb0dxefYPADDtND6BMnMgvmQL63EFWn9dXeKQd8"
 }
