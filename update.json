@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 32,
-  "version": "2026-12-27_2213",
-  "size": 1686492504,
-  "index": "index/2026-12-27_2213.bin",
-  "index_sha256": "df39661881f4bd29e7e94edeb6b05931fa03f6c3a2e7b9000407fbd49e289eb5",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_2213/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "- Your units answer: click a soldier, a tank or a helicopter and it speaks, give an order and it confirms. Americans in English, Russians in Russian. Volume and off switch are in the options\n- Both sides\u0027 first workers now walk the same distance to their cows\n- The computer player builds its front base properly again on the new maps\n- Parked vehicles make room for others sooner\n- New pictures of the maps in the menus",
-  "sig": "Jg3MCmhEgGYTh7VQplfMO4SXm5Ki9542grMtFpj2EVVm8dbfKMvyjB+1v4HcxljRm65n7myelECYOI3HC27whgyUejiqPo+9ONNSdb56X2OUzlfLCt7dl6JmWQyZyx2TaBw7hsg4NNqyVv0S/B2uvAJesdu3L1vZ8l4bedz1PsmCjz43qX6UTOq+9Nr+8NFZEdfHdmkz6tKZZJRspgr7U8JoPDHcFz3LK4nuaspLfterpi8y1qujMg1jQ8/AgnHOFHZN9403y8Vuawlg51jt3mDndvJnvT6eGjUdU5u6FZLy9nhAHV7wt2Al0o1XlvdnI+1qP4pI7qx+xxs+BvUAsCnjfuMvYehn/Xi0LfJgy9eG8NNin4Xd27L6blE2PqUhiw8PU4IDrO9j5hh5WbJ7C6LqoBYuVFIRs29DbK/94+Mi8lK9Tk67v5fLh4uhAGUmU0pgfzT4ll9gohMAns/W7g9c2BDDd7fDxWbs5nndCozTNy8Uqbg21c2H2Qsdn8Mu"
+  "serial": 33,
+  "version": "2026-12-27_2232",
+  "size": 1686492520,
+  "index": "index/2026-12-27_2232.bin",
+  "index_sha256": "414127e676d4e985d71344d2f6448451393ecc94484e5bf748a1c7c77965f66c",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-27_2232/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "- Fixed: howitzers packed up after every shot when ordered to attack. They stay set up and keep firing again",
+  "sig": "JTA4MXbgiMCRXPRO2VOw/VZLNaEN/UqugYU05LtKQfzusuybAAnnQJGqsdhG2aoxx9oHRhigq+RUNxNiB3O+VI/EldbgVwJs4htR8LHzisrkflYDazcqzRPagtCRHjQkSWRcmce9weL2AblLvLOOZfq/VA06SDrOmapEeR+fF5SiynPa4bTXjMtkMIPwEIE8plZLJsCq3EPcvM6JPJl4alZaelJHWWNETMZPY1QkTU93aY7rWKKRKqbK/zMXR7Y4kWSuYaK7sqyUsX4WXt9fNm8yxyAjhzQBqtJdgILZEeJTeu+wW3vTcLgPXspBVcUtRGIjcB523xwpsqrrco3NAP8aaXreeUtygunpBPk2dx1EAAZ3mGdOLoimhR41cN/UEItYn3dJDlVgZtIuJWh7ekbfV4TsiwmL7x0JyVVJts+dfeoB4SLSD+RAaMSn6dbWU9lwBbZZWgDIx1cLnnUCXk0B4th5TDK3OMALi+6UMao8i8vZdYgwL8R87PEVB7XO"
 }
