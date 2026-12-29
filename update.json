@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 48,
-  "version": "2026-12-28_2300",
-  "size": 1706702488,
-  "index": "index/2026-12-28_2300.bin",
-  "index_sha256": "baef42e83541a783d05e9d1ee0d6f38be8416d2d06304b648c071816d67465c0",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_2300/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New: the faction tree. Press F4 or click the flag in the resource bar to see every building, unit and upgrade of both countries by tier, with prices, strengths, weaknesses and each country\u0027s bonuses. You can also open it before you pick a country.",
-  "sig": "JN7tjOJ1lnQQzecDhiZ0yNf+d3XuNi8XZBCzRp3nUyljIMxtZzrlfEH+SkXOZapHdlrg5lPZ6qsFpRhHdkPm8TOXSPzB7oF5vXpODdJncBviKdIewmwozE9oLmkp5d7c0RyEfCKjZGPJY9irqHctqvA4NB6bhMUMLTnyeAUHBCQFP67JJRZa1cp3JfNuPEQ7XqBcRNIU36d+XFEC259XqxK1twNQmPBGcxtXHBQ/JbJKdvhviO0iII24q4rKxh+2Y84Rsekv0fXFslzPIgpFXkBy0dkyBUWmRHGLjehl8XK6rKCpn9T6TqHz7IIqsZiXFQqQijBKyr0QBZ7gN6QsuuCvLyaIsuU5t6DcvbQu/6Wbr+FL+iwBhk1xxSihWbxMKQB9KoZ0z82rw4SF1W/NX4bYc8e/g+o3hcef+K4jhKsmP3qNRaxxl3yb3mfdQ+a5WWc4VNUiNwjO5UgfdyG9cZmW/MbAnvvixNhrumjvkdKXrDm18ZYrRJDJOX8vZefc"
+  "serial": 49,
+  "version": "2026-12-29_0243",
+  "size": 1720024664,
+  "index": "index/2026-12-29_0243.bin",
+  "index_sha256": "5de5f918716751fb070307c8c0fd757d6bb943977e826c9cd4203b51c7aa0677",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_0243/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New: the United States and Russia play differently now (match option \"Faction bonuses\").\nUnited States: the Recon Drone (button on the Headquarters) scouts any spot for 12 seconds. The Javelin Soldier hits vehicles from 75 m. Pack Up lets you take down Guard Towers, Bunkers and Ammo Depots and get the price back.\nRussia: inflatable fake tanks, howitzers and AT emplacements fool the enemy. The Grad truck fires 40 rockets in one volley. Trenches can get roofs. Every Naval Infantryman carries one Shmel rocket that clears bunkers, trenches and rooms (key R, then click).\nEverything is in the factio",
+  "sig": "W8yzWzDTMMx6p0X50sEZzU7i3ZvgIFZZ0m3sIshqLUFqLXhbuYRv8Vrvc+IfaVSTGagAflgaZQPInS7Qdkc5wc++8lwD2KlBOXLDFQpjv1/BW/2F+g68NPSLWDjaCMqY0rMGgVsrUzFVrSDDSuzNS4983d0fbkC7jn9Bp+THwotrhpsOGrhIoFe34/a8CYPruHC8Hw/2huLzJdH/Rr50QZ4X0figMJjp8jHZGvm8jBgAYwakXREbW5nuUK0Gld9nqahMwpOATZaN+5xw08iymyFXO5sfnQN5I/Sjyx7eLlcd/vWAtqRpFOzrIcfjcrpZGF+ied6KPhv3GcZcje1k7idswUo9aV5o/S1yOEhUJ5yNarFirBfC5cllGiDEn8Epe/PxJKqslArhEhsQudByszElRGCR2Lz5UlqxCi2uUpJTj9bfpeTOpAKoF9MMr33aD9DfIdnqjPwI0ytHJUPke0T8HtnVR00JD9mZ6ack2Lp9XLu5oOqYDQ9xClGgIMEu"
 }
