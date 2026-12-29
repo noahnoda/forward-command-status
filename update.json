@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 44,
-  "version": "2026-12-28_1621",
-  "size": 1689626520,
-  "index": "index/2026-12-28_1621.bin",
-  "index_sha256": "b2b4fb00e22c13a125aec057f6afb227aaad5141f51042fa6c1ee170e6de9e23",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1621/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Machine gunners suppress: infantry within 3 m of their fire ducks, moves 30% slower and hits 40% less often for 1.5 seconds. A small yellow mark shows who is suppressed.\nSuppression only works while the gunner stands still, and vehicles don\u0027t care. Come from the side to beat him.",
-  "sig": "CiEJwxSGPz2rEgucSemg5mfpEBTeuENXQDr/gQPR5HV2aLcVvDvMN7cc4qGOLKdCaCggCXlsbl2wFIOlYg2Ms92k6rs5QHwygv2YYoqji2c/AaD9ooGqlrWZjh3kqWQ6SQQRlz9e3SqjLOTf9A+PUYaUTDgVIwaX1+Fb/bKGp+mPER6tbXThCdLCc+w4QcSFbvIKEU8d2sKcblOJBXX9HlhutZrJnD7iIz3dKJTcAiNcRqZ/pe5HkAUQTknIaRrctP5B5oXerwXNjPFuaXLqNDokWtMPLDYGiaPq7iuS+5sUj1+9Z1BX0TNhmT0mX6XdXiRrY7QKA7IdZ7OP/LQvev9cHBVpUesXqulVjdGirw/+pkFKgwnU3F/DoEDy3okaRNHvVEUWTZlvVDAlbHTWuytXvt2GeAgeQ2zWNexP1HbT5Xt/XmxILNtv9FMEr4iQXDPwmHl3KTMGrxqO0StQgaQcxXvHDRuFmyFlFnU3OD3cEkQonAbToA1W+Qm3StLP"
+  "serial": 45,
+  "version": "2026-12-28_1854",
+  "size": 1689633144,
+  "index": "index/2026-12-28_1854.bin",
+  "index_sha256": "394d542c10bad99e62a8ff2aa648ddcce4f85a8f01ec851fcaecb2d1ff2f7d43",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1854/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Big battles stutter much less: at about 600 units there are half as many long frames, or even fewer.\nTown buildings under heavy fire, the computer looking for a building spot and vehicles driving around an enemy cost your PC far less.",
+  "sig": "qpAAFASNQy02Q4Xpfc91ganPUC+Et29DsgOmpkZxXnXG3ZWSDJpV58LnUsFR+tL3Ea9kz5vj8KwFYLg5KmAE12SoiPJHN66pk/HMhP3qqHs65xwjg3uP1bIJiRUg/oyUdG2APmB8E+jZvblwW1SA1v1c8Z5daxelU1w744KraOz/lmRMgHM54y2N30uQd/vjphhRZAkfyph4zS12nstfFM1jX791QdeDoXOcFuCzev5nr/ku6G580Q3zkNkuqKGrL4f72qf9JfN1DXD5dX187gBTGyBT0p8H4ObZ7MwbzrnHF0KuWZVyobvUy2A6K24LqzqOOQxJHnDKGwfOxrv9yvsNQqTUPtUkr+nfVlpqaUfKXkPiWKDW47Kb7lv202akNZqrHCKMrM/2weNbQw8tX8+Wq/6F0RJ9zkuwRCJCz2LLxt2KWx7BpLw6aZI3eTcgAsiyS/y+ihg1SlOVsJKYHD0sMW7dq9hUXy4tqDv5stfibGrzrkQvmipVI7zHCT0l"
 }
