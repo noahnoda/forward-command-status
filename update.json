@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 49,
-  "version": "2026-12-29_0243",
-  "size": 1720024664,
-  "index": "index/2026-12-29_0243.bin",
-  "index_sha256": "5de5f918716751fb070307c8c0fd757d6bb943977e826c9cd4203b51c7aa0677",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_0243/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New: the United States and Russia play differently now (match option \"Faction bonuses\").\nUnited States: the Recon Drone (button on the Headquarters) scouts any spot for 12 seconds. The Javelin Soldier hits vehicles from 75 m. Pack Up lets you take down Guard Towers, Bunkers and Ammo Depots and get the price back.\nRussia: inflatable fake tanks, howitzers and AT emplacements fool the enemy. The Grad truck fires 40 rockets in one volley. Trenches can get roofs. Every Naval Infantryman carries one Shmel rocket that clears bunkers, trenches and rooms (key R, then click).\nEverything is in the factio",
-  "sig": "W8yzWzDTMMx6p0X50sEZzU7i3ZvgIFZZ0m3sIshqLUFqLXhbuYRv8Vrvc+IfaVSTGagAflgaZQPInS7Qdkc5wc++8lwD2KlBOXLDFQpjv1/BW/2F+g68NPSLWDjaCMqY0rMGgVsrUzFVrSDDSuzNS4983d0fbkC7jn9Bp+THwotrhpsOGrhIoFe34/a8CYPruHC8Hw/2huLzJdH/Rr50QZ4X0figMJjp8jHZGvm8jBgAYwakXREbW5nuUK0Gld9nqahMwpOATZaN+5xw08iymyFXO5sfnQN5I/Sjyx7eLlcd/vWAtqRpFOzrIcfjcrpZGF+ied6KPhv3GcZcje1k7idswUo9aV5o/S1yOEhUJ5yNarFirBfC5cllGiDEn8Epe/PxJKqslArhEhsQudByszElRGCR2Lz5UlqxCi2uUpJTj9bfpeTOpAKoF9MMr33aD9DfIdnqjPwI0ytHJUPke0T8HtnVR00JD9mZ6ack2Lp9XLu5oOqYDQ9xClGgIMEu"
+  "serial": 50,
+  "version": "2026-12-29_0613",
+  "size": 1722348776,
+  "index": "index/2026-12-29_0613.bin",
+  "index_sha256": "606b2e4cc0553befd9bb4cefaf8538dc6ee3fb1c18cb66ddf58388a5108f9e77",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_0613/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New, with the match option \"Faction bonuses\":\nRussia: tank riders. Right-click your own T-90M with infantry and up to 6 men climb on and ride along. They jump off when the tank fires or gets hit. Ctrl + right-click sends them behind the tank instead. Trenches are dug 30% faster.\nUnited States: air resupply. An empty Black Hawk brings a supply crate to any spot you click (key R). Soldiers and vehicles within 12 m refill there. Forward HQs are built 30% faster.\nThe faction tree (F4) shows all of it.",
+  "sig": "ktXN3rEY1B6+nsKiuSGLlMsUm9ef0xIhLWKAJTokVLwhzL37g4Ruh+RucqjxxMF/oIewnABznFovtX2Q3BN1AIwke1RIA+Q3wTK8g0KWQNVksU0FRRycRDEbTLH08DV2O2k/Z0iV+NGjLr4QJEo3m9IoLVsuoJmnRAjI4ybUGU64mjLK/BrFqhIhWpqd91BrzYqQO2lDSC1JTYOpO5XNVL9oc5ZAZdtE04ACTvd2DSVqiDwyynxUVLYm3iG5gzxTSVtSggQ90BfOciZVN9a8JBGhL+RpPXdKJq0s0xF8yxXPxXq/B2ds/NaL7bcgAysWx5wAIEKdCFXPD3Ae/MOxKNpEVr9PX6XXUKTVc+ucZP43nH7L69a411NWLvOoPLgH9MOQ5O6e3c8oYauZ/4wyDuSahkiBYrvejr1t54wc2lv1SP23uo+n+E5CuH1akchvvJUx5feb1F9Ej9xMZ1DpIrL34SjVp1xTbe4TsoBDSSsji79j5wD7EyERoRpGSRv8"
 }
