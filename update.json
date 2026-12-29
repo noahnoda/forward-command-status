@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 50,
-  "version": "2026-12-29_0613",
-  "size": 1722348776,
-  "index": "index/2026-12-29_0613.bin",
-  "index_sha256": "606b2e4cc0553befd9bb4cefaf8538dc6ee3fb1c18cb66ddf58388a5108f9e77",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_0613/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New, with the match option \"Faction bonuses\":\nRussia: tank riders. Right-click your own T-90M with infantry and up to 6 men climb on and ride along. They jump off when the tank fires or gets hit. Ctrl + right-click sends them behind the tank instead. Trenches are dug 30% faster.\nUnited States: air resupply. An empty Black Hawk brings a supply crate to any spot you click (key R). Soldiers and vehicles within 12 m refill there. Forward HQs are built 30% faster.\nThe faction tree (F4) shows all of it.",
-  "sig": "ktXN3rEY1B6+nsKiuSGLlMsUm9ef0xIhLWKAJTokVLwhzL37g4Ruh+RucqjxxMF/oIewnABznFovtX2Q3BN1AIwke1RIA+Q3wTK8g0KWQNVksU0FRRycRDEbTLH08DV2O2k/Z0iV+NGjLr4QJEo3m9IoLVsuoJmnRAjI4ybUGU64mjLK/BrFqhIhWpqd91BrzYqQO2lDSC1JTYOpO5XNVL9oc5ZAZdtE04ACTvd2DSVqiDwyynxUVLYm3iG5gzxTSVtSggQ90BfOciZVN9a8JBGhL+RpPXdKJq0s0xF8yxXPxXq/B2ds/NaL7bcgAysWx5wAIEKdCFXPD3Ae/MOxKNpEVr9PX6XXUKTVc+ucZP43nH7L69a411NWLvOoPLgH9MOQ5O6e3c8oYauZ/4wyDuSahkiBYrvejr1t54wc2lv1SP23uo+n+E5CuH1akchvvJUx5feb1F9Ej9xMZ1DpIrL34SjVp1xTbe4TsoBDSSsji79j5wD7EyERoRpGSRv8"
+  "serial": 51,
+  "version": "2026-12-29_1347",
+  "size": 1722351336,
+  "index": "index/2026-12-29_1347.bin",
+  "index_sha256": "bfb0f92fc777b4d7b52fabeb33a5290e77813af4190135299bac6cc734ad8fbb",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_1347/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "With the match option \"Faction bonuses\":\nUnited States: Pack Up is now an order for a worker. Select a worker, open the Military page, press Pack Up (D) and click the Guard Tower, Bunker or Ammo Depot. More workers are faster.\nRussia: a plain right-click on your own T-90M takes cover behind it, Ctrl + right-click climbs on.\nFixed: an online match could break off when a soldier climbed onto a T-90M in the middle of a burst.",
+  "sig": "T2G2K/l4eEEwXrKeTT5xnphFybUIG+Qownl+05WVjohrzEafA2/AA3sEKf8FAJzPeD3yH37vqk4IGHDZZi6CYcBOpquz+AustKkzioShVlyhB2VC7nU5R4pubW0KQGWCd2gfdIzuaaee5gdpH460oCOagYRjUgvvPqiA2ABZgbIgNzWuwJ8lHvT2EyBWHj1mgXlJS59JS4+F34wjcG8GfVFRuiyAN1zmuEtPmvXtf5tvfq9gOVJdAVSpEDnfndwljb30binbZe+/rTQaYIuC7orLLdcYo+lkAh14GzHPeTBCb5raj0KoNZXCkYAkfHBry5Buq8ZLFc+uDaHTU48yLqKQM4ffsquWdWn904Tlo5H32KIfWF5aYm/AFuZkkL9xZ2shI4K+1U2BFtncrtdvfQzOHPs9kIc31RU3N2/uNIBeHGir5vQojcJRZwXYvlKC4f2l/jiwlh5014lZbxiSzK+pSlBUMQ+9KY8g48cGqceRKZMjM2Efy3k85uc0AhMN"
 }
