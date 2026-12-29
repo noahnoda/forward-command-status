@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 46,
-  "version": "2026-12-28_1940",
-  "size": 1689633720,
-  "index": "index/2026-12-28_1940.bin",
-  "index_sha256": "8661a58a1c87d7c45952969cb31d5e7bdafe5072f67496621098c153f9c24d0b",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1940/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Online matches are safer: the wrecks and parked cars beside the roads now give cover on every PC, whatever its graphics card can draw.",
-  "sig": "cXSuqd+QYyR3Orugl5646rMxMn/dWHiuWfCZVYLMRJD0iIkzAhCFwijTdgZAWCOeAQ4QxCkg75GvkX3NGy4+txNtGY1OBm60+2OxdUrFljH4ROWJR/phXxN3Q86WXDK1a2r6VeHQegx8oQfcJdoiGeZUC7Weqtx/aSB0zEHN63fEtrRgiYAIGbsNSZhIkNIue93LASZSzRgSqW5KfosMceOsEJqAclVeU9p8IMrkCJtp/B9EuoRgPfZYLyYKK77G7HfQQ2Ru1dJjYKVsFbIyocuziQLO3lVwIXebFrDuK8C7eYL+QJCetTuLeqGcj1PxYm8Qps+hDtdoeICTuNrYP8SASs9cvdWqhkCeuFyns7QXqPxv6bMivHJAbxz+Xr9vmv/iy1PrYEHxlpunlPn5kODTXRmKgGFlZp3rHUSE/n4Fz2pSwg2aXgN+rqoC3LXHMH2JVgX0HKO2YSTqY4e9RjuLJB5Dol1ENvedf6kVbXvn0UygwAYwQNTW9oFvcbNB"
+  "serial": 47,
+  "version": "2026-12-28_2235",
+  "size": 1689633736,
+  "index": "index/2026-12-28_2235.bin",
+  "index_sha256": "c195828d109ea3ad19c8a0a59cfd20d93b63655fac441dc83bfd4c7c7ed5bb31",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_2235/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Machine gunners hit a little less often. With suppression they stay about as strong as they were before it.",
+  "sig": "b2FuBUuh7JTGm/2IjJBxX61+dR9DzhyQPNJPZ5sYV1DtlXA4eXkjfNY6mTieMEvVGHhHfnJF3jFBGInwcU/D+CMdhVwa7WXz1EtODWSXEgmTu4+AfnMVeRH8dYo7N18XdfzbYrgLFak9h8S2M6nyk4S+mYnC6TbscrsyUwOztJw6oJrO7dyQv0cob2JEDqr4rPmteUlB8WPjKHMs+4fHLf3qfReRSl7ndS4goy77OK6FdRpGayg4k5Jh9AX+kwQjvqOoCJ43RQ5MP0Dyb0YZtyc3RdwZT6rZw9E2DyOsFLLOifbuFC03PwG4PhnNAgMg2V7sOeqeuiIs2F1/xBtnozrf+iHGwn96lnFw0Ia/+ueNbjhjYY87SZnieohqH+BiHqvQFpFDRt9zTLhx4M8IO6hpWHM0JTjVjvl/KdowYzcNeFqNalbhrz8kTnOLvTLXMwU1yTPFEWg0Vv4EuIdlkeC1PMIwl/PWz6bt+tveoSEXNkz1aYj1gIIjXWesA/lz"
 }
