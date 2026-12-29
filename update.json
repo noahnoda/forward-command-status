@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 47,
-  "version": "2026-12-28_2235",
-  "size": 1689633736,
-  "index": "index/2026-12-28_2235.bin",
-  "index_sha256": "c195828d109ea3ad19c8a0a59cfd20d93b63655fac441dc83bfd4c7c7ed5bb31",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_2235/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Machine gunners hit a little less often. With suppression they stay about as strong as they were before it.",
-  "sig": "b2FuBUuh7JTGm/2IjJBxX61+dR9DzhyQPNJPZ5sYV1DtlXA4eXkjfNY6mTieMEvVGHhHfnJF3jFBGInwcU/D+CMdhVwa7WXz1EtODWSXEgmTu4+AfnMVeRH8dYo7N18XdfzbYrgLFak9h8S2M6nyk4S+mYnC6TbscrsyUwOztJw6oJrO7dyQv0cob2JEDqr4rPmteUlB8WPjKHMs+4fHLf3qfReRSl7ndS4goy77OK6FdRpGayg4k5Jh9AX+kwQjvqOoCJ43RQ5MP0Dyb0YZtyc3RdwZT6rZw9E2DyOsFLLOifbuFC03PwG4PhnNAgMg2V7sOeqeuiIs2F1/xBtnozrf+iHGwn96lnFw0Ia/+ueNbjhjYY87SZnieohqH+BiHqvQFpFDRt9zTLhx4M8IO6hpWHM0JTjVjvl/KdowYzcNeFqNalbhrz8kTnOLvTLXMwU1yTPFEWg0Vv4EuIdlkeC1PMIwl/PWz6bt+tveoSEXNkz1aYj1gIIjXWesA/lz"
+  "serial": 48,
+  "version": "2026-12-28_2300",
+  "size": 1706702488,
+  "index": "index/2026-12-28_2300.bin",
+  "index_sha256": "baef42e83541a783d05e9d1ee0d6f38be8416d2d06304b648c071816d67465c0",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_2300/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New: the faction tree. Press F4 or click the flag in the resource bar to see every building, unit and upgrade of both countries by tier, with prices, strengths, weaknesses and each country\u0027s bonuses. You can also open it before you pick a country.",
+  "sig": "JN7tjOJ1lnQQzecDhiZ0yNf+d3XuNi8XZBCzRp3nUyljIMxtZzrlfEH+SkXOZapHdlrg5lPZ6qsFpRhHdkPm8TOXSPzB7oF5vXpODdJncBviKdIewmwozE9oLmkp5d7c0RyEfCKjZGPJY9irqHctqvA4NB6bhMUMLTnyeAUHBCQFP67JJRZa1cp3JfNuPEQ7XqBcRNIU36d+XFEC259XqxK1twNQmPBGcxtXHBQ/JbJKdvhviO0iII24q4rKxh+2Y84Rsekv0fXFslzPIgpFXkBy0dkyBUWmRHGLjehl8XK6rKCpn9T6TqHz7IIqsZiXFQqQijBKyr0QBZ7gN6QsuuCvLyaIsuU5t6DcvbQu/6Wbr+FL+iwBhk1xxSihWbxMKQB9KoZ0z82rw4SF1W/NX4bYc8e/g+o3hcef+K4jhKsmP3qNRaxxl3yb3mfdQ+a5WWc4VNUiNwjO5UgfdyG9cZmW/MbAnvvixNhrumjvkdKXrDm18ZYrRJDJOX8vZefc"
 }
