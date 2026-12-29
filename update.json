@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 45,
-  "version": "2026-12-28_1854",
-  "size": 1689633144,
-  "index": "index/2026-12-28_1854.bin",
-  "index_sha256": "394d542c10bad99e62a8ff2aa648ddcce4f85a8f01ec851fcaecb2d1ff2f7d43",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1854/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Big battles stutter much less: at about 600 units there are half as many long frames, or even fewer.\nTown buildings under heavy fire, the computer looking for a building spot and vehicles driving around an enemy cost your PC far less.",
-  "sig": "qpAAFASNQy02Q4Xpfc91ganPUC+Et29DsgOmpkZxXnXG3ZWSDJpV58LnUsFR+tL3Ea9kz5vj8KwFYLg5KmAE12SoiPJHN66pk/HMhP3qqHs65xwjg3uP1bIJiRUg/oyUdG2APmB8E+jZvblwW1SA1v1c8Z5daxelU1w744KraOz/lmRMgHM54y2N30uQd/vjphhRZAkfyph4zS12nstfFM1jX791QdeDoXOcFuCzev5nr/ku6G580Q3zkNkuqKGrL4f72qf9JfN1DXD5dX187gBTGyBT0p8H4ObZ7MwbzrnHF0KuWZVyobvUy2A6K24LqzqOOQxJHnDKGwfOxrv9yvsNQqTUPtUkr+nfVlpqaUfKXkPiWKDW47Kb7lv202akNZqrHCKMrM/2weNbQw8tX8+Wq/6F0RJ9zkuwRCJCz2LLxt2KWx7BpLw6aZI3eTcgAsiyS/y+ihg1SlOVsJKYHD0sMW7dq9hUXy4tqDv5stfibGrzrkQvmipVI7zHCT0l"
+  "serial": 46,
+  "version": "2026-12-28_1940",
+  "size": 1689633720,
+  "index": "index/2026-12-28_1940.bin",
+  "index_sha256": "8661a58a1c87d7c45952969cb31d5e7bdafe5072f67496621098c153f9c24d0b",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-28_1940/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Online matches are safer: the wrecks and parked cars beside the roads now give cover on every PC, whatever its graphics card can draw.",
+  "sig": "cXSuqd+QYyR3Orugl5646rMxMn/dWHiuWfCZVYLMRJD0iIkzAhCFwijTdgZAWCOeAQ4QxCkg75GvkX3NGy4+txNtGY1OBm60+2OxdUrFljH4ROWJR/phXxN3Q86WXDK1a2r6VeHQegx8oQfcJdoiGeZUC7Weqtx/aSB0zEHN63fEtrRgiYAIGbsNSZhIkNIue93LASZSzRgSqW5KfosMceOsEJqAclVeU9p8IMrkCJtp/B9EuoRgPfZYLyYKK77G7HfQQ2Ru1dJjYKVsFbIyocuziQLO3lVwIXebFrDuK8C7eYL+QJCetTuLeqGcj1PxYm8Qps+hDtdoeICTuNrYP8SASs9cvdWqhkCeuFyns7QXqPxv6bMivHJAbxz+Xr9vmv/iy1PrYEHxlpunlPn5kODTXRmKgGFlZp3rHUSE/n4Fz2pSwg2aXgN+rqoC3LXHMH2JVgX0HKO2YSTqY4e9RjuLJB5Dol1ENvedf6kVbXvn0UygwAYwQNTW9oFvcbNB"
 }
