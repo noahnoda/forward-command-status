@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 51,
-  "version": "2026-12-29_1347",
-  "size": 1722351336,
-  "index": "index/2026-12-29_1347.bin",
-  "index_sha256": "bfb0f92fc777b4d7b52fabeb33a5290e77813af4190135299bac6cc734ad8fbb",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_1347/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "With the match option \"Faction bonuses\":\nUnited States: Pack Up is now an order for a worker. Select a worker, open the Military page, press Pack Up (D) and click the Guard Tower, Bunker or Ammo Depot. More workers are faster.\nRussia: a plain right-click on your own T-90M takes cover behind it, Ctrl + right-click climbs on.\nFixed: an online match could break off when a soldier climbed onto a T-90M in the middle of a burst.",
-  "sig": "T2G2K/l4eEEwXrKeTT5xnphFybUIG+Qownl+05WVjohrzEafA2/AA3sEKf8FAJzPeD3yH37vqk4IGHDZZi6CYcBOpquz+AustKkzioShVlyhB2VC7nU5R4pubW0KQGWCd2gfdIzuaaee5gdpH460oCOagYRjUgvvPqiA2ABZgbIgNzWuwJ8lHvT2EyBWHj1mgXlJS59JS4+F34wjcG8GfVFRuiyAN1zmuEtPmvXtf5tvfq9gOVJdAVSpEDnfndwljb30binbZe+/rTQaYIuC7orLLdcYo+lkAh14GzHPeTBCb5raj0KoNZXCkYAkfHBry5Buq8ZLFc+uDaHTU48yLqKQM4ffsquWdWn904Tlo5H32KIfWF5aYm/AFuZkkL9xZ2shI4K+1U2BFtncrtdvfQzOHPs9kIc31RU3N2/uNIBeHGir5vQojcJRZwXYvlKC4f2l/jiwlh5014lZbxiSzK+pSlBUMQ+9KY8g48cGqceRKZMjM2Efy3k85uc0AhMN"
+  "serial": 52,
+  "version": "2026-12-29_1600",
+  "size": 1722400408,
+  "index": "index/2026-12-29_1600.bin",
+  "index_sha256": "e07f8f5dd3139815ca60f941cc9c708b11ac2c842b33a7e6213d43c2978ef857",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_1600/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "With the match option \"Faction bonuses\":\nRussia: the Shmel burns now. Fire bursts out of every window of a bunker and stays for 8 seconds. Men who are caught burn for some seconds instead of dying at once, and can\u0027t fire back.\nUnited States: a Javelin Soldier nobody sees stays hidden when he fires. The enemy only sees a column of smoke in the fog. 3 hits destroy a main battle tank (4 before). In a group he stands in the back row.\nThe computer opponent uses the Grad truck and the Javelin Soldier better. Its men no longer run from a Grad before the first rocket has landed.\nEverybody in an online",
+  "sig": "kq5jvX69scFI1K3coPuG0jWev2v9NKo8CdGWW3W4JpZ7gQjCeuZbkVDhZ1i17LHjxd5j814lcHiRAn9qh93qH4P4dimGK1obVWg+xmWU8OWq+cD6TKmBNuNjzetS18kKRNtwTUY3a2nYRJ1RvWpPd+B5LPOyyu7Q68XQdrTRR3ixdlUqf04gszUs+YoV8fKKzw14CelBVrsNhaMnymq1ghAMrrgsDQ47gsfubhOfFMog9mOPRSi0/lets5CFz+sQPPZiKKokG+2qlY59wE6an8Rf7o6WqWXC3e5IRGbtNGpjApNEheAdluQv4+kKbR47btbHtP2Yv6JqXRVktsCmxWi0L/M6WxO2RNuESgl9PtXHNZAPaBA6A5BJYzoOulp7W50kvXOUw+MRW0KzO2TB6eb7etRPyfl3xK7o1KDW3k7Xo9MwnMAwxv7lci4JSCO5swMxebSKHShL5i0o9kVpBfvlqLXYolYGYD+kCGSj8lZTsZuUke9HbDK3pE0mSvIg"
 }
