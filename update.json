@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 59,
-  "version": "2026-12-30_1338",
-  "size": 1704818760,
-  "index": "index/2026-12-30_1338.bin",
-  "index_sha256": "dc5a1dcb8071dc405b55d97863cbe653a1c7652e0b09a1cf0d4ccd1895910936",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_1338/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Units answer bunkers and AT emplacements\n- With \"Attack-move targets buildings\" switched off, your units now stop and fire back when a bunker or an AT emplacement shoots at them. They still leave every other building alone.\n- Both players need this version.",
-  "sig": "djh/TxjB7CrCuTAE0vdXWn75sfiyybzNNfXiit3MVuDWUE1iYxsq/jWPsSjULIRUSgWGhln7tbcqpzj+/EbzmhHgx8PIwxcGuwWskj2UJZPvrUXw5qj539MCFCX7I3wg8Rgerb7xxiaSG1Cw+RQwernHc3WywMTs0mZ1EU2LjaHWV/S/GXeYMXkByxqbpHhTHUbSEZs7TnVznbl9RI4CSqXmHcjaJhrbIu6kEigf17AbgB2qLkLMxFUQJs7eSJfhWSxcWX+vlp5hhAFnyKhpawkmHbNNIwCiWnYJInRTZUlwO19BWMGjQa4zTr/zl3Z9A4Tg9Ln0eUzvoCqcx9wZdeUzecLJntgmmvMmpEv7Wy+jh2cHAKqmAl2TC3LX6XbMnCEPkNQJdjToRZhbuHkDmwZd3uexNQYlVSXiqp248XI03KJnV+dlelq8BJ7dR4oNnAn6YvGKJS47CYFWZxxQXnaKdRbEIwyFpWPaG5Vq9zJjVWpCelde+0GS3cDktKz9"
+  "serial": 60,
+  "version": "2026-12-30_1429",
+  "size": 1704835048,
+  "index": "index/2026-12-30_1429.bin",
+  "index_sha256": "ffbe83a8ad9d493cab003d0a85bda8e30f959fd1024555ee7126f29f4e28fabb",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_1429/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New clicks\n- Softer, more military sounds: a rifle safety for menus and buttons, the lid of an ammo box when you select something, a boot on stones when you order a move.",
+  "sig": "YQlK8Kaf5TqKoXTj1DIIUDOy1mt8pTRRVAzZeVYYiaHhxjsgJCmldmQSUHr3ea8wZOcSbtc0/C9vM5e0glD5136k0Mu561Np9dg1WInmoRLL8wBAqdHHDroId/z9Ppzb4y8aftz/UUJaf2IgTozqsQBD97LtFPsr0/MftIRwQt1hcf+nFG0NqFgOovxMeMqwpBvp8/GRM3zlbHQMnbVe+p/z2LtuUZrxS+VjWluFBeM0c5Zi+Rqlmu7wByaPscpjFk56vp6x+XbThGbgFsKpJK3FNhUyEe/XTw02bY6PP5Y0lEiy4zKUk+HGPQfsfFbHpjkyBLrOU8sR3O0TeRTYUnp/TaI+lbdwcmu0YrWwpePQbDxzk6d9eyI1rX4m8uNCwhs5+3CEoM5K3IPe/4BioJoS7FcBBBMg/cPmkfasl/Fx8h6EfWInYWbJ8UPUuH22pJBWSxyRRLr6t1Nx7lh18Q5YboHzdRSoofqi89CyYhVN7L/QUr+95f2HgGroNH3I"
 }
