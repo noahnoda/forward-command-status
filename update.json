@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 57,
-  "version": "2026-12-30_0218",
-  "size": 1704801576,
-  "index": "index/2026-12-30_0218.bin",
-  "index_sha256": "eacda842b71adbbf68731d3b212dbb504eeb2a2e174d3870f6262c200a21a75a",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_0218/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Controls and overview\n- NEW: a strip under your resources shows everything you have in production: units on top, upgrades below. Click a picture to select its building, double click to go there, right click to cancel the last one. Off switch in Options.\n- NEW: Options \u003e Attack-move targets buildings. On: your army also attacks buildings on the way (as before). Off: units only. Hold Ctrl with the click for the other way.\n- NEW: Drop Off Now for workers (comma key, or the button above the minimap): they hand in what they carry and go back to work.\n- NEW: Backspace takes the selected units out of",
-  "sig": "XAG85mdc2CfPBF8QMhDS4oubyQCsT9XjTbZz5+CFcwF+bCqcSpT7eE7oow9opqa1xg0gMv2uFnRevL51mMoQyX0BrKDQUuuslpccEkdgEONuhY9G7XcFU/5xaZuDC69+alzKDGRp9poHSynbHUxci913ZzL6CytdYenhjhtYqxs6mTtnweZ6Ap2YQRXMxbMlrR/shjZzzFlv1/9hxDPK58sJVhoJUuv6KQM+rQJVZ75YnKXe3DWgP1cOm1wkpOyhJCoicy6BCKQvqFgOIy0LdO/qHrDSP0k1jn1D3ogRQhL11zVefytI94o5vENU5LzNOoJ/qHJvQ9fZQGtI0kHMId1vHtAJHEifAgj5DZDS6eg1BV+a7ni4fWbLHYaEWFjlWISLn0xbpungviSRHQAlVS29AWa30y9jTUjTv2RA9TX9DqzvSfIG6pjYvMRx5FQThjdrwZnw59LGZIOPDqF6JxP7iaFf1/WtrJgfFIpGVZxnBgErimgS5GMpWuiqlaTB"
+  "serial": 58,
+  "version": "2026-12-30_0232",
+  "size": 1704817160,
+  "index": "index/2026-12-30_0232.bin",
+  "index_sha256": "c28bd019d7bf6a0f9ce688a91ba404a7c6fa79a00bd1cb91ceccb875095291fc",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_0232/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Text chat for online games\n- NEW: press Enter to write. In a 1 v 1 the other player reads it, in a 2 v 2 your ally. Shift + Enter writes to everybody.\n- It works in the room before the match, in the match and on the page after it.\n- Tab changes between your ally and everybody, Esc closes the line. While it is open you can mute any player.\n- Both players need this version.",
+  "sig": "UoVGMVfYZWt4SlhzdpuftxLkX7EfDYm440GL/XxaXDf6Op3aIWhsip3Z5ReR40vaCPlkcpwFtZJZrc+SW7R0vvU3G0Kmq3yxOON6Mz2+NWmpOSlyiS1lI6GtaDqZv2B3iTLPStBMoWRJJluhbRxCn/vBs6T7/YJ8npi5F6K9xwgCSCCF52w24jF8v9UZSof3tjc5dPO9qVdrTeuiiiDAczRi5sAOQl++Gx1FvtYU8TieENb5CpRPIjKzOSRLZU6VNQWhS4eyE6RMPZfpjTPQ/6Y6AGr0Aj8eRF2zX0j8+/6BcfLbxZPnVPP0Ct0Etkp/mFtYejKSreYCkndhrKcD9IutswEZ9ECpmQxxXQUOvZwNT7xaSuIqwu9hcmjLvqLLUyOSTe2BXHyv40YlqA0UyDEY3DL+6aw1WCat/KnlLQpv4L++6kvUxs9CkKepiFBspg6c8nDufCMmgUXBjmcW/gQ1bk+RIviMY+AV6NoGVAu1EyAGqdi5HxWl4eWckHiP"
 }
