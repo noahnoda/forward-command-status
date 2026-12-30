@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 56,
-  "version": "2026-12-30_0121",
-  "size": 1704786200,
-  "index": "index/2026-12-30_0121.bin",
-  "index_sha256": "d717d5a99f3ee95806391743c49c3b62e19c0c3d0f4641b8188b4ba9b97f2f78",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_0121/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Workers who finish an HQ, Quarry, Scrapyard or Mess Hall now go straight to the nearest resource it takes, up to 30 m away.",
-  "sig": "Xu2xFsBZjdNb/mFmdpQbxoorwBFFycT98HS0cEwJkNXQUeJUSPL2e0fZzrC3nsWOFr/TW3zVAbZPoh1kaS6dF+uub8YW+oMUpp9r76tjT/tuTgBr+ixUKC3tCy1jH1KzHcJR5fDWDAlQPN0FGvpEi/7DZTjjT0Tmncrtij8kuJupvJLTekzZXRvVEkqf0vtKMZVjv8nOhvmgS8g2fjKYlUer/hj0WwrCjg5emMKZVsk925e5T/RK5oGTv1Yr1ZAEYn3p6pN32GF+0xFEpvpARKsKLZ3UFL9TTrulj1ApFfNqjTnOiCDDiRxZNvgqRGuYVy8QRAced/C94/SiHTeGJOohhQ+og2R3S/h4H+CoRRDgdFzLTrEa5jHlBGHYgFQwycIPQIr1ErwAQ2A8uJz8OL4MPp5gFz5qGMaUJc3136tzLzFYh0sNyHEM/8RbKZA02Jm8boa3i6psSMR1J/vH1kyeqnS42b4E9NAbrEkoTtjzXIBtm2bhJySlvAnmK8pr"
+  "serial": 57,
+  "version": "2026-12-30_0218",
+  "size": 1704801576,
+  "index": "index/2026-12-30_0218.bin",
+  "index_sha256": "eacda842b71adbbf68731d3b212dbb504eeb2a2e174d3870f6262c200a21a75a",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_0218/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Controls and overview\n- NEW: a strip under your resources shows everything you have in production: units on top, upgrades below. Click a picture to select its building, double click to go there, right click to cancel the last one. Off switch in Options.\n- NEW: Options \u003e Attack-move targets buildings. On: your army also attacks buildings on the way (as before). Off: units only. Hold Ctrl with the click for the other way.\n- NEW: Drop Off Now for workers (comma key, or the button above the minimap): they hand in what they carry and go back to work.\n- NEW: Backspace takes the selected units out of",
+  "sig": "XAG85mdc2CfPBF8QMhDS4oubyQCsT9XjTbZz5+CFcwF+bCqcSpT7eE7oow9opqa1xg0gMv2uFnRevL51mMoQyX0BrKDQUuuslpccEkdgEONuhY9G7XcFU/5xaZuDC69+alzKDGRp9poHSynbHUxci913ZzL6CytdYenhjhtYqxs6mTtnweZ6Ap2YQRXMxbMlrR/shjZzzFlv1/9hxDPK58sJVhoJUuv6KQM+rQJVZ75YnKXe3DWgP1cOm1wkpOyhJCoicy6BCKQvqFgOIy0LdO/qHrDSP0k1jn1D3ogRQhL11zVefytI94o5vENU5LzNOoJ/qHJvQ9fZQGtI0kHMId1vHtAJHEifAgj5DZDS6eg1BV+a7ni4fWbLHYaEWFjlWISLn0xbpungviSRHQAlVS29AWa30y9jTUjTv2RA9TX9DqzvSfIG6pjYvMRx5FQThjdrwZnw59LGZIOPDqF6JxP7iaFf1/WtrJgfFIpGVZxnBgErimgS5GMpWuiqlaTB"
 }
