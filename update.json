@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 52,
-  "version": "2026-12-29_1600",
-  "size": 1722400408,
-  "index": "index/2026-12-29_1600.bin",
-  "index_sha256": "e07f8f5dd3139815ca60f941cc9c708b11ac2c842b33a7e6213d43c2978ef857",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_1600/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "With the match option \"Faction bonuses\":\nRussia: the Shmel burns now. Fire bursts out of every window of a bunker and stays for 8 seconds. Men who are caught burn for some seconds instead of dying at once, and can\u0027t fire back.\nUnited States: a Javelin Soldier nobody sees stays hidden when he fires. The enemy only sees a column of smoke in the fog. 3 hits destroy a main battle tank (4 before). In a group he stands in the back row.\nThe computer opponent uses the Grad truck and the Javelin Soldier better. Its men no longer run from a Grad before the first rocket has landed.\nEverybody in an online",
-  "sig": "kq5jvX69scFI1K3coPuG0jWev2v9NKo8CdGWW3W4JpZ7gQjCeuZbkVDhZ1i17LHjxd5j814lcHiRAn9qh93qH4P4dimGK1obVWg+xmWU8OWq+cD6TKmBNuNjzetS18kKRNtwTUY3a2nYRJ1RvWpPd+B5LPOyyu7Q68XQdrTRR3ixdlUqf04gszUs+YoV8fKKzw14CelBVrsNhaMnymq1ghAMrrgsDQ47gsfubhOfFMog9mOPRSi0/lets5CFz+sQPPZiKKokG+2qlY59wE6an8Rf7o6WqWXC3e5IRGbtNGpjApNEheAdluQv4+kKbR47btbHtP2Yv6JqXRVktsCmxWi0L/M6WxO2RNuESgl9PtXHNZAPaBA6A5BJYzoOulp7W50kvXOUw+MRW0KzO2TB6eb7etRPyfl3xK7o1KDW3k7Xo9MwnMAwxv7lci4JSCO5swMxebSKHShL5i0o9kVpBfvlqLXYolYGYD+kCGSj8lZTsZuUke9HbDK3pE0mSvIg"
+  "serial": 53,
+  "version": "2026-12-29_1815",
+  "size": 1722555016,
+  "index": "index/2026-12-29_1815.bin",
+  "index_sha256": "8c5da5024b7e30571c70343fb9f6932a0b6c05f8444117c30b93d20b645c8ca2",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_1815/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New tiers for both countries. Tier I: Riflemen are the only soldiers. Tier II: AT Soldiers, Bunkers, Greenhouses. Tier III: Machine Gunners, AT Emplacements, High Walls and Gates, Ammo Depots, Intelligence Center, Marksman Training, Reactive Armor, machine guns on tanks, AT4 / RPG-30. Tier IV: Depleted Uranium Rounds, Targeting Pods, extra smoke for the Abrams and T-90M.\nDepleted Uranium Rounds are for Bradleys, BMP-3s, Abrams and T-90Ms only. New: Improved Munitions for Humvees, Tigrs and AA vehicles (Armory), Improved Artillery Rounds for howitzers and Grad trucks (Garage).\nThe Shmel has to ",
+  "sig": "ihtHQcS9i5hIMEvma8W8boiAvc0BmtnnDQ2sRGRKxU9Q7cNlAzNJ2YAOYuYrycD9hxtLrwcWbxl0iyzyOTbHk+fcBU6FGoN3DCrZhiS6/tcm527dyseM48kpfjwvl+rkjLdfvL4fyFfqK869VCN3J6yNKoP3Wq+sC82X3cPe8igkWyjDQyJUFZDilrO13HMXs92UCN3go0r204zswHgChXTXTw/PXz68NZulkgu4g0SKysXSfsdrC3gFcsvlJ0PBR7LWxvhxuexCJeqR7TPiMUdl92RYK1YddlitCROmd3e5mt4fKQc8IeQeP/s5eE/j5kd2e8rkZimrIiEkeUtpxXQz3l4KMgEKfIirBguCQWSCoBuQsUGCZ/6wNQrzQteFrnv8jAY8L8On6tbN+w6VbiGY6eqTvDrCFkqdNH2dD0YcX9ccV/ft4xdcl7S1kGemeZTv0LmL6dkvcpqxfqPvZbe9e9JBlpBCzT/BGxpzA1N/V576ELyVa5u9huMKPg7h"
 }
