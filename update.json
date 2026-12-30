@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 55,
-  "version": "2026-12-30_0022",
-  "size": 1704785496,
-  "index": "index/2026-12-30_0022.bin",
-  "index_sha256": "c9e351478fc15c17c1279b5dc6d0d050874055b2ee78be17fe127b366589a3fb",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_0022/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Big battles run smoother: a full 2 v 2 went from about 100 to 125 FPS on our test PC, with far fewer slow moments. New in Options: Show FPS.\nResources: every HQ starts with one of each node. The others are spread along the side roads and in the middle of the map.\nTraining: with several buildings selected, each press goes to the building with the shortest line, and the number on the picture counts all of them. Right-click the picture to take one back. A control group can hold several buildings, for example all your HQs.\nHowitzers fire only when you order them to: attack a target, Attack Ground ",
-  "sig": "L2lCpd1TLH3pJMz7Xll3O0zfPD+XyMXOfSVG3WBsOLUUzEMtEmlvmiWX3CrmgZ/rF6ZALOaizMNxJpMia+GPCQIe1D2X5RadJd4kV16otKzgxLuqkIN5PvTXP06OHktyehhRqkGEWekTm+FZt98FQ1lVNQBGs4QWRMCUn+KedAXxYA8DA75WZBNVW51HTXaFJ6C7JnfxLxOCnxW09OM6KOrOHzZTWt5D4zO0V5P4KbWL+dDn6yI2dTMnbqZPAVykKaLeY5FWsPWk7/s6h+iszbVFEtK6zmHBXw1Jx4l04Igcfy070Z/Ov1ur4SO2wv2zzHUvCA1P610qApGxYKdMiNDmWFb4X4VjcwTgrnJjsPCoKS3+K3lUoTBU/my3Nw/i8s12dcOvQFrm3gtd5qfbaFe2xsUCP90YzJcYLQIsVn3wR8GGiCfwDeWaBZfsdNpQ2V7EbM1g5Vz9iQFkgQntPo6jLdqr5SbHTMtcrkOMhPmOKysNpaDISvDVLq9XIDHo"
+  "serial": 56,
+  "version": "2026-12-30_0121",
+  "size": 1704786200,
+  "index": "index/2026-12-30_0121.bin",
+  "index_sha256": "d717d5a99f3ee95806391743c49c3b62e19c0c3d0f4641b8188b4ba9b97f2f78",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_0121/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Workers who finish an HQ, Quarry, Scrapyard or Mess Hall now go straight to the nearest resource it takes, up to 30 m away.",
+  "sig": "Xu2xFsBZjdNb/mFmdpQbxoorwBFFycT98HS0cEwJkNXQUeJUSPL2e0fZzrC3nsWOFr/TW3zVAbZPoh1kaS6dF+uub8YW+oMUpp9r76tjT/tuTgBr+ixUKC3tCy1jH1KzHcJR5fDWDAlQPN0FGvpEi/7DZTjjT0Tmncrtij8kuJupvJLTekzZXRvVEkqf0vtKMZVjv8nOhvmgS8g2fjKYlUer/hj0WwrCjg5emMKZVsk925e5T/RK5oGTv1Yr1ZAEYn3p6pN32GF+0xFEpvpARKsKLZ3UFL9TTrulj1ApFfNqjTnOiCDDiRxZNvgqRGuYVy8QRAced/C94/SiHTeGJOohhQ+og2R3S/h4H+CoRRDgdFzLTrEa5jHlBGHYgFQwycIPQIr1ErwAQ2A8uJz8OL4MPp5gFz5qGMaUJc3136tzLzFYh0sNyHEM/8RbKZA02Jm8boa3i6psSMR1J/vH1kyeqnS42b4E9NAbrEkoTtjzXIBtm2bhJySlvAnmK8pr"
 }
