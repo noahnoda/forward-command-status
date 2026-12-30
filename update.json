@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 53,
-  "version": "2026-12-29_1815",
-  "size": 1722555016,
-  "index": "index/2026-12-29_1815.bin",
-  "index_sha256": "8c5da5024b7e30571c70343fb9f6932a0b6c05f8444117c30b93d20b645c8ca2",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_1815/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New tiers for both countries. Tier I: Riflemen are the only soldiers. Tier II: AT Soldiers, Bunkers, Greenhouses. Tier III: Machine Gunners, AT Emplacements, High Walls and Gates, Ammo Depots, Intelligence Center, Marksman Training, Reactive Armor, machine guns on tanks, AT4 / RPG-30. Tier IV: Depleted Uranium Rounds, Targeting Pods, extra smoke for the Abrams and T-90M.\nDepleted Uranium Rounds are for Bradleys, BMP-3s, Abrams and T-90Ms only. New: Improved Munitions for Humvees, Tigrs and AA vehicles (Armory), Improved Artillery Rounds for howitzers and Grad trucks (Garage).\nThe Shmel has to ",
-  "sig": "ihtHQcS9i5hIMEvma8W8boiAvc0BmtnnDQ2sRGRKxU9Q7cNlAzNJ2YAOYuYrycD9hxtLrwcWbxl0iyzyOTbHk+fcBU6FGoN3DCrZhiS6/tcm527dyseM48kpfjwvl+rkjLdfvL4fyFfqK869VCN3J6yNKoP3Wq+sC82X3cPe8igkWyjDQyJUFZDilrO13HMXs92UCN3go0r204zswHgChXTXTw/PXz68NZulkgu4g0SKysXSfsdrC3gFcsvlJ0PBR7LWxvhxuexCJeqR7TPiMUdl92RYK1YddlitCROmd3e5mt4fKQc8IeQeP/s5eE/j5kd2e8rkZimrIiEkeUtpxXQz3l4KMgEKfIirBguCQWSCoBuQsUGCZ/6wNQrzQteFrnv8jAY8L8On6tbN+w6VbiGY6eqTvDrCFkqdNH2dD0YcX9ccV/ft4xdcl7S1kGemeZTv0LmL6dkvcpqxfqPvZbe9e9JBlpBCzT/BGxpzA1N/V576ELyVa5u9huMKPg7h"
+  "serial": 54,
+  "version": "2026-12-29_1939",
+  "size": 1722554984,
+  "index": "index/2026-12-29_1939.bin",
+  "index_sha256": "d3373e48f877cb019c8c6e1fb204d3d6eddfe82a13706fe24dc1bd4909238b1f",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-29_1939/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Hold Demolish or Delete for 1.5 seconds instead of 3. New names: M1151 Combat and M1151 Transport (the Humvees), Scout Buggy, P9 pistol.",
+  "sig": "AXH8tGpFMoindsRi1bGF5EC5i9OflBdhGN+IbrISPcXJ3m4TuVlljm5HL3xurITRH5DCiprnGZ6pF611Sta4F+snmK0Hn0m5L6Lc4hXoHtJ+DIjAN70ODXQGX++R6zB8ChVwmAvGZpVbOx6jOwNv1WaYs9JepvZlKx7rBGwR8JgLLkWBcDnY5P7hIBCOs8bwAEhJL/5momegO9wMTwn12GUuJCB5pUqrHOK881I7EgqFMBHjsvbFSO/6jGLeMZt1fxsnWAcxUmgT3pqVwb00tQzqhspV1sds0Y18DafkvaEsUQgdUr13H29e6wHWFhSh5yVwfk5DfJtZ9eqpnGQqltwp/DxjJoxsz5RTYF/5DLKlVszHLn/flT+kx7xNq39CwAxqRkKtWVDzalmxQWigcoQfNT4j9+1viYlJHiJZZzJuloNBL8k5JOtUCrGT8v3PvkVDplP5nzZHKo4uuj28EzILs/KilsMEKcunfxhxhpMndtRksEqdKYEUT22zad8D"
 }
