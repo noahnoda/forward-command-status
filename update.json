@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 61,
-  "version": "2026-12-30_1633",
-  "size": 1704838712,
-  "index": "index/2026-12-30_1633.bin",
-  "index_sha256": "b355aba243fd854bc33dab3efc2b01f407d10e73b8ceca1c8f34286d1b112bcf",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_1633/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "AT soldiers, bunkers, training\n- Attack Ground with several AT soldiers: one click makes one of them fire one rocket. Hold Shift and keep clicking for more rockets, shared out over all of them.\n- Bunker machine guns reach 25% further: 45 m.\n- Hold Shift while you click a unit to train five at once, or as many as you can pay for.\n- Both players need this version.",
-  "sig": "BcH0J2ShJN5G2efBEE/6uhXn5cj/yWxzBPgnFTAQICpsJOvwfoE/Z9/vBkGon4/HM797fnLd5HAq2oDtB55FQs8LRIpSNmJdWvJM503y9SkXbPpls2vAlWzsD0oK00xvvj0wDLSx0M6ORKRr3jrw0VhTRyOzwpdPevagxociSjrHCnnzEl4sya3vSnTV4prcLFnd1IE/pHeBBWumE0AZigeP0djMqaq9l3VL/Dfj6oXOoz5OQ8vtMTi87dBpnESLOFtk/8Se60jKsYOUSWnpRUb6dmxVF+5J4Iir3o1jDiidPoGrAfKG3c6k5z8BsKMyUYr2Vv7+Q6HV/zlRMKZWI6xCwUl0bpcURBAbdnZUuxJr3bR6iLbM7nKzV1cO46WWQpebi+kcS6Sfr80w1ctAhgv7LbW2H4VCg6oSVw0Nfc/AQIvcLx5uAI3u8WC8ikQyqD0+NrAMyJ1aCRe1eh9u4dT/+pnRaav6O537JOxEseMvusT9UvU++avjeJoGWVwD"
+  "serial": 62,
+  "version": "2026-12-30_1717",
+  "size": 1704846216,
+  "index": "index/2026-12-30_1717.bin",
+  "index_sha256": "5383714c0db2f0db710cebd53230ee1afcec13b2478bf764a7a13ad5f4668a51",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_1717/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Infantry behind vehicles stay put\n- Soldiers who take cover behind one of your vehicles or a wreck keep their place. They no longer run round it with every new target.\n- They change sides only when the fire keeps coming from somewhere else, and stay when the vehicle turns or rolls a few meters.\n- Both players need this version.",
+  "sig": "j5CeRENta8e4ip2ujEwFfCdABGnsQJLRooc+FnWkYegMrWo0EEMybXyRf6cddLVtq/232K7w0VVPT7rTuTyLlcPALQMl1rO94IKSQhX9Hf8sGzrF0Z/2InCGgaGXukuo3YE7pBKhB7qVWf/uBSCAyBSCOy2vnWv5oadmyjecpfwme97yHVLGu5s+HKzxjxrrQxR4eldXc6WfvxG2ErYtbc/V46dg+mv1Xhc76bSE1eaKatGE+YCaXsJ9GRf6IPZON/OyrgO8V9Ml4XMhwbnUOkkCOaYfsiWde7Pc3F5K7Gp6dtqG2gLZq9uzmdTEi0sSddMfIJAkjilwrPHSdVA35/alBruMvYa+d7VafUn/WuomUuhG25saXAGmhJB4kZVkEFK3d/+Iez5xkxwxs7VGncB6olFX9SWp1vfiDVT1ugJEbZDcJLJ2P7tddAx+caTnSXtVE9SAUtD0xBcStPa93dQkR6THNMtuoEvtLRKJT1fG7y7yl3DPEDujPDuvIaBU"
 }
