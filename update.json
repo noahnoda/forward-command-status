@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 62,
-  "version": "2026-12-30_1717",
-  "size": 1704846216,
-  "index": "index/2026-12-30_1717.bin",
-  "index_sha256": "5383714c0db2f0db710cebd53230ee1afcec13b2478bf764a7a13ad5f4668a51",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_1717/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Infantry behind vehicles stay put\n- Soldiers who take cover behind one of your vehicles or a wreck keep their place. They no longer run round it with every new target.\n- They change sides only when the fire keeps coming from somewhere else, and stay when the vehicle turns or rolls a few meters.\n- Both players need this version.",
-  "sig": "j5CeRENta8e4ip2ujEwFfCdABGnsQJLRooc+FnWkYegMrWo0EEMybXyRf6cddLVtq/232K7w0VVPT7rTuTyLlcPALQMl1rO94IKSQhX9Hf8sGzrF0Z/2InCGgaGXukuo3YE7pBKhB7qVWf/uBSCAyBSCOy2vnWv5oadmyjecpfwme97yHVLGu5s+HKzxjxrrQxR4eldXc6WfvxG2ErYtbc/V46dg+mv1Xhc76bSE1eaKatGE+YCaXsJ9GRf6IPZON/OyrgO8V9Ml4XMhwbnUOkkCOaYfsiWde7Pc3F5K7Gp6dtqG2gLZq9uzmdTEi0sSddMfIJAkjilwrPHSdVA35/alBruMvYa+d7VafUn/WuomUuhG25saXAGmhJB4kZVkEFK3d/+Iez5xkxwxs7VGncB6olFX9SWp1vfiDVT1ugJEbZDcJLJ2P7tddAx+caTnSXtVE9SAUtD0xBcStPa93dQkR6THNMtuoEvtLRKJT1fG7y7yl3DPEDujPDuvIaBU"
+  "serial": 63,
+  "version": "2026-12-30_2043",
+  "size": 1704871640,
+  "index": "index/2026-12-30_2043.bin",
+  "index_sha256": "d8e0353cd04af91e85b1a1e57720a87ad2e8b3eff3f4587f909bf6476c9d0435",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_2043/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Soldiers use vehicles as cover\n- Under fire, soldiers run to the nearest cover: a friendly vehicle, a wreck, a tree or a crater.\n- At a vehicle, up to three men stand shoulder to shoulder at each corner away from the fire and shoot past it. They fall back behind it only when they are hit or have to reload. The next man takes the spot, so the line has no gap.\n- They move around with the vehicle when it turns, and change sides when the fire comes from somewhere else.\n- Smoother movement, no more spinning after every burst, no more soldiers inside each other.\n- Both players need this version.",
+  "sig": "itD3hWNWoOVIOGodWkfS+L/LM1PYm39KbQJho/X8PlQVSsfjN+CMH6ul21s4l+FlSnYZj41y1py/CHKVyjpSQWrMleMRUXb7l8PUiPM1QwlCgN9uDivSUVxzMSPptwsTbYjAVeQOz9RHF43kQCjmcMtH8rLa/s1OKaKUH1QDnw0XlNUndg31kASy87r7h1jlMWJ61AJtr3ImSIFbJ6aheEBU65c/lIy0muosyrnvl36jBDwlnVVG+6QVWqhIEQwVPg93ktGQ8cNrzyTrEPr2mP6x2CAVQn3QHoaP+u9icNiVvSsGMDcpy6jEetP+fR65MAV9AA8F04QnZZn6PAq/MiDbzVasQWO21oR4dkBJqzGd7TZgG7647NcjLUhQQ6RLeR1lShS1HFsqiCW2xURExUwjfEeFIr78wUJicWP/RkEhwUqPrpF2YXWM63W1SNXRlJ1KL50XVtoj31lWJS8xyjaEhoG2OLheQUIhBLqcc6EAtRQTbdsbij7FHMECA8SS"
 }
