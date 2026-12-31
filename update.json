@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 63,
-  "version": "2026-12-30_2043",
-  "size": 1704871640,
-  "index": "index/2026-12-30_2043.bin",
-  "index_sha256": "d8e0353cd04af91e85b1a1e57720a87ad2e8b3eff3f4587f909bf6476c9d0435",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-30_2043/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Soldiers use vehicles as cover\n- Under fire, soldiers run to the nearest cover: a friendly vehicle, a wreck, a tree or a crater.\n- At a vehicle, up to three men stand shoulder to shoulder at each corner away from the fire and shoot past it. They fall back behind it only when they are hit or have to reload. The next man takes the spot, so the line has no gap.\n- They move around with the vehicle when it turns, and change sides when the fire comes from somewhere else.\n- Smoother movement, no more spinning after every burst, no more soldiers inside each other.\n- Both players need this version.",
-  "sig": "itD3hWNWoOVIOGodWkfS+L/LM1PYm39KbQJho/X8PlQVSsfjN+CMH6ul21s4l+FlSnYZj41y1py/CHKVyjpSQWrMleMRUXb7l8PUiPM1QwlCgN9uDivSUVxzMSPptwsTbYjAVeQOz9RHF43kQCjmcMtH8rLa/s1OKaKUH1QDnw0XlNUndg31kASy87r7h1jlMWJ61AJtr3ImSIFbJ6aheEBU65c/lIy0muosyrnvl36jBDwlnVVG+6QVWqhIEQwVPg93ktGQ8cNrzyTrEPr2mP6x2CAVQn3QHoaP+u9icNiVvSsGMDcpy6jEetP+fR65MAV9AA8F04QnZZn6PAq/MiDbzVasQWO21oR4dkBJqzGd7TZgG7647NcjLUhQQ6RLeR1lShS1HFsqiCW2xURExUwjfEeFIr78wUJicWP/RkEhwUqPrpF2YXWM63W1SNXRlJ1KL50XVtoj31lWJS8xyjaEhoG2OLheQUIhBLqcc6EAtRQTbdsbij7FHMECA8SS"
+  "serial": 64,
+  "version": "2026-12-31_0752",
+  "size": 1725865112,
+  "index": "index/2026-12-31_0752.bin",
+  "index_sha256": "f824164cd4278154cdc166a8f0650ab5be2ab0232babeb673f454bcda1e6c3e7",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-31_0752/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Real combat effects, new vehicles, outlines behind trees and houses\n- Every gun fires as it does in real films: tanks, howitzers, attack helicopters and machine guns. Miniguns spin up and down.\n- Hits land where the round really struck, and the marks stay on the vehicle until it is repaired. You see where every bullet lands.\n- Parts of your units that trees or houses hide show through in your color, enemy units you can see in red. Change it in Options.\n- New M1151s with a Marine at the gun, a heavy machine gun on the upgraded Tigr and on Russian bunkers.\n- Little Bird and Ansat: miniguns reach",
+  "sig": "Q2rgyfXVIlqMsE2+UzTIL2HFpi/AcpdlJ97nykgr3g5Qz55Y2SmTlWugEt6dEKzZwovSv+HeoydlQcKVP2dJFifndI5/MmfhQb25ozAbcRKiryMGupTS+ljAc/tZbh7hub5vDhhTbXd4/icYSoqPuAweUwNhXlpDHw6+4zfluA/K8uvFGxeRI+zOxcBtKvE5HS8+ToqQUkYgL4pa/HQXKFT++3xptRdWN/wNL06oTUsePTsRxUpv7pO1KcCQ+4L1T+Kvt/bUIv8NsVulN8guM3RxHhiuU7guBnKQssSkRJqo0E9m3GiP0JbwivmMAruBklrDL+1XZEbYLh5qMBCtGG5dnRBgiA4dXtCK4FAnbqruKPV4z9Rd5paQDC87oBUg/Wyv1/cNYv2lW13QoDaTfG0pk059RCQeulaTv7rR4XZAUzsubqgsvXcyaSAWeBT9bDbWflrJTpwQIh37OV28xcn3e3P02GxM/5aLe6Sx0LvtkM3cFiH1stcoVX1RXdHj"
 }
