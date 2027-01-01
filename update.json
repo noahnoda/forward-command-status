@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 66,
-  "version": "2027-01-01_1026",
-  "size": 1762023992,
-  "index": "index/2027-01-01_1026.bin",
-  "index_sha256": "038e543f126f069bddb636969ec8a6bbbe63e60b60bdc36873c4068675782fb9",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2027-01-01_1026/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Much more FPS in big battles: the game now draws on a processor core of its own. With 600 units on the map we measured up to a third more.\nSmoother fights: the first shots and the first wrecks of a match no longer make the game stutter.\nIf the game crashes or freezes: after a crash it goes back to the old way by itself. You can also switch it under Options, Window, \"Draw on its own core\". Please tell us when that happens.",
-  "sig": "fSfOIoA605abd9hpgUJhpZXB0HVNp4+7jDsZkvIqQCUyhTi6Pfvaa7Teh21rFWGv/LY8Y0W13UzKGWGjB/U6q8UhJ1BXJ/K8XUW1ogqriw7z8q/mmh/yky8w51eEF9k7o+kiB+u/YFjjJj5W+tU5/7F3dVp0/5RO33uECmUtonvkO6eOeHUHHDyxNzHWrEJ0/DepC7qphXzDglGcXwGMGWuE+Ft7MigR+U7ci6E97HodTY08vcIDOd4ZFrj73lPlL0vwTEdJvdUjMnZ54028sQp5Xffb8eVajQIz5I9mQ2v2HolRm+llsR+brWEhzhLQG5YRPnyUkZItANwjlk9is3wR49U0E+EuhQ+IPsCIeNDOqxWKW3g/GIH899Rf7Mt/grUwL3LZ/QEwJCH8lZ5F7Kxs+Pjcvk/fPIpePLw0u64zZaCMJBAzMf215jxrK4nO4cUjMJOLPa//jUmKNLjnFq12sKKk8ODWfXoFyaEpgE0AtEQyVPdAeQCdcBcilaxi"
+  "serial": 67,
+  "version": "2027-01-01_1134",
+  "size": 1762024008,
+  "index": "index/2027-01-01_1134.bin",
+  "index_sha256": "cd44f15e6ee881ccf54fde23f7713c52b9432b7f7140979e0830770ceb82bbd8",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2027-01-01_1134/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Grow Lights (Mess Hall) come in Tier IV now and give +25% greenhouse food (before: Tier III, +35%).",
+  "sig": "Kl7dngFrEPMNLJcrgq55TQwSxBNzY+YHIeygM5TcVa6I+MlC1X3mWgXZT2NAg0zZqDa2aoDXfOqNO/i4It8OU+DueKyiUS5QGhiZd6tasesWpUVh6Hh+JHHZYblBVmWrXImZcEWlcnQCM/FXIPArhHfl71Nw2D3pEjdOfHnwQKiY/4+PaZaxKBYTVHF1v8vkok80qMZZEdY4V9M4s3JyQE9JIcmC3MczzgzsDAITE/x3nNSKcqbtCJQSLJMBrSBvbDpiuxXSsXNJWp3VTwdU0uCWTsZ8eNFndEcAc1acGfb465Y5hP9CzUJjo7Xtr3p3KL6UR54k2Svy2ObFZrwIXekGIEmti5PAMt0NUt4vnEOM60OevkFXzzHns9TtUiXGLxVi10OgyAS7c7f42IJE+d2cQa8xQrofEIJrEa15meTIPD2NtnMOjbuHIxPYw5EE9hYb69leinfB9LBDS9KDP5SixXqFiIhhbVXNoeydoWBsY0GT5Gr+MCIz6V3MuyRR"
 }
