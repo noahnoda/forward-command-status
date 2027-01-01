@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 64,
-  "version": "2026-12-31_0752",
-  "size": 1725865112,
-  "index": "index/2026-12-31_0752.bin",
-  "index_sha256": "f824164cd4278154cdc166a8f0650ab5be2ab0232babeb673f454bcda1e6c3e7",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-31_0752/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Real combat effects, new vehicles, outlines behind trees and houses\n- Every gun fires as it does in real films: tanks, howitzers, attack helicopters and machine guns. Miniguns spin up and down.\n- Hits land where the round really struck, and the marks stay on the vehicle until it is repaired. You see where every bullet lands.\n- Parts of your units that trees or houses hide show through in your color, enemy units you can see in red. Change it in Options.\n- New M1151s with a Marine at the gun, a heavy machine gun on the upgraded Tigr and on Russian bunkers.\n- Little Bird and Ansat: miniguns reach",
-  "sig": "Q2rgyfXVIlqMsE2+UzTIL2HFpi/AcpdlJ97nykgr3g5Qz55Y2SmTlWugEt6dEKzZwovSv+HeoydlQcKVP2dJFifndI5/MmfhQb25ozAbcRKiryMGupTS+ljAc/tZbh7hub5vDhhTbXd4/icYSoqPuAweUwNhXlpDHw6+4zfluA/K8uvFGxeRI+zOxcBtKvE5HS8+ToqQUkYgL4pa/HQXKFT++3xptRdWN/wNL06oTUsePTsRxUpv7pO1KcCQ+4L1T+Kvt/bUIv8NsVulN8guM3RxHhiuU7guBnKQssSkRJqo0E9m3GiP0JbwivmMAruBklrDL+1XZEbYLh5qMBCtGG5dnRBgiA4dXtCK4FAnbqruKPV4z9Rd5paQDC87oBUg/Wyv1/cNYv2lW13QoDaTfG0pk059RCQeulaTv7rR4XZAUzsubqgsvXcyaSAWeBT9bDbWflrJTpwQIh37OV28xcn3e3P02GxM/5aLe6Sx0LvtkM3cFiH1stcoVX1RXdHj"
+  "serial": 65,
+  "version": "2026-12-31_2305",
+  "size": 1761824824,
+  "index": "index/2026-12-31_2305.bin",
+  "index_sha256": "25a85a34e639c352fbecaad65c52ef403a05c64e04f920f5cf77903f22cc1556",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-31_2305/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "New unit for the United States at Tier IV: the HIMARS. One big missile that destroys any building or bunker, but it needs vision and 60 seconds to reload.\nDelete has to be held for 1.5 seconds, for units too.\nAttack Ground with several howitzers, Grad trucks or HIMARS: each Shift + click gives the next one its own spot.\nGrad rockets hurt vehicles they hit dead on. HIMARS and Grad only fire when you tell them to; an attack-move works with them now.\n2 v 2 on the medium maps too. New bridges on River Valley. Destroyed tanks blow their hatches.\nDestroyed cars roll to a halt, veer into houses, tip ",
+  "sig": "kGYZenZyQXeZzoVCVXkKt1PBdY+VJvprm4ywahdC9pRKdPRbX99ZlxaNTkCW2XEEp90ml0BIvbtrguOOkRlB0T+zGcMqX5BKM5HMqwnS5aDvBNM/Ol38Bvh4ZiEWreHpW+YGvRH37I+4oi//p1HIPaARqtxD/0DKbnNutDlt7NJhXis3zMFUN0S8wVdcbUJ7/u/fW+xhgKwGnDfp0bCNou3mG6bWwPhK1V5Hx3UAOGZELpUVpyMWgqSIIftoCLL2pn4eff+5sl0uFVxfVA5OHs2Dj9Daa5E3Pa/rXs6Y9cgS6eo6stbDX0oo+kuaYjhNjW3VBZbSwTEl6dCdyQVlWOllBJopH9tHHQTEqOFwL6RrpJdUKK87wyKAg+p0TlE2tdCk2hlPhZtI6a5zhbuI3nv1yt4bE98DtVTgO0hPBr3kpHo911+5G9zsohaDQzk3MKMutpQm4D5gCTjhi1/G2qfT6+mI2neW8JlH47pGIL0SR4ZvFW4nT1MSuPo0kvIY"
 }
