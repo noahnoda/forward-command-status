@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 68,
-  "version": "2027-01-01_1330",
-  "size": 1762039336,
-  "index": "index/2027-01-01_1330.bin",
-  "index_sha256": "0c0ba75920b901476e51a403613c36220398bc7f7ce3534be5e45f52a424e16c",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2027-01-01_1330/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Much more FPS, same look: the graphics card no longer draws the ground several times for every picture. On our test PC small battles run about 45% faster, huge ones about 30%.\nMost of all it helps where the graphics card is the limit.",
-  "sig": "WSw1rh7duuGfKfwp8wfJN3n5jLyY1ezI3H6MkghJI8RtUJM1dQA00NTgm/6YKr0PowJlmrxOOOs+uOJU1VUIuYfSa4xoZNYm5VQc26W3pA1AtiQlLEFGfexJ9FpKMe5bvYLP2UFcED+wYar7zDuMlg0WyjEVMwJLFtUXQ9W688Xka8beqT4Dmi7/CWW8lzH0SL5MQO9rknwHsRDJV4SWY5x87LTZFDLDZSPXwRnTwVjRp7r+dE6SuUfBnjzTSStyF9QQHjNWVos8oYj/PJmpvncH4cc7tVVhpgrtjgGe3SDWWJ6JXnC6KXLxdzhcN5txMLMvk0awNHBMI9Xb4b5d9xeCLnhXOdU+D+IfAKp4Rffa34G8W6my8eHJvjs0LrcmTf3uxry2mmz6v1R+q9JvqbDUSNzUlfNoChpBhAg0S0vLaGTOamtKDYYOWBaVrdnqoUUj1HV6RdWhMpg4QGrEqm/2B/qHcEqKX4Hm5x7wf/IZOdPvcjg6IsGm+dxJQlDL"
+  "serial": 69,
+  "version": "2027-01-01_1441",
+  "size": 1762040568,
+  "index": "index/2027-01-01_1441.bin",
+  "index_sha256": "925eade21191cd30a3d9de822ada0edfaa1a578b0c4e8a106e0585e0018ea262",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2027-01-01_1441/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Smoother start: the short hitches in the first seconds of a match and at the first hits of a battle are gone.",
+  "sig": "BwBqjrWDJohMOSIvTcUQdZQILfF64AS9H6tUE82oIUqUGatx4end6/M/THbsc96OFXyKbg6czMx1sau24zXbx3VCWseez+TdSf95wUR7xYEOpDACwo0bW8zcF1SmiHqnQHqaFCnc1IZxxbxNIFE+frsbsSgfQIjGoPsNI3zYnMN9XCj02MeUu/ftz9P7mu5VARhdyebibRcYbJRN+HaQsV3S+qXM1lFNM04Git6AaDVfujMqNfgIJQDVsiDrJphbyHR4PtXWbQVuRLuExOO47sFwYL0vRNr6PSz5nTpiCCggYHUwTiLMMpIFpgn1WcCZQWw6FHRoXotdotPhXDJtIt0ASg3+yl8szRj5SoOTFN2lfQVrn9BuIwG83tuZJWMByBNIkYdhI9usSpSSzhUFW40j7u9dq607uw64kKK+kfnV9IhH3bhm+Jhl6S10WARzShG5l8ZDbYC3fhrOt7rWKjwokymmd1viU6lJUhKNoDByRq8ReoyAYVIIJkyvKORX"
 }
