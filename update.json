@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 65,
-  "version": "2026-12-31_2305",
-  "size": 1761824824,
-  "index": "index/2026-12-31_2305.bin",
-  "index_sha256": "25a85a34e639c352fbecaad65c52ef403a05c64e04f920f5cf77903f22cc1556",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2026-12-31_2305/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "New unit for the United States at Tier IV: the HIMARS. One big missile that destroys any building or bunker, but it needs vision and 60 seconds to reload.\nDelete has to be held for 1.5 seconds, for units too.\nAttack Ground with several howitzers, Grad trucks or HIMARS: each Shift + click gives the next one its own spot.\nGrad rockets hurt vehicles they hit dead on. HIMARS and Grad only fire when you tell them to; an attack-move works with them now.\n2 v 2 on the medium maps too. New bridges on River Valley. Destroyed tanks blow their hatches.\nDestroyed cars roll to a halt, veer into houses, tip ",
-  "sig": "kGYZenZyQXeZzoVCVXkKt1PBdY+VJvprm4ywahdC9pRKdPRbX99ZlxaNTkCW2XEEp90ml0BIvbtrguOOkRlB0T+zGcMqX5BKM5HMqwnS5aDvBNM/Ol38Bvh4ZiEWreHpW+YGvRH37I+4oi//p1HIPaARqtxD/0DKbnNutDlt7NJhXis3zMFUN0S8wVdcbUJ7/u/fW+xhgKwGnDfp0bCNou3mG6bWwPhK1V5Hx3UAOGZELpUVpyMWgqSIIftoCLL2pn4eff+5sl0uFVxfVA5OHs2Dj9Daa5E3Pa/rXs6Y9cgS6eo6stbDX0oo+kuaYjhNjW3VBZbSwTEl6dCdyQVlWOllBJopH9tHHQTEqOFwL6RrpJdUKK87wyKAg+p0TlE2tdCk2hlPhZtI6a5zhbuI3nv1yt4bE98DtVTgO0hPBr3kpHo911+5G9zsohaDQzk3MKMutpQm4D5gCTjhi1/G2qfT6+mI2neW8JlH47pGIL0SR4ZvFW4nT1MSuPo0kvIY"
+  "serial": 66,
+  "version": "2027-01-01_1026",
+  "size": 1762023992,
+  "index": "index/2027-01-01_1026.bin",
+  "index_sha256": "038e543f126f069bddb636969ec8a6bbbe63e60b60bdc36873c4068675782fb9",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2027-01-01_1026/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Much more FPS in big battles: the game now draws on a processor core of its own. With 600 units on the map we measured up to a third more.\nSmoother fights: the first shots and the first wrecks of a match no longer make the game stutter.\nIf the game crashes or freezes: after a crash it goes back to the old way by itself. You can also switch it under Options, Window, \"Draw on its own core\". Please tell us when that happens.",
+  "sig": "fSfOIoA605abd9hpgUJhpZXB0HVNp4+7jDsZkvIqQCUyhTi6Pfvaa7Teh21rFWGv/LY8Y0W13UzKGWGjB/U6q8UhJ1BXJ/K8XUW1ogqriw7z8q/mmh/yky8w51eEF9k7o+kiB+u/YFjjJj5W+tU5/7F3dVp0/5RO33uECmUtonvkO6eOeHUHHDyxNzHWrEJ0/DepC7qphXzDglGcXwGMGWuE+Ft7MigR+U7ci6E97HodTY08vcIDOd4ZFrj73lPlL0vwTEdJvdUjMnZ54028sQp5Xffb8eVajQIz5I9mQ2v2HolRm+llsR+brWEhzhLQG5YRPnyUkZItANwjlk9is3wR49U0E+EuhQ+IPsCIeNDOqxWKW3g/GIH899Rf7Mt/grUwL3LZ/QEwJCH8lZ5F7Kxs+Pjcvk/fPIpePLw0u64zZaCMJBAzMf215jxrK4nO4cUjMJOLPa//jUmKNLjnFq12sKKk8ODWfXoFyaEpgE0AtEQyVPdAeQCdcBcilaxi"
 }
