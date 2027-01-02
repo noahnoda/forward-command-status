@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "serial": 69,
-  "version": "2027-01-01_1441",
-  "size": 1762040568,
-  "index": "index/2027-01-01_1441.bin",
-  "index_sha256": "925eade21191cd30a3d9de822ada0edfaa1a578b0c4e8a106e0585e0018ea262",
-  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2027-01-01_1441/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
-  "news": "Smoother start: the short hitches in the first seconds of a match and at the first hits of a battle are gone.",
-  "sig": "BwBqjrWDJohMOSIvTcUQdZQILfF64AS9H6tUE82oIUqUGatx4end6/M/THbsc96OFXyKbg6czMx1sau24zXbx3VCWseez+TdSf95wUR7xYEOpDACwo0bW8zcF1SmiHqnQHqaFCnc1IZxxbxNIFE+frsbsSgfQIjGoPsNI3zYnMN9XCj02MeUu/ftz9P7mu5VARhdyebibRcYbJRN+HaQsV3S+qXM1lFNM04Git6AaDVfujMqNfgIJQDVsiDrJphbyHR4PtXWbQVuRLuExOO47sFwYL0vRNr6PSz5nTpiCCggYHUwTiLMMpIFpgn1WcCZQWw6FHRoXotdotPhXDJtIt0ASg3+yl8szRj5SoOTFN2lfQVrn9BuIwG83tuZJWMByBNIkYdhI9usSpSSzhUFW40j7u9dq607uw64kKK+kfnV9IhH3bhm+Jhl6S10WARzShG5l8ZDbYC3fhrOt7rWKjwokymmd1viU6lJUhKNoDByRq8ReoyAYVIIJkyvKORX"
+  "serial": 70,
+  "version": "2027-01-02_0012",
+  "size": 1821875736,
+  "index": "index/2027-01-02_0012.bin",
+  "index_sha256": "5a5a6fb6c6dc019b5cbf837c2a1a36cc991a2886fee03713a2bdbf1d0c01cab3",
+  "launcher": {"version": 1, "url": "https://github.com/noahnoda/forward-command-status/releases/download/2027-01-02_0012/Forward.Command.exe", "sha256": "40b9392a3f56f94e6dfbed891b4bdfea36b5fe83bac66d87fc5a6857312851ae"},
+  "news": "Smoother big battles: all of the game\u0027s scripts run as C++ now.\n- The slowest moments are up to twice as fast: 150 v 150 from 38 to 74 FPS, a full 2 v 2 from 59 to 74 (on an RTX 5070 at 2560 x 1440, ULTRA).\n- No more short stops when smoke, hit marks or bandages appear.\n- A hit on a hovering helicopter always leaves its mark, and so does a rocket before the first gunshot of a match.\n- This update is bigger than usual: the game\u0027s engine is new.",
+  "sig": "uS8R0rlCHRK0yW+QUHGekatzU8tFLe9+1Qd9oGOr4cqkVpNhAb0ksn4cAexp0wkX5yF1mGrOE0jbbaPwdK7+OGkIM5G3Pgh5Zy8xb0mmfqjfBRlZG7j8VwPGZsNunPmdOdgyOMVlP6Lp9LQnAHe1erFKgBl0p77pTOrNNJmaRNKWyeF2wfJXCfWy7XJYuZyyaNXQWBdtMhX33pWeAzux+0Rm83iGTqMn+Fw9pwjJUdoxia7qJxzqILDeh6+ualoopLMzvNWQ6bPfGbCstb0hEads0xJcPpkSxrHQdcmGzCObpdhQbjNiN35/pNj3jrS6kG4QCPa8dVlqHRueBFqXk0S9nwQW5XEPzN+hflO3qW9Q69Zm+4/7LA8xttpxgSSk7sojGaJDG3B9A1I4r+IE/pMsigI6HeJw643z/TybUkV3Ufl7bke52hP8VKID06aoEXFuTvArnKqMiySmOKpPnj2C/1jc8V9lxaTR9pI29+bS1oqLWNZc93qfB6ewFISA"
 }
